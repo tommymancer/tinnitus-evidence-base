@@ -10,6 +10,17 @@
 - **Most people in the failed trials took part in a trial whose efficacy result has no paper.** For five of the 14 negative trials, with 2,356 of 3,682 participants (64%), no paper with that result was found: it is in registry tables or sponsor synopses.
 - **These trials cannot say why the drugs failed.** No source read shows that a drug acted on its target, so "the drug did not reach the target" and "the target does not matter" remain equally possible.
 
+## What was already known
+
+Several points below are not new. This work checks them trial by trial and puts the result in open, structured records.
+
+- **Selective reporting.** [Van Beurden and colleagues (2021)](https://doi.org/10.3389/fneur.2021.669501) compared 93 tinnitus trials on ClinicalTrials.gov with their publications. They found a publication for 60 (64.5%), and a primary outcome that differed from the registered one in 76.1% of the studies.
+- **Target engagement.** [McFerran and colleagues (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6691100/) wrote that after a failed trial it is important to know whether the drug engaged its target in people, and that suitable biomarkers are missing.
+- **Failure of the drugs.** Reviews and the [German guideline (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9581878/) report that NMDA receptor antagonists did not succeed in tinnitus. [Cederroth and colleagues (2018)](https://pubmed.ncbi.nlm.nih.gov/30522352/) discuss the late trials of AM-101, BGG492 and AUT00063; only the abstract was read here.
+- **A site on the same trials.** [Tinnitus Evidence](https://tinnitusevidence.com/) has plain-language records of several of these trials, including the phase III trials of neramexane and AM-101.
+
+What this project adds is a catalogue that joins ClinicalTrials.gov and WHO ICTRP, and records per programme that a program can read, with the source of each fact. No other open resource of this kind was found, but no systematic search for one was made.
+
 ## What was read
 
 The set has 17 programmes, 32 trials and 48 primary end points:
@@ -85,7 +96,7 @@ A high placebo response is nonetheless a weak explanation for failure. Sponsors 
 
 The five are the three controlled phase III trials of neramexane and the two of AM-101. One of them, TACTT2, does have a paper: it reports the safety results, and its abstract does not mention that the trial also tested efficacy and found none. "No paper" means that none was found on 2026-12-22 in PubMed, Europe PMC, OpenAlex, Crossref and Consensus, searched by drug name, trial name and registry number.
 
-The failure itself is not equally hidden for the two drugs. Reviews say that AM-101 failed in phase III ([2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6691100/), [2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7349625/)), one of them citing a news page. For neramexane, a [2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7768479/) still describes the drug as "presently under phase III trial", about four years after the sponsor synopses were posted on the EU register. The open-access reviews found were searched for both drugs, and some could not be opened, so other reviews may report it.
+The failures themselves are known in the field. What was not found is a paper with the efficacy results. Reviews say that AM-101 failed in phase III ([2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6691100/), [2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7349625/)), one of them citing a news page. For neramexane, the [German guideline of 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9581878/) reports no reproducible success. It says that NMDA receptor antagonists, some of them tested in phase III, did not reach the market, without naming the neramexane phase III trials. The open-access reviews found were searched for both drugs, and some could not be opened, so other reviews may report it.
 
 In nine of the 32 trials a primary end point was also reported differently from the registry record, either with another definition or in another role. The history of the registry records was not read, so this shows a difference and not who changed what, or when.
 

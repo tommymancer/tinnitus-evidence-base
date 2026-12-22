@@ -322,6 +322,7 @@ Fatta il 2026-12-22, sui sei paper su cui poggiano i risultati principali.
   - Michigan: valori confermati.
 - **Non letti:** sulodexide e gabapentin (Washington University). Sono a pagamento e non è stata trovata una copia aperta.
 - **Fase III negative (neramexane 3001, 3002, 3003; TACTT2, TACTT3):** ricerca ripetuta su PubMed, Europe PMC, OpenAlex, Crossref e Consensus. Nessun paper con i risultati di efficacia. Alcune review dicono che AM-101 ha fallito la fase III.
+- **Lavori precedenti:** il report ora cita ciò che era già noto (van Beurden 2021 sul reporting selettivo, McFerran 2019 sul target engagement, linea guida tedesca 2022) e presenta il progetto come risorsa strutturata, non come scoperta. Il fallimento di neramexane e AM-101 è noto; manca il paper con i risultati di efficacia.
 - **Licenze:** MIT per il codice, CC BY-NC 4.0 per record e testi. I dati WHO ICTRP e le sinossi Merz mantengono i loro termini ([DATA_LICENSE.md](DATA_LICENSE.md)).
 - **Pagina pubblica:** [docs/index.html](docs/index.html); il grafico è scritto da [scripts/build_page.py](scripts/build_page.py).
 
