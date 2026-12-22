@@ -1,0 +1,192 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "vardenafil",
+  "name": "Vardenafil (Bayer, Charite)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral phosphodiesterase type 5 inhibitor",
+  "mechanism_source": "PMID 19222841 (abstract)",
+  "lead_developers": [
+    "Bayer",
+    "Charite-Universitaetsmedizin Berlin"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: the full text of the trial report was read for the trial, and the preclinical papers it cites were not extracted.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read. The authors conclude that the drug class is not appropriate for chronic tinnitus.",
+      "A Bayer study synopsis is on the EU register (2006-000463-29, posted 2014-12-07); it was not read."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00666809",
+      "other_registry_ids": [
+        "2006-000463-29"
+      ],
+      "trial_acronym_or_title": "Controlled pilot study",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00666809",
+          "url": "https://clinicaltrials.gov/study/NCT00666809",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "19222841",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19222841/",
+          "document": "open-access full text, PMC2649886",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": "Adaptive design with an interim analysis after 2 x 20 subjects: efficacy if p <= 0.0233, stop without a conclusion if p > 0.5, a second study to be planned in between."
+        },
+        "enrollment": {
+          "count": 43,
+          "kind": "RANDOMISED",
+          "source_ref": "PMID 19222841, full text",
+          "note": "21 to vardenafil and 22 to placebo; one placebo subject refused, so 21 and 21 were treated. 51 screened."
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 3,
+          "max_months": null,
+          "criterion_text": "Duration of tinnitus > 3 months"
+        },
+        "subtype_required": "chronic subjective cochlear tinnitus",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_MEASURED",
+        "target_engagement_method": "Blood markers of oxidative stress were measured and did not change; they do not measure inhibition of the enzyme or the drug level in the inner ear.",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Questionnaire (Goebel and Hiller), total score",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 16, last observation carried forward (12 weeks of treatment and 4 weeks of follow-up)",
+            "analysis_population": "intent-to-treat",
+            "value_definition": "mean change from baseline, points on a 0 to 84 scale; a positive change is a worsening",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "vardenafil",
+                "arm_role": "ACTIVE",
+                "n_analysed": 21,
+                "value": 2.0,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 7.9,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 21,
+                "value": -1.7,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 12.4,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "vardenafil",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": "0.29",
+                "confirmatory": true,
+                "note": "Analysis of covariance with baseline as covariate. Same result per protocol (16 and 19) and at week 12."
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "No effect either on the subscales, on quality of life, on audiometric measures or on blood markers of oxidative stress, nor in the subgroups by severity. Treatment-emergent adverse events in 38% with vardenafil and 14% with placebo.",
+        "control_description": "Matching placebo tablets, twice a day.",
+        "blinding_detail": {
+          "success_check": "NOT_REPORTED",
+          "description": "Registered as masked for participant and investigator. Matching placebo tablets. The full text does not report whether the blinding held. Drug-related adverse events were reported by 6 of 21 with vardenafil and 2 of 21 with placebo."
+        },
+        "treatment_delivery": {
+          "schedule": "10 mg by mouth twice a day for 12 weeks, then 4 weeks of follow-up without treatment",
+          "duration_weeks": 12,
+          "adherence": "By tablet count: 85.8% of the vardenafil group and 90.5% of the placebo group took 80 to 120% of the doses. Mean time on treatment 72 and 81 days.",
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "improving cochlear blood supply seems not be effective",
+          "source_ref": "PMID 19222841, full text, discussion"
+        },
+        {
+          "category": "OTHER",
+          "verbatim_quote": "changes in chronic tinnitus are presumably already permanent",
+          "source_ref": "PMID 19222841, full text, discussion"
+        },
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "diagnostics are still not available to precisely determine the patient's special subtype",
+          "source_ref": "PMID 19222841, full text, discussion"
+        },
+        {
+          "category": "DOSE_OR_PROTOCOL",
+          "verbatim_quote": "possibly due to the insufficient concentration of vardenafil in the inner ear",
+          "source_ref": "PMID 19222841, full text, discussion"
+        }
+      ],
+      "level_2_note": "The second quotation is about the stage of the disease: the authors suggest that the drug might do more in acute tinnitus.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_MECHANISM",
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "SMALL_SAMPLE",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "The trial followed reports from patients, not a tested mechanism, and the point estimate favours placebo. With 21 per arm it cannot exclude a moderate effect, and the drug level in the inner ear was not measured. Validity: 21 participants per arm; one centre (Charite, Berlin). 7 of 42 treated stopped early (17%), 5 with vardenafil and 2 with placebo. The end point matches the registry record, which was first submitted in April 2008, after the trial ended in May 2007."
+      }
+    }
+  ]
+}

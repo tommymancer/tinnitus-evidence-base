@@ -1,0 +1,202 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "aut00063",
+  "name": "AUT00063 (Autifony)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral modulator of voltage-gated potassium channels",
+  "mechanism_source": "PMID 30939361 (abstract)",
+  "lead_developers": [
+    "Autifony Therapeutics Limited"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: the paper refers to a rodent model of noise-induced hearing loss; the preclinical papers it cites were not read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT02315508",
+      "other_registry_ids": [
+        "2014-002179-27"
+      ],
+      "trial_acronym_or_title": "QUIET-1",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02315508",
+          "url": "https://clinicaltrials.gov/study/NCT02315508",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "30939361",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30939361/",
+          "document": "open-access full text; read except for the last part of the discussion and the references",
+          "read_depth": "FULL_TEXT"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2014-002179-27",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2014-002179-27/results",
+          "document": "results tables, posted 2016-12-08",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 91,
+          "kind": "RANDOMISED",
+          "source_ref": "PMID 30939361, full text",
+          "note": "212 consented; 91 of a planned 118 randomised (44 drug, 47 placebo) before recruitment stopped after the interim analysis of 58 participants. Not completed by day 28: 15 of 91 in the paper, 18 of 91 on the EU register, where 11 are put down to the sponsor ending the trial."
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": 18,
+          "criterion_text": "tinnitus has existed for not less than 6 months, and not more than 18 months"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "SEX",
+            "role": "RANDOMISATION_STRATUM",
+            "description": "minimisation factor"
+          },
+          {
+            "factor": "SEVERITY",
+            "role": "RANDOMISATION_STRATUM",
+            "description": "minimisation factor: tinnitus symptom severity"
+          },
+          {
+            "factor": "OTHER",
+            "role": "RANDOMISATION_STRATUM",
+            "description": "minimisation factors: age and hearing status"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "Plasma levels were in the expected range. Electroencephalography was planned as a marker of drug action but done in 7 participants only; the authors say that engagement could not be established.",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Functional Index",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "28 days after the first dose",
+            "analysis_population": "full analysis set: at least one dose and one later measurement; missing data not imputed",
+            "value_definition": "mean change from baseline to day 28, points (EU register)",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "AUT00063",
+                "arm_role": "ACTIVE",
+                "n_analysed": 36,
+                "value": -1.57,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 15.215,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 40,
+                "value": -5.8,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 13.861,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AUT00063",
+                  "placebo"
+                ],
+                "between_group_difference": 1.56,
+                "favours_active": false,
+                "p_value": "0.678",
+                "confirmatory": true,
+                "note": "adjusted difference from the paper, 95% CI -5.90 to 9.01; placebo numerically ahead"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": true,
+            "change_description": "A per-protocol analysis was planned. Because the trial stopped early and no blinded data review was held, the full analysis set was used instead.",
+            "verbatim_quote": null,
+            "note": "The sources disagree on the p value: 0.678 in the paper, 0.9842 on the EU register, for the same 76 participants. Both are far from significance."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER",
+          "OTHER_REGISTRY_RESULTS"
+        ],
+        "results_note": "The paper says the trial was terminated early for futility; the registry record gives the status as completed.",
+        "control_description": "Placebo capsules, four once a day with food for 4 weeks, as for the drug.",
+        "blinding_detail": {
+          "success_check": "NOT_REPORTED",
+          "description": "Placebo capsules looked the same as the drug; participants, site staff and assessors were blinded. The full text reports no check of whether participants guessed their treatment. Dizziness was reported by 7 of 44 with the drug and none of 47 with placebo (EU register)."
+        },
+        "treatment_delivery": {
+          "schedule": "800 mg once a day by mouth (four 200 mg capsules, with food) for 28 days",
+          "duration_weeks": 4,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "The trial was terminated early for futility",
+          "source_ref": "PMID 30939361, abstract"
+        },
+        {
+          "category": "PRECLINICAL_MODEL_VALIDITY",
+          "verbatim_quote": "raise questions about the predictive validity of certain rodent models",
+          "source_ref": "PMID 30939361, abstract"
+        }
+      ],
+      "level_2_note": "The second cause is about the animal model behind the programme, not about the trial.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "PRECLINICAL_TRANSLATION_GAP",
+          "WRONG_MECHANISM"
+        ],
+        "validity_concerns": [
+          "ANALYSIS_CHANGED_AFTER_START"
+        ],
+        "rationale_summary": "Exposure was in the expected range, so too little drug in the body is a less likely explanation; the action on the target (potassium channels of central auditory neurons) could not be established in humans. Treatment lasted 28 days. The authors themselves question whether the rodent model predicts the effect in humans. Validity: the trial stopped early and the planned per-protocol analysis was replaced by the full analysis set. Withdrawals were below 20%, partly because of the early stop. The end point matches the registry record."
+      }
+    }
+  ]
+}

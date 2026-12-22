@@ -1,0 +1,321 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "gabapentin",
+  "name": "Gabapentin (academic trials)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral gabapentin; no target stated in the abstracts read",
+  "mechanism_source": "PMID 16652071 and PMID 17438255 (abstracts)",
+  "lead_developers": [
+    "Southern Illinois University",
+    "Washington University School of Medicine"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read. Gabapentin is an approved drug; these are academic trials, not one sponsor's programme.",
+      "Two independent trials. Four more gabapentin trials in the catalogue are not assigned yet (NCT00555776 and three IRCT records).",
+      "The registry record of NCT00257270 names the Tinnitus Research Consortium as sponsor; the trial was run at Southern Illinois University.",
+      "The full paper of NCT00317850 (PMID 17438255) is behind a paywall and no open copy was found on 2026-12-22."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00257270",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Southern Illinois University dose-series study",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00257270",
+          "url": "https://clinicaltrials.gov/study/NCT00257270",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "16652071",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16652071/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP_FIXED_SEQUENCE",
+          "randomised": false,
+          "periods": 5,
+          "washout": null,
+          "note": "Registered as a non-randomised crossover. Every participant received placebo and four doses of gabapentin in one ascending-descending series over 20 weeks; the abstract does not say where in the series the placebo was given."
+        },
+        "enrollment": {
+          "count": 39,
+          "kind": "UNSPECIFIED",
+          "source_ref": "PMID 16652071, abstract",
+          "note": "20 with acoustic trauma and 19 without; the registry record gives 40"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "CHRONIC"
+          ],
+          "min_months": 12,
+          "max_months": null,
+          "criterion_text": "non-pulsatile tinnitus present > 1 year"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "AETIOLOGY_OR_SUBTYPE",
+            "role": "PRESPECIFIED_SUBGROUP",
+            "description": "Two groups by cause: tinnitus with acoustic trauma and without. The stated hypothesis was a larger effect in the trauma group."
+          },
+          {
+            "factor": "OTHER",
+            "role": "POST_HOC_SUBGROUP",
+            "description": "Each group divided evenly into high and low responders."
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "SINGLE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Psychophysical loudness match",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "after placebo and after each of four doses",
+            "analysis_population": null,
+            "value_definition": "not given as a group value; the abstract counts participants improving by 20 dB HL or more: 6 of 20 with acoustic trauma, 3 of 19 without",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [
+              {
+                "arm": "acoustic trauma, high responders",
+                "effect_size_type": null,
+                "effect_size": null,
+                "p_value": "0.007",
+                "note": "Loudness at 1,800 and 2,400 mg per day; the subgroup was formed after seeing the response. No significant improvement in the other subgroups."
+              }
+            ],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "NOT_CHECKED",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Not compared with the registry: the registry record lists this measure as primary without a time point or a definition, and the abstract names no primary outcome. No rule for success is known."
+          },
+          {
+            "instrument": "Tinnitus Handicap Questionnaire",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "after placebo and after each of four doses",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "NOT_CHECKED",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Not compared with the registry: the registry record lists this questionnaire as primary, and the abstract does not name it. It reports an improvement in annoyance in the trauma group (P = .05) and no significant effect on other subjective aspects in either group."
+          }
+        ],
+        "primary_outcome": "UNCLEAR",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "The registry record lists a third primary outcome that only says when the measures were taken. On subjective loudness ratings, 6 of 20 participants with trauma and 4 of 19 without improved by 20% or more.",
+        "control_description": "Placebo given to every participant as one step of the series; the sources read do not describe it.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as single-blind and described so in the abstract; neither says who was blinded. Only the abstract was read, and it does not say whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "gabapentin by mouth in an ascending then descending series of four doses, peak 2,400 mg per day, over 20 weeks",
+          "duration_weeks": 20,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "Between-subject variability of therapeutic response was considerable",
+          "source_ref": "PMID 16652071, abstract"
+        }
+      ],
+      "level_2_note": "The authors report the drug as effective in some individuals; the quotation is their account of why the group results are weak.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INCONCLUSIVE_INSUFFICIENT_DATA",
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "SELECTION_ON_POST_BASELINE_VARIABLE",
+          "ORDER_CONFOUNDED_WITH_TIME",
+          "SMALL_SAMPLE"
+        ],
+        "rationale_summary": "The group results are one borderline finding on annoyance in one of two groups. The conclusion that the drug works in some people rests on dividing each group by its response, which cannot separate a drug effect from ordinary variation. Validity: the dose steps came in one order for everyone, so dose and time cannot be told apart; the loudness finding is in a subgroup chosen by response; groups of 19 and 20. The registry record was first submitted in November 2005, after the trial ended. Sites and withdrawals could not be assessed from the abstract."
+      }
+    },
+    {
+      "trial_id": "NCT00317850",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Washington University randomised trial",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00317850",
+          "url": "https://clinicaltrials.gov/study/NCT00317850",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "17438255",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17438255/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "21735419",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21735419/",
+          "document": "Cochrane review of anticonvulsants for tinnitus (PMC6599822), used for what it says about this trial; the paper of the trial itself was read only as an abstract",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2/PHASE3",
+        "overall_status": "TERMINATED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 135,
+          "kind": "UNSPECIFIED",
+          "source_ref": "PMID 17438255, abstract",
+          "note": "135 subjects; 59 and 56 are in the analysis. The registry record gives 160 without saying whether planned or actual."
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "tinnitus of 6 month's duration or greater"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "baseline to week 8",
+            "analysis_population": null,
+            "value_definition": "change in score from baseline, points; the abstract gives a positive number and does not say that it is a decrease",
+            "higher_is_better": null,
+            "arm_values": [
+              {
+                "arm": "gabapentin",
+                "arm_role": "ACTIVE",
+                "n_analysed": 59,
+                "value": 11.3,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 56,
+                "value": 11.0,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "gabapentin",
+                  "placebo"
+                ],
+                "between_group_difference": 0.03,
+                "favours_active": null,
+                "p_value": "0.91",
+                "confirmatory": true,
+                "note": "95% CI -5.5 to 6.2. The abstract gives the difference as 0.03, while the two changes differ by 0.3. The Cochrane review (PMID 21735419) gives a difference of 2.4 points in favour of gabapentin for the same trial, not significant; the reason for the mismatch is not known without the full paper."
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "The registry record gives the status as terminated, without a reason; the paper reports the trial as an 8-week randomised trial with its analysis.",
+        "control_description": "Lactose placebo.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as double-blind, without saying who was masked. According to the Cochrane review, drug and placebo were enclosed in the same opaque capsules. The paper itself was read only as an abstract, so whether the blinding held is not known."
+        },
+        "treatment_delivery": {
+          "schedule": "gabapentin by mouth at a maintenance dose of 900 to 3,600 mg per day for 8 weeks",
+          "duration_weeks": 8,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "no more effective than placebo for the relief of idiopathic subjective tinnitus",
+          "source_ref": "PMID 17438255, abstract"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_MECHANISM"
+        ],
+        "validity_concerns": [
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "The two arms changed by the same amount, and the confidence interval leaves room for a difference of about 6 points at most on a 100-point scale, so this is a fairly clear negative for unselected, troublesome tinnitus. The placebo arm changed by 11 points. Validity: one academic clinic. 20 of 135 subjects are not in the analysis (15%). The end point matches the registry record, which was first submitted in April 2006, two months after the trial ended."
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "nicotine-gum",
+  "name": "Nicotine gum (San Diego State University)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Nicotine polacrilex gum, a nicotinic acetylcholine receptor agonist",
+  "mechanism_source": "general knowledge, not from a source read for this project",
+  "lead_developers": [
+    "San Diego State University"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: there is no trial report, and the registry record cites no preclinical paper.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "One related trial by the same sponsor is not assigned yet (NCT07877701)."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT07772089",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Single-dose nicotine gum crossover",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT07772089",
+          "url": "https://clinicaltrials.gov/study/NCT07772089",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE1/PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": 2,
+          "washout": "at least 72 hours",
+          "note": null
+        },
+        "enrollment": {
+          "count": 29,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov",
+          "note": "actual enrolment as registered"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "Chronic subjective tinnitus of at least 6 months' duration"
+        },
+        "subtype_required": "non-smoking adults (fewer than 100 cigarettes in a lifetime, none in the past year, negative urinary cotinine)",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Psychoacoustic tinnitus loudness match",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "before the gum to up to 2 hours after it",
+            "analysis_population": null,
+            "value_definition": "change within the session, dB sensation level, compared between the two sessions",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "NOT_CHECKED",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Not compared with the registry: there is no reported result to set against the registry record."
+          }
+        ],
+        "results_reported_in": [],
+        "results_note": "No results: none are posted on ClinicalTrials.gov and no paper was found (checked on 2026-12-17). Primary completion was on 2026-08-03.",
+        "control_description": "Sugar-free mint gum matched to the nicotine gum in flavour, colour, shape and texture, chewed in the same way.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant and outcomes assessor, with a matched placebo gum, independent preparation of the gum and a blindfold during administration. There is no report yet, so nothing is known on whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "one 4 mg piece of nicotine polacrilex gum, chewed for 20 minutes at one chew per second, once",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "There is no report, so no cause can be stated.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "SMALL_SAMPLE"
+        ],
+        "rationale_summary": "No result to assess. From the design: 29 participants, one dose, and an outcome measured within two hours, so the trial can show a short-lived change in matched loudness and nothing about treatment. Nicotine in non-smokers has effects a participant may notice, which is a risk for the blinding. Sites are not in the registry file read."
+      }
+    }
+  ]
+}

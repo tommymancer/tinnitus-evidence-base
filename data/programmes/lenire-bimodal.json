@@ -1,0 +1,679 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "lenire-bimodal",
+  "name": "Lenire, sound and tongue stimulation (Neuromod Devices)",
+  "modality": "DEVICE_NEUROMODULATION",
+  "mechanism_or_target": "Bimodal neuromodulation: sound paired with electrical stimulation of the tongue",
+  "mechanism_source": "PMID 33028707 (abstract)",
+  "lead_developers": [
+    "Neuromod Devices Ltd."
+  ],
+  "programme_status": "APPROVED_OR_CLEARED",
+  "programme_status_source": "PMID 39160146, full text: FDA De Novo approval on 2023-03-06 (DEN210033)",
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: the abstracts refer to animal research on sound paired with somatosensory stimulation without naming the papers; the reference lists were not read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "The MuteButton pilot is assigned to this programme because device, design and authors are the same; curator's judgement.",
+      "Three investigator studies of the device at the University of Minnesota are not assigned: NCT05518682, NCT07092033, NCT07158034.",
+      "No trial of this programme has an inert or sham control: the sponsor states that the stimuli are noticeable, so a sham is not possible."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT02426671",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "MuteButton open-label pilot",
+      "trial_role": "OTHER",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02426671",
+          "url": "https://clinicaltrials.gov/study/NCT02426671",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "27310062",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27310062/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "PILOT_OR_FEASIBILITY",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP",
+          "randomised": false,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 60,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov",
+          "note": "the abstract reports 54 who used the device and results for 44"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "tinnitus > 6 months"
+        },
+        "subtype_required": "tinnitus with age- or noise-related sensorineural hearing loss",
+        "stratification": [],
+        "control_type": "SINGLE_ARM_NO_CONTROL",
+        "blinding_quality": "OPEN_LABEL",
+        "treatment_delivery": {
+          "schedule": "10 weeks; daily use, duration not in the abstract",
+          "duration_weeks": 10,
+          "adherence": "68% met the compliance threshold",
+          "device_settings": null
+        },
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "10 weeks of treatment (the registry record says baseline to 12 weeks)",
+            "analysis_population": "split by compliance with the device",
+            "value_definition": "mean change from baseline, points",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "compliant participants",
+                "arm_role": "ACTIVE",
+                "n_analysed": 30,
+                "value": -11.7,
+                "dispersion": null
+              },
+              {
+                "arm": "non-compliant participants",
+                "arm_role": "OTHER",
+                "n_analysed": 14,
+                "value": null,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [
+              {
+                "arm": "compliant participants",
+                "effect_size_type": null,
+                "effect_size": null,
+                "p_value": "< 0.001",
+                "note": null
+              },
+              {
+                "arm": "non-compliant participants",
+                "effect_size_type": null,
+                "effect_size": null,
+                "p_value": null,
+                "note": "no statistical improvement"
+              }
+            ],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "DIFFERENT_DEFINITION",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "No result for the whole cohort in the abstract."
+          }
+        ],
+        "primary_outcome": "UNCLEAR",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "The paper was found by hand; it is not linked from the registry record.",
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Open label, single arm."
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The authors report the result as positive and state no cause of failure.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INCONCLUSIVE_INSUFFICIENT_DATA"
+        ],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "SELECTION_ON_POST_BASELINE_VARIABLE",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "Single arm without a control, so the change cannot be told apart from a placebo response, the natural course or regression to the mean. The result is given only for participants split by how much they used the device, a split made after the start: those who feel better may use the device more. The registry record gives the end point at 12 weeks; the abstract reports 10 weeks."
+      }
+    },
+    {
+      "trial_id": "NCT02669069",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "TENT-A1",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02669069",
+          "url": "https://clinicaltrials.gov/study/NCT02669069",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "33028707",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33028707/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "EXPLORATORY",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 326,
+          "kind": "ENROLLED",
+          "source_ref": "PMID 33028707, abstract",
+          "note": null
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 3,
+          "max_months": 60,
+          "criterion_text": "have been experiencing tinnitus 3 months to 5 years"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "ACTIVE_ARMS_ONLY",
+        "control_description": "Three arms with different stimulation settings, all active; no inert or sham arm.",
+        "blinding_quality": "BLINDED_TO_SETTING_ONLY",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Participants and investigators did not know which setting was given; all participants knew they received a treatment."
+        },
+        "treatment_delivery": {
+          "schedule": "12 weeks of treatment, follow-up to 12 months",
+          "duration_weeks": 12,
+          "adherence": null,
+          "device_settings": null
+        },
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "end of 12 weeks of treatment",
+            "analysis_population": null,
+            "value_definition": "within-arm change from baseline; the abstract gives effect sizes only",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "PS1",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              },
+              {
+                "arm": "PS2",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              },
+              {
+                "arm": "PS3",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [
+              {
+                "arm": "each of the three arms",
+                "effect_size_type": "COHENS_D",
+                "effect_size": "-0.87 to -0.92",
+                "p_value": "< 0.001",
+                "note": null
+              }
+            ],
+            "met": true,
+            "met_basis": "WITHIN_ARM_CHANGE",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus Functional Index",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "end of 12 weeks of treatment",
+            "analysis_population": null,
+            "value_definition": "within-arm change from baseline; the abstract gives effect sizes only",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "PS1",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              },
+              {
+                "arm": "PS2",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              },
+              {
+                "arm": "PS3",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [
+              {
+                "arm": "each of the three arms",
+                "effect_size_type": "COHENS_D",
+                "effect_size": "-0.77 to -0.87",
+                "p_value": "< 0.001",
+                "note": null
+              }
+            ],
+            "met": true,
+            "met_basis": "WITHIN_ARM_CHANGE",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "Met as defined: the primary end points are changes within each arm. The abstract gives no comparison between arms."
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The authors report the result as positive and state no cause of failure.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "NO_INERT_CONTROL"
+        ],
+        "rationale_summary": "The primary end points are improvements within arms that all received an active setting. Without an inert control the size of the placebo response, the natural course and regression to the mean are unknown, so the trial shows improvement during treatment and not an effect of the treatment. Read from the abstract only."
+      }
+    },
+    {
+      "trial_id": "NCT03530306",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "TENT-A2",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT03530306",
+          "url": "https://clinicaltrials.gov/study/NCT03530306",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "35773272",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35773272/",
+          "document": "open-access full text on PubMed Central, searched for design, primary end point and limitations; not read in full",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "UNCLEAR",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 191,
+          "kind": "ENROLLED",
+          "source_ref": "PMID 35773272, full text",
+          "note": "194 randomised; 191 completed enrolment and device fitting"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 3,
+          "max_months": 120,
+          "criterion_text": "subjective tinnitus of 3 months to 10 years"
+        },
+        "subtype_required": "tonal tinnitus",
+        "stratification": [],
+        "control_type": "ACTIVE_ARMS_ONLY",
+        "control_description": "Four arms with different settings, all active; no inert or sham arm. All participants were told they received an active treatment.",
+        "blinding_quality": "BLINDED_TO_SETTING_ONLY",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "The paper calls the design double-blinded because all participants were told they received an active treatment and nobody could tell which arm would do better."
+        },
+        "treatment_delivery": {
+          "schedule": "one hour per day for 12 weeks; settings changed after 6 weeks",
+          "duration_weeks": 12,
+          "adherence": "83.8% compliant",
+          "device_settings": null
+        },
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory and Tinnitus Functional Index",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "6 weeks of treatment",
+            "analysis_population": "arms 1 and 2 (arms 3 and 4 were exploratory)",
+            "value_definition": "change from baseline, within each arm and between the two arms; arm values not extracted",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "arm 1 (PS1 then PS4)",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              },
+              {
+                "arm": "arm 2 (PS6 then PS10)",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": null,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "arm 1 (PS1 then PS4)",
+                  "arm 2 (PS6 then PS10)"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "> 0.0275",
+                "confirmatory": true,
+                "note": "not significant at the level adjusted for multiple comparisons; both arms are active"
+              }
+            ],
+            "within_arm_tests": [
+              {
+                "arm": "arm 1 and arm 2",
+                "effect_size_type": "COHENS_D",
+                "effect_size": "-0.7 to -1.4 over the full treatment period, per arm and measure",
+                "p_value": null,
+                "note": "reported as statistically significant"
+              }
+            ],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "DIFFERENT_DEFINITION",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The within-arm changes were significant in both arms; the registry record lists the Tinnitus Handicap Inventory only."
+          }
+        ],
+        "primary_outcome": "MIXED",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "An exploratory arm had sound only for the first 6 weeks; the authors read it as showing that tongue stimulation is needed."
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The authors report the result as positive. The comparison between the two arms was null; they read it as showing that background noise is not needed.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "Same limit as TENT-A1: the confirmatory result is improvement within arms that all received an active setting, and every participant was told so. The comparison that could isolate tongue stimulation (sound only for 6 weeks) was exploratory."
+      }
+    },
+    {
+      "trial_id": "NCT05227365",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "TENT-A3",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT05227365",
+          "url": "https://clinicaltrials.gov/study/NCT05227365",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "39160146",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39160146/",
+          "document": "open-access full text on PubMed Central (PMC11333749), read in full",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "CONFIRMATORY",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP_FIXED_SEQUENCE",
+          "randomised": false,
+          "periods": 2,
+          "washout": "none",
+          "note": "6 weeks of sound only, then 6 weeks of sound and tongue stimulation, in that order for everyone."
+        },
+        "enrollment": {
+          "count": 112,
+          "kind": "ENROLLED",
+          "source_ref": "PMID 39160146, full text",
+          "note": "three sites in three countries; 111 attended the interim visit and 105 the final visit; missing values imputed"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 3,
+          "max_months": 120,
+          "criterion_text": "tinnitus duration greater than or equal to 3 months and less than or equal to 10 years"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "SEVERITY",
+            "role": "PRESPECIFIED_SUBGROUP",
+            "description": "Tinnitus Handicap Inventory of 38 or more at the interim visit. Analysis by severity group was recommended by the FDA; the threshold was chosen from real-world data of a clinic."
+          }
+        ],
+        "control_type": "ACTIVE_CONTROL",
+        "control_description": "The comparator is the first stage: 6 weeks of sound only in the same participants, before the 6 weeks of sound and tongue stimulation, without washout.",
+        "blinding_quality": "OPEN_LABEL",
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "No masking; the authors state that a sham is not possible because both stimuli are noticeable."
+        },
+        "treatment_delivery": {
+          "schedule": "one hour per day for 12 weeks; first 6 weeks sound only",
+          "duration_weeks": 12,
+          "adherence": "at least 18 hours of use in the stage: 92.0% in stage 1, 82.4% in stage 2",
+          "device_settings": null
+        },
+        "target_engagement_status": "NOT_MEASURED",
+        "target_engagement_method": "The full text reports no measure of a change in neural activity.",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory responders",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "within each 6-week stage",
+            "analysis_population": "full cohort, and participants with a score of 38 or more at the interim visit",
+            "value_definition": "percentage of participants improving by at least 7 points within the stage; stage 2 counts further improvement after stage 1",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "stage 2 (sound and tongue stimulation), full cohort",
+                "arm_role": "ACTIVE",
+                "n_analysed": 112,
+                "value": 43.3,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 4.8,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "stage 1 (sound only), full cohort",
+                "arm_role": "CONTROL",
+                "n_analysed": 112,
+                "value": 63.3,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 4.6,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "stage 2 (sound and tongue stimulation), score 38 or more",
+                "arm_role": "ACTIVE",
+                "n_analysed": 44,
+                "value": 58.6,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 7.7,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "stage 1 (sound only), score 38 or more",
+                "arm_role": "CONTROL",
+                "n_analysed": 44,
+                "value": 43.2,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 7.5,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "stage 2 (sound and tongue stimulation), full cohort",
+                  "stage 1 (sound only), full cohort"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": null,
+                "confirmatory": true,
+                "note": "no superiority; the paper says the primary end point was not achieved in the full cohort"
+              },
+              {
+                "arms_compared": [
+                  "stage 2 (sound and tongue stimulation), score 38 or more",
+                  "stage 1 (sound only), score 38 or more"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.022",
+                "confirmatory": null,
+                "note": "the analysis on which the authors base the claim of efficacy; one-sided test at 0.025 of the stage 2 rate against the point estimate of the stage 1 rate"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The two stages are the same participants in a fixed order, not two groups. The registry record describes this comparison for all participants and does not mention the analysis by severity group (record as downloaded; its history was not checked)."
+          }
+        ],
+        "primary_outcome": "MIXED",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "The paper says these results led to the FDA De Novo approval of 2023-03-06 (DEN210033)."
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "which is not observed in the full cohort across all severity groups",
+          "source_ref": "PMID 39160146, abstract"
+        },
+        {
+          "category": "DESIGN_OR_ANALYSIS_LIMITATION",
+          "verbatim_quote": "a sham control is not possible",
+          "source_ref": "PMID 39160146, full text, Discussion"
+        }
+      ],
+      "level_2_note": "The second quotation is the authors' reason for the design, not a cause of the outcome.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "SELECTION_ON_POST_BASELINE_VARIABLE",
+          "ORDER_CONFOUNDED_WITH_TIME"
+        ],
+        "rationale_summary": "In the full cohort fewer participants responded in the bimodal stage (43.3%) than in the sound-only stage (63.3%). The positive result is in participants still at 38 points or more at the interim visit. That group is selected on the outcome of stage 1: it leaves out those who improved most with sound only, which lowers the stage 1 rate (43.2% against 63.3% in the full cohort) and favours stage 2 by construction. The order is fixed and there is no washout, so time and stage are confounded, and nobody was masked. The test treats the stage 1 rate as a fixed number and leaves out its uncertainty (standard error 7.5 points): with both standard errors counted, and the stages taken as independent, the difference of 15.4 points is about 1.4 standard errors, which would not be significant (curator's calculation). The stages are the same people, so this is a rough check and not a reanalysis."
+      }
+    }
+  ]
+}

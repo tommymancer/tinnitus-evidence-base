@@ -1,0 +1,33 @@
+trial_id,programme_id,trial_label
+NCT00405886,neramexane,phase II dose-finding
+NCT00739635,neramexane,MRZ 92579/TI/3001
+NCT00772980,neramexane,MRZ 92579/TI/3002
+NCT00955799,neramexane,MRZ 92579/TI/3003
+NCT00827008,neramexane,"MRZ 92579/TI/3004, open-label extension"
+NCT00860808,am-101-esketamine,TACTT0
+NCT01270282,am-101-esketamine,TACTT1
+NCT01803646,am-101-esketamine,TACTT2
+NCT02040194,am-101-esketamine,TACTT3
+NCT01934010,am-101-esketamine,"AMPACT1, open-label extension"
+NCT02040207,am-101-esketamine,"AMPACT2, open-label extension"
+NCT03918109,oto-313-gacyclidine,phase 1/2
+NCT04829214,oto-313-gacyclidine,phase 2
+NCT02315508,aut00063,QUIET-1
+NCT01302873,bgg492-selurampanel,
+NCT00394056,vestipitant,
+NCT00257270,gabapentin,Southern Illinois University
+NCT00317850,gabapentin,Washington University
+NCT00666809,vardenafil,
+NCT02737670,sulodexide,
+NCT00683644,zinc,
+NCT04210310,oxytocin-nasal,
+NCT03336398,ketamine-iv,
+NCT05645432,brexanolone,
+NCT05650645,incobotulinumtoxin-a,
+NCT07772089,nicotine-gum,
+NCT02426671,lenire-bimodal,MuteButton open-label pilot
+NCT02669069,lenire-bimodal,TENT-A1
+NCT03530306,lenire-bimodal,TENT-A2
+NCT05227365,lenire-bimodal,TENT-A3
+NCT02974543,michigan-bisensory,pilot crossover
+NCT03621735,michigan-bisensory,second crossover

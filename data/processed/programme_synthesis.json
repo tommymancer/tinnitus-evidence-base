@@ -1,0 +1,265 @@
+{
+  "scope": {
+    "programmes": 17,
+    "trials": 32,
+    "primary_endpoints": 48,
+    "trials_by_modality": {
+      "DEVICE_NEUROMODULATION": 6,
+      "DRUG": 26
+    },
+    "enrolled": 6510,
+    "enrolled_without_extensions": 4948
+  },
+  "primary_outcome": {
+    "MECHANISM_ONLY": 1,
+    "MET": 3,
+    "MIXED": 4,
+    "NOT_ANALYSED": 2,
+    "NOT_MET": 14,
+    "NO_RESULT": 2,
+    "SAFETY_ONLY": 4,
+    "UNCLEAR": 2
+  },
+  "efficacy_verdicts": {
+    "trials": 23,
+    "by_outcome": {
+      "MET": 3,
+      "MIXED": 4,
+      "NOT_MET": 14,
+      "UNCLEAR": 2
+    },
+    "by_modality": {
+      "DEVICE_NEUROMODULATION": {
+        "MET": 2,
+        "MIXED": 3,
+        "UNCLEAR": 1
+      },
+      "DRUG": {
+        "MET": 1,
+        "MIXED": 1,
+        "NOT_MET": 14,
+        "UNCLEAR": 1
+      }
+    },
+    "by_control_type": {
+      "ACTIVE_ARMS_ONLY": {
+        "MET": 1,
+        "MIXED": 1
+      },
+      "ACTIVE_CONTROL": {
+        "MIXED": 1
+      },
+      "PLACEBO_DRUG": {
+        "MET": 1,
+        "MIXED": 1,
+        "NOT_MET": 14,
+        "UNCLEAR": 1
+      },
+      "SHAM_BLINDED": {
+        "MET": 1,
+        "MIXED": 1
+      },
+      "SINGLE_ARM_NO_CONTROL": {
+        "UNCLEAR": 1
+      }
+    },
+    "by_blinding_quality": {
+      "BLINDED_TO_SETTING_ONLY": {
+        "MET": 1,
+        "MIXED": 1
+      },
+      "DOUBLE_OR_MORE_BLINDED": {
+        "MET": 2,
+        "MIXED": 2,
+        "NOT_MET": 14
+      },
+      "OPEN_LABEL": {
+        "MIXED": 1,
+        "UNCLEAR": 1
+      },
+      "SINGLE_BLINDED": {
+        "UNCLEAR": 1
+      }
+    },
+    "by_onset_window": {
+      "CHRONIC_ADMITTED": {
+        "MET": 2,
+        "MIXED": 4,
+        "NOT_MET": 5,
+        "UNCLEAR": 2
+      },
+      "CHRONIC_EXCLUDED": {
+        "NOT_MET": 8
+      },
+      "NO_CRITERION": {
+        "MET": 1,
+        "NOT_MET": 1
+      }
+    },
+    "acute_admitted": {
+      "NOT_MET": 5
+    },
+    "by_subtype_required": {
+      "NO": {
+        "MET": 2,
+        "MIXED": 2,
+        "NOT_MET": 7,
+        "UNCLEAR": 1
+      },
+      "YES": {
+        "MET": 1,
+        "MIXED": 2,
+        "NOT_MET": 7,
+        "UNCLEAR": 1
+      }
+    },
+    "papers": {
+      "MET": {
+        "trials_with_paper": 3,
+        "trials_without_paper": 0,
+        "enrolled_with_paper": 471,
+        "enrolled_without_paper": 0
+      },
+      "MIXED": {
+        "trials_with_paper": 4,
+        "trials_without_paper": 0,
+        "enrolled_with_paper": 498,
+        "enrolled_without_paper": 0
+      },
+      "NOT_MET": {
+        "trials_with_paper": 9,
+        "trials_without_paper": 5,
+        "enrolled_with_paper": 1326,
+        "enrolled_without_paper": 2356
+      },
+      "UNCLEAR": {
+        "trials_with_paper": 2,
+        "trials_without_paper": 0,
+        "enrolled_with_paper": 99,
+        "enrolled_without_paper": 0
+      }
+    },
+    "without_validity_concerns": {
+      "NOT_MET": [
+        "NCT01803646",
+        "NCT04829214"
+      ]
+    }
+  },
+  "confirmatory_comparisons_against_placebo_or_sham": {
+    "comparisons": 28,
+    "favours_active": 14,
+    "favours_control": 6,
+    "direction_unknown": 8,
+    "favours_active_and_p_below_0_05": 4,
+    "trials": 17
+  },
+  "programmes_with_more_than_one_trial": {
+    "am-101-esketamine": {
+      "NCT00860808": "NOT_MET",
+      "NCT01270282": "NOT_MET",
+      "NCT01803646": "NOT_MET",
+      "NCT02040194": "NOT_MET",
+      "NCT01934010": "SAFETY_ONLY",
+      "NCT02040207": "SAFETY_ONLY"
+    },
+    "gabapentin": {
+      "NCT00257270": "UNCLEAR",
+      "NCT00317850": "NOT_MET"
+    },
+    "lenire-bimodal": {
+      "NCT02426671": "UNCLEAR",
+      "NCT02669069": "MET",
+      "NCT03530306": "MIXED",
+      "NCT05227365": "MIXED"
+    },
+    "michigan-bisensory": {
+      "NCT02974543": "MET",
+      "NCT03621735": "MIXED"
+    },
+    "neramexane": {
+      "NCT00405886": "NOT_MET",
+      "NCT00739635": "NOT_MET",
+      "NCT00772980": "NOT_MET",
+      "NCT00955799": "NOT_MET",
+      "NCT00827008": "NOT_ANALYSED"
+    },
+    "oto-313-gacyclidine": {
+      "NCT03918109": "SAFETY_ONLY",
+      "NCT04829214": "NOT_MET"
+    }
+  },
+  "validity_concerns": {
+    "ANALYSIS_CHANGED_AFTER_START": 4,
+    "HIGH_ATTRITION": 7,
+    "NO_BLINDING": 7,
+    "NO_INERT_CONTROL": 8,
+    "ORDER_CONFOUNDED_WITH_TIME": 3,
+    "OTHER": 2,
+    "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY": 9,
+    "SELECTION_ON_POST_BASELINE_VARIABLE": 5,
+    "SINGLE_CENTRE": 8,
+    "SMALL_SAMPLE": 10
+  },
+  "declared_causes": {
+    "DESIGN_OR_ANALYSIS_LIMITATION": 5,
+    "DOSE_OR_PROTOCOL": 4,
+    "ENDPOINT_INSENSITIVITY": 2,
+    "HIGH_PLACEBO_RESPONSE": 3,
+    "LACK_OF_EFFICACY": 11,
+    "OTHER": 2,
+    "PRECLINICAL_MODEL_VALIDITY": 1,
+    "RECRUITMENT_OR_FUNDING": 1,
+    "SAFETY_OR_TOLERABILITY": 1,
+    "SUBGROUP_HETEROGENEITY": 6
+  },
+  "trials_declaring_cause": {
+    "DESIGN_OR_ANALYSIS_LIMITATION": 4,
+    "DOSE_OR_PROTOCOL": 4,
+    "ENDPOINT_INSENSITIVITY": 2,
+    "HIGH_PLACEBO_RESPONSE": 3,
+    "LACK_OF_EFFICACY": 11,
+    "OTHER": 2,
+    "PRECLINICAL_MODEL_VALIDITY": 1,
+    "RECRUITMENT_OR_FUNDING": 1,
+    "SAFETY_OR_TOLERABILITY": 1,
+    "SUBGROUP_HETEROGENEITY": 6
+  },
+  "hypotheses": {
+    "EARLIER_SIGNAL_NOT_REPLICATED": 5,
+    "EXCESSIVE_PLACEBO_OR_WEAK_SHAM": 2,
+    "INCONCLUSIVE_INSUFFICIENT_DATA": 5,
+    "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT": 6,
+    "NOT_AN_EFFICACY_TRIAL": 6,
+    "PRECLINICAL_TRANSLATION_GAP": 1,
+    "UNDERPOWERED_OR_DESIGN_FLAW": 6,
+    "WRONG_ENDPOINT_PSYCHOACOUSTIC_VS_PATIENT_REPORTED": 1,
+    "WRONG_MECHANISM": 11,
+    "WRONG_SUBTYPE": 1,
+    "WRONG_TIMING_ACUTE_VS_CHRONIC": 1
+  },
+  "target_engagement_status": {
+    "EXPOSURE_ONLY": 9,
+    "NOT_MEASURED": 4,
+    "NOT_REPORTED": 19
+  },
+  "blinding_success_check": {
+    "INFORMALLY_REPORTED": 4,
+    "NOT_APPLICABLE": 7,
+    "NOT_LOOKED_FOR": 18,
+    "NOT_REPORTED": 3
+  },
+  "registry_match": {
+    "DIFFERENT_DEFINITION": 5,
+    "DIFFERENT_ROLE": 6,
+    "NOT_CHECKED": 6,
+    "SAME": 31
+  },
+  "reporting": {
+    "with_results": 30,
+    "with_paper": 20,
+    "without_paper": 10,
+    "no_results": 2
+  },
+  "enrolled_in_trials_without_paper": 3993
+}

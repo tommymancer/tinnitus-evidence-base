@@ -1,0 +1,140 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "sulodexide",
+  "name": "Sulodexide (Saint Joseph University, Beirut)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral sulodexide, a glycosaminoglycan mixture with antithrombotic action",
+  "mechanism_source": "general knowledge, not from a source read for this project",
+  "lead_developers": [
+    "Saint Joseph University, Beirut"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read. Sulodexide is an approved drug.",
+      "No other tinnitus trial of this drug is in the catalogue.",
+      "Outside the catalogue: a randomised trial without placebo gave sulodexide with melatonin to one of three groups of 34 (PMID 20111618 and 19589291, 2009, abstracts read).",
+      "The full paper of NCT02737670 (PMID 29712507) is behind a paywall and no open copy was found on 2026-12-22. It is the only drug trial here that met its end point, so its effect size, withdrawals and blinding still need to be read."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT02737670",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Sulodexide monotherapy trial",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02737670",
+          "url": "https://clinicaltrials.gov/study/NCT02737670",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "29712507",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29712507/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 124,
+          "kind": "TREATED",
+          "source_ref": "PMID 29712507, abstract",
+          "note": "63 with sulodexide and 61 with placebo; the registry record gives 126 enrolled"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "CHRONIC"
+          ],
+          "min_months": 12,
+          "max_months": null,
+          "criterion_text": "Tinnitus for minimum of 1 year"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Inventory",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "day 0 to day 40",
+            "analysis_population": null,
+            "value_definition": "change in score; no values in the abstract",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "sulodexide",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.03",
+                "confirmatory": true,
+                "note": "The abstract says the score decreased more with sulodexide; it gives no values. Counted as confirmatory because this is the one primary outcome in the registry record."
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "The Mini-Tinnitus Questionnaire also decreased more with sulodexide (P < .01). The abstract gives no effect size.",
+        "control_description": "Placebo tablet, one each morning and evening for 40 days.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant, care provider, investigator and outcomes assessor. Only the abstract was read, and it does not say whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "25 mg by mouth each morning and evening for 40 days",
+          "duration_weeks": 5.7,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The trial met its primary end point, and the abstract states no limitation.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "SINGLE_CENTRE",
+          "OTHER"
+        ],
+        "rationale_summary": "A positive result on the registered end point, with no effect size in the abstract and no second placebo-controlled trial of the drug alone found. Validity: one hospital; OTHER stands for the abstract's statement that the observations were collected from the patients' medical records, which fits badly with a prospective blinded trial. The trial was registered in April 2016 and gives August 2014 as its start. The inclusion criteria in the registry record list both the absence of any disease explaining the tinnitus and noise-induced hearing loss. Withdrawals could not be assessed from the abstract."
+      }
+    }
+  ]
+}

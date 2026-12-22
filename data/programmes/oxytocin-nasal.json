@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "oxytocin-nasal",
+  "name": "Oxytocin nasal spray (NYU Langone)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Intranasal oxytocin; no target stated in the registry record",
+  "mechanism_source": "ClinicalTrials.gov NCT04210310",
+  "lead_developers": [
+    "NYU Langone Health"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: there is no trial report, and the registry record cites no preclinical paper.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "One more oxytocin trial in the catalogue is not assigned yet (NCT02508220)."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT04210310",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "High-dose intranasal oxytocin pilot",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT04210310",
+          "url": "https://clinicaltrials.gov/study/NCT04210310",
+          "document": "results posted 2022-10-05",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "TERMINATED",
+        "why_stopped_ctgov": "PI departure from the institution.",
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": "The official title calls it a pilot, proof-of-concept study; the registry gives phase 3."
+        },
+        "enrollment": {
+          "count": 33,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "32 started with oxytocin and 1 with placebo, as the record posts them"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "continuous perception of subjective tinnitus for >= 6 months duration"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus loudness on a visual analogue scale, 0 to 10",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "baseline to week 9",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "No data: the record says the outcome was not collected. The registry record is the only source, so there is nothing to differ from it."
+          }
+        ],
+        "primary_outcome": "NOT_ANALYSED",
+        "results_reported_in": [
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "The record says that the study team left the institution, that no outcome data were collected or analysed and that all participants were lost to follow-up. Adverse events are posted: one serious event among 32 with oxytocin.",
+        "control_description": "Placebo nasal spray with the same base and no oxytocin, in identical-looking bottles, on the same schedule.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant and investigator. The record reports no outcome data and nothing on whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "one spray in one nostril four times a day (oxytocin 45 units per 0.1 mL); the outcome was due at week 9",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "OTHER",
+          "verbatim_quote": "PI departure from the institution.",
+          "source_ref": "ClinicalTrials.gov NCT04210310, why stopped"
+        }
+      ],
+      "level_2_note": "The quotation is the registry's reason for stopping. There is no paper.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INCONCLUSIVE_INSUFFICIENT_DATA"
+        ],
+        "validity_concerns": [
+          "HIGH_ATTRITION",
+          "SMALL_SAMPLE"
+        ],
+        "rationale_summary": "The trial produced no outcome data, so it says nothing about oxytocin. Validity: all 33 participants are posted as lost to follow-up; the posted flow has 32 participants with oxytocin and 1 with placebo, which does not look like a randomised parallel trial as registered. Sites are not in the registry file read."
+      }
+    }
+  ]
+}

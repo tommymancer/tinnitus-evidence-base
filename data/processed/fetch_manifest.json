@@ -1,0 +1,27 @@
+{
+  "source": "ClinicalTrials.gov API v2",
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "query": {
+    "query.cond": "tinnitus",
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL"
+  },
+  "fields": [
+    "IdentificationModule",
+    "StatusModule",
+    "SponsorCollaboratorsModule",
+    "DescriptionModule",
+    "ConditionsModule",
+    "DesignModule",
+    "ArmsInterventionsModule",
+    "OutcomesModule",
+    "EligibilityModule",
+    "ReferencesModule",
+    "HasResults"
+  ],
+  "fetched_at_utc": "2026-12-17T08:13:59Z",
+  "registry_api_version": "2.0.5",
+  "registry_data_timestamp": "2026-12-16T10:00:05",
+  "total_count": 395,
+  "raw_file": "data/raw/ctgov_interventional_tinnitus.json",
+  "raw_sha256": "30b28d27635ffc4a4bee547f21fb637cda15cf4667bdbbf5766e775cbd0d1e64"
+}

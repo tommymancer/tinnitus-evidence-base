@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>A structured evidence base of tinnitus trials: one-page summary</title>
+<style>
+@page { size: A4; margin: 15mm 18mm 13mm; }
+body { font: 9.8pt/1.4 "Helvetica Neue", Arial, sans-serif; color: #1b1f24; margin: 0 auto; max-width: 174mm; }
+h1 { font-size: 17pt; line-height: 1.2; margin: 0 0 1.5mm; }
+.by { color: #57606a; margin: 0 0 4mm; }
+h2 { font-size: 11pt; margin: 4mm 0 1.2mm; }
+p { margin: 0 0 2mm; }
+ul { margin: 0; padding-left: 4.5mm; }
+li { margin: 0 0 1.2mm; }
+table { border-collapse: collapse; width: 100%; margin: 1mm 0 2mm; }
+th, td { padding: 1mm 2mm; border-bottom: 0.3mm solid #d0d7de; text-align: right; font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 600; }
+.terms { font-size: 8.3pt; line-height: 1.35; color: #57606a; margin-top: 3.5mm; border-top: 0.3mm solid #d0d7de; padding-top: 2mm; }
+</style>
+</head>
+<body>
+<h1>A structured evidence base of tinnitus trials</h1>
+<p class="by">One-page summary of work in progress. Tommaso Marson, 22 December 2026.</p>
+
+<p>The aim is to make it easy to see what has been tried for tinnitus, how it was tested, and why it did not work. <strong>The records were compiled with the help of an AI model and have not been reviewed by an expert.</strong></p>
+
+<h2>What it holds</h2>
+<p>A catalogue of 796 registered interventional trials from ClinicalTrials.gov and the WHO registry platform, and detailed records for 32 of them, in 17 programmes. The 32 are the 26 finished or stopped phase 2 and phase 3 drug trials on ClinicalTrials.gov for non-pulsatile tinnitus, and six trials of two devices, Lenire and the Michigan bisensory device, chosen by hand.</p>
+<p>Each record gives the design, time since onset, control, blinding, primary end points with values, whether they match the registry, and the reasons the authors gave for the result. Facts, authors' statements and the curator's interpretation are kept apart. Every record names its sources and how deeply each was read.</p>
+
+<h2>What the 32 trials show so far</h2>
+<table>
+<tr><th>Primary efficacy end point</th><th>Met</th><th>Mixed</th><th>Unclear</th><th>Not met</th></tr>
+<tr><td>Drug trials with a verdict (17)</td><td>1</td><td>1</td><td>1</td><td>14</td></tr>
+<tr><td>Device trials with a verdict (6)</td><td>2</td><td>3</td><td>1</td><td>0</td></tr>
+</table>
+<p>The other nine tested safety or mechanism, had no usable efficacy analysis, or have no results yet. The two rows should not be compared: all 17 drug trials had a placebo, but only two of the six device trials had a sham.</p>
+<ul>
+<li><strong>No positive result has been repeated by an independent group</strong> among these trials.</li>
+<li><strong>Early signals did not hold.</strong> For neramexane, AM-101 and OTO-313, a signal from a secondary measure, a subgroup or a post hoc analysis was not confirmed in later trials.</li>
+<li><strong>Some negative results are hard to find.</strong> For five of the 14 negative trials, with 64% of the participants in the 14, the efficacy result was found only in a registry or a sponsor synopsis, not in a paper. They are the phase III trials of neramexane (three) and AM-101 (two).</li>
+<li><strong>The reason for failure stays open.</strong> In the sources read, none of the 32 trials shows that the treatment acted on its intended target. A wrong target and too little drug at the right target cannot be told apart.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>For 13 of the 32 trials the paper was read only as an abstract, so some design details may be missing from the record and not from the trial. This includes sulodexide, the one drug trial that met its end point.</li>
+<li>Papers on the five negative phase III trials were searched in five databases. For the other trials only PubMed was searched, so some papers may have been missed.</li>
+<li>One reader recorded both design and results. The counts are descriptive, and the trials are few and differ in many ways.</li>
+</ul>
+
+<h2>How it could be used</h2>
+<ul>
+<li>As a starting point for a review: trials already identified, linked across registries and extracted.</li>
+<li>As a record of what earlier programmes left unmeasured, when a new trial is planned.</li>
+<li>As a format to extend to other treatments, such as sound therapy, CBT or magnetic stimulation.</li>
+</ul>
+<p style="margin-top:2mm">The records are JSON files with a documented schema. The records and a longer draft report with a table of all 32 trials are at github.com/tommymancer/tinnitus-evidence-base.</p>
+
+<p class="terms">Includes data from the WHO International Clinical Trials Registry Platform (ICTRP), processed on 17 December 2026, whose terms exclude commercial and promotional use. The neramexane phase III results come from sponsor synopses that are the property of Merz Pharmaceuticals GmbH and may not be used commercially without written permission.</p>
+</body>
+</html>

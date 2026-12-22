@@ -1,0 +1,386 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "oto-313-gacyclidine",
+  "name": "OTO-313, gacyclidine (Otonomy)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Intratympanic gacyclidine, an NMDA receptor antagonist",
+  "mechanism_source": "general knowledge, not from a source read for this project",
+  "lead_developers": [
+    "Otonomy, Inc."
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-20",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "Third programme in the catalogue built on NMDA receptor antagonism, after Neramexane and AM-101."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT03918109",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Phase 1/2 safety and exploratory efficacy study",
+      "trial_role": "SAFETY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT03918109",
+          "url": "https://clinicaltrials.gov/study/NCT03918109",
+          "document": "results posted 2022-12-23",
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "34629442",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34629442/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE1/PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 43,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "started: Part A 6 OTO-313 and 2 placebo; Part B 17 OTO-313 and 18 placebo"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE",
+            "SUBACUTE"
+          ],
+          "min_months": 1,
+          "max_months": 6,
+          "criterion_text": "tinnitus duration 1 to 6 months (abstract); the registry record gives no duration"
+        },
+        "subtype_required": "unilateral tinnitus likely of cochlear origin (e.g. with sensorineural hearing loss, after noise or other cochlear trauma, ototoxic drugs)",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma pharmacokinetics (registered objective; its results were not read)",
+        "primary_endpoints": [
+          {
+            "instrument": "Pure tone average hearing threshold (1, 2 and 4 kHz)",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "end of study: day 29 (Part A) or day 57 (Part B)",
+            "analysis_population": null,
+            "value_definition": "mean change from baseline, dB; negative is improvement",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "Part A OTO-313",
+                "arm_role": "ACTIVE",
+                "n_analysed": 6,
+                "value": -0.3,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 2.66,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "Part A placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 2,
+                "value": 0.71,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 2.5,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "Part B OTO-313",
+                "arm_role": "ACTIVE",
+                "n_analysed": 14,
+                "value": -0.8,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 6.44,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "Part B placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 15,
+                "value": 0.3,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 6.95,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "No statistical test is posted."
+          },
+          {
+            "instrument": "Tympanic membrane perforation in the treated ear (otoscopy)",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "end of study: day 29 (Part A) or day 57 (Part B)",
+            "analysis_population": null,
+            "value_definition": "participants with a perforation",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "Part A OTO-313",
+                "arm_role": "ACTIVE",
+                "n_analysed": 6,
+                "value": 0,
+                "dispersion": null
+              },
+              {
+                "arm": "Part A placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 2,
+                "value": 0,
+                "dispersion": null
+              },
+              {
+                "arm": "Part B OTO-313",
+                "arm_role": "ACTIVE",
+                "n_analysed": 14,
+                "value": 0,
+                "dispersion": null
+              },
+              {
+                "arm": "Part B placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 15,
+                "value": 0,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "SAFETY_ONLY",
+        "results_reported_in": [
+          "CTGOV_RESULTS",
+          "PAPER"
+        ],
+        "results_note": "Efficacy was exploratory. The paper reports an ad hoc responder analysis: improvement of at least 13 points on the Tinnitus Functional Index at both weeks 4 and 8 in 6 of 14 with OTO-313 against 2 of 16 with placebo (p < 0.05).",
+        "control_description": "Injection through the eardrum of the vehicle alone (0.2 mL of medium chain triglycerides).",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant, investigator and outcomes assessor. The abstract and the registry record were read; whether the blinding held was not looked for."
+        },
+        "treatment_delivery": {
+          "schedule": "a single intratympanic injection of 0.2 mL: 0.11 mg of gacyclidine in Part A, 0.32 mg in Part B",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The primary end points are safety and the sources state no cause. The authors read the exploratory efficacy result as support for further development.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "SMALL_SAMPLE"
+        ],
+        "rationale_summary": "Safety study. The efficacy claim rests on a responder analysis defined after the fact in 30 participants, so it generates a hypothesis and does not test one. The phase 2 trial tested the same responder definition and did not confirm it. Validity: 8 participants in Part A, at one site, and 35 in Part B (17 and 18 per group). 4 of 43 did not complete (9%). The safety end points match the registry record, which carries the results."
+      }
+    },
+    {
+      "trial_id": "NCT04829214",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Phase 2 efficacy study",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT04829214",
+          "url": "https://clinicaltrials.gov/study/NCT04829214",
+          "document": "results posted 2023-01-06",
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "37341760",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37341760/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 153,
+          "kind": "RANDOMISED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "77 OTO-313, 76 placebo"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE",
+            "SUBACUTE"
+          ],
+          "min_months": 2,
+          "max_months": 12,
+          "criterion_text": "tinnitus of 2-12 months duration (abstract); 'early-onset' in the registry record"
+        },
+        "subtype_required": "unilateral tinnitus likely of cochlear origin (e.g. with sensorineural hearing loss, after noise or other cochlear trauma, ototoxic drugs)",
+        "stratification": [
+          {
+            "factor": "TIME_SINCE_ONSET",
+            "role": "PRESPECIFIED_SUBGROUP",
+            "description": "pre-specified strata: 2 to 6 months and more than 6 to 12 months"
+          },
+          {
+            "factor": "SEVERITY",
+            "role": "PRESPECIFIED_SUBGROUP",
+            "description": "pre-specified strata: baseline Tinnitus Functional Index 32 to 53 and 54 to 100"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Functional Index responders",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "weeks 4 and 8 (both visits)",
+            "analysis_population": "full analysis set",
+            "value_definition": "participants with an improvement of at least 13 points at both visits",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "OTO-313",
+                "arm_role": "ACTIVE",
+                "n_analysed": 77,
+                "value": 20,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 76,
+                "value": 27,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "OTO-313",
+                  "placebo"
+                ],
+                "between_group_difference": -10.2,
+                "favours_active": false,
+                "p_value": "0.385",
+                "confirmatory": true,
+                "note": "risk difference in percentage points, OTO-313 minus placebo (95% CI -26 to 5); Mantel-Haenszel test"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "CTGOV_RESULTS",
+          "PAPER"
+        ],
+        "results_note": null,
+        "control_description": "A single intratympanic injection of the vehicle alone (0.2 mL of medium chain triglycerides).",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant, investigator and outcomes assessor. The abstract and the registry record were read; whether the blinding held was not looked for."
+        },
+        "treatment_delivery": {
+          "schedule": "a single intratympanic injection of 0.2 mL of gacyclidine solution, 0.16 mg/mL as the registry record gives it",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "HIGH_PLACEBO_RESPONSE",
+          "verbatim_quote": "due in part to a high placebo response",
+          "source_ref": "PMID 37341760, abstract, Conclusions"
+        },
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "did not demonstrate a significant treatment benefit relative to placebo",
+          "source_ref": "PMID 37341760, abstract, Conclusions"
+        },
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "numerically favored OTO-313 in patients in the ≥ 2 to ≤ 6 months strata",
+          "source_ref": "PMID 37341760, abstract, Results"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "EARLIER_SIGNAL_NOT_REPLICATED",
+          "EXCESSIVE_PLACEBO_OR_WEAK_SHAM",
+          "WRONG_TIMING_ACUTE_VS_CHRONIC",
+          "WRONG_MECHANISM"
+        ],
+        "validity_concerns": [],
+        "rationale_summary": "The responder rate was lower with the drug (20 of 77) than with placebo (27 of 76), so the result is not only a placebo response that hid an effect: the point estimate is against the drug. The earlier signal came from an ad hoc analysis of 30 participants. The trial widened the duration of tinnitus from 1-6 to 2-12 months; the authors report a numerical advantage in the 2-6 month stratum, not significant. Target engagement is not reported. This is the third NMDA antagonist programme in the catalogue without a confirmed effect. Validity: none of the listed concerns was found. 11 of 153 randomised did not complete the follow-up (7%); 36 centres enrolled participants; the end point matches the registry record, which carries the results."
+      }
+    }
+  ]
+}

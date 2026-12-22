@@ -1,0 +1,131 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "ketamine-iv",
+  "name": "Ketamine infusion (New York State Psychiatric Institute)",
+  "modality": "DRUG",
+  "mechanism_or_target": "NMDA receptor antagonist given by infusion",
+  "mechanism_source": "ClinicalTrials.gov NCT03336398 (title and outcome description)",
+  "lead_developers": [
+    "New York State Psychiatric Institute"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: there is no trial report, and the registry record cites no preclinical paper.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "Same target class as AM-101 and OTO-313, by a different route.",
+      "One more ketamine trial in the catalogue is not assigned yet (ACTRN12621000119897)."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT03336398",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Ketamine infusion with magnetic resonance spectroscopy",
+      "trial_role": "MECHANISTIC",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT03336398",
+          "url": "https://clinicaltrials.gov/study/NCT03336398",
+          "document": "results posted 2026-03-25",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP_FIXED_SEQUENCE",
+          "randomised": false,
+          "periods": 2,
+          "washout": null,
+          "note": "Saline scan first and ketamine scan on a later day, in that order for everyone; the saline day served as a test-retest measure."
+        },
+        "enrollment": {
+          "count": 42,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "41 received saline and 39 ketamine"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "at least 6 months duration"
+        },
+        "subtype_required": "tinnitus with at least mild sensorineural hearing loss; Tinnitus Handicap Inventory of 32 or more and minimum masking level of 5 dB or more",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "OPEN_LABEL",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": "GABA and Glx in the auditory cortex by magnetic resonance spectroscopy are the primary outcome. The values are posted with p = 0.05 for a comparison the record does not describe, so the record gives no verdict on whether ketamine changed them.",
+        "primary_endpoints": [
+          {
+            "instrument": "GABA and Glx in the auditory cortex by 3T magnetic resonance spectroscopy",
+            "endpoint_type": "MECHANISM",
+            "role": "PRIMARY",
+            "timepoint": "two frames before the infusion and six frames over 40 minutes after it",
+            "analysis_population": "participants who completed the scans with ketamine (39)",
+            "value_definition": "ratio to tissue water, mean per frame; not stored as arm values because each scan has eight frames",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [
+              {
+                "arm": "ketamine scan",
+                "effect_size_type": null,
+                "effect_size": null,
+                "p_value": "0.05",
+                "note": "Mixed model; the record does not say which comparison the p value belongs to."
+              }
+            ],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Ketamine day, first to last frame: GABA 2.14 (SD 0.21) to 2.11 (0.22), Glx 11.90 (0.79) to 11.53 (1.35). Saline day: GABA 2.11 (0.19) to 2.05 (0.20), Glx 11.92 (1.01) to 11.77 (1.55). No rule for success is given."
+          }
+        ],
+        "primary_outcome": "MECHANISM_ONLY",
+        "results_reported_in": [
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "No paper found. Adverse events: 3 of 42 on the ketamine day and 1 of 42 on the saline day, none serious.",
+        "control_description": "Saline infusion on an earlier scan day, in the same participants.",
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Registered with no masking."
+        },
+        "treatment_delivery": {
+          "schedule": "one intravenous infusion of ketamine hydrochloride, 0.5 mg/kg, during a scan",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "There is no paper, and the registry record states no cause.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "NO_BLINDING",
+          "ORDER_CONFOUNDED_WITH_TIME"
+        ],
+        "rationale_summary": "A mechanism study: the primary outcome is brain chemistry, and the record posts no tinnitus outcome. The posted values move little on either day. Validity: no masking, and saline always came first, so a difference between the two days cannot be told from the effect of a second visit. 3 of 42 did not complete (7%). Sites are not in the registry file read."
+      }
+    }
+  ]
+}

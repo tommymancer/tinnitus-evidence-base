@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tinnitus-evidence-base/schema/programme_trial_v0.1.json",
+  "title": "Tinnitus Evidence Base — Programme & Trial Schema v0.1",
+  "description": "Structured schema grouping interventional tinnitus clinical trials under therapeutic Programmes, with strict separation across 3 epistemic levels (extracted facts, author-declared causes, inferred analysis) and a minimal 4-field preclinical rationale anchor.",
+  "type": "object",
+  "required": ["schema_version", "programme_id", "name", "modality", "trials"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "0.1"
+    },
+    "programme_id": {
+      "type": "string",
+      "description": "Stable slug identifying the therapeutic programme (e.g. 'oto-313-gacyclidine', 'am-101-esketamine', 'lenire-bimodal')."
+    },
+    "name": {
+      "type": "string"
+    },
+    "modality": {
+      "type": "string",
+      "enum": ["DRUG", "DEVICE_NEUROMODULATION", "DEVICE_SOUND", "BEHAVIORAL", "PROCEDURE", "BIOLOGICAL", "COMBINATION", "OTHER"]
+    },
+    "mechanism_or_target": {
+      "type": "string",
+      "description": "Putative biological target or mechanism (e.g. 'Intratympanic NMDA receptor antagonist', 'Bimodal auditory-somatosensory STDP')."
+    },
+    "lead_developers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "programme_status": {
+      "type": "string",
+      "enum": ["ACTIVE", "APPROVED_OR_CLEARED", "DISCONTINUED_EFFICACY", "DISCONTINUED_OTHER", "STALLED_OR_UNKNOWN"]
+    },
+    "preclinical_rationale": {
+      "type": "array",
+      "description": "Anchored strictly to preclinical papers cited as rationale by the clinical trial authors (v1 scope: vertical slice drug/mechanistic programmes only).",
+      "items": {
+        "type": "object",
+        "required": ["citation_ref", "animal_species", "induction_model", "behavioral_readout", "timing_post_insult"],
+        "properties": {
+          "citation_ref": { "type": "string", "description": "DOI, PMID, or PMCID." },
+          "cited_by_trial_nct": { "type": "string" },
+          "animal_species": { "type": "string", "description": "e.g. 'rat', 'guinea pig', 'mouse', 'gerbil'." },
+          "induction_model": { "type": "string", "description": "e.g. 'noise_trauma', 'salicylate', 'cisplatin', 'somatic_stimulation'." },
+          "behavioral_readout": {
+            "type": "string",
+            "enum": ["GPIAS", "OPERANT", "ELECTROPHYSIOLOGY_ONLY", "BOTH_GPIAS_AND_OPERANT", "NONE_OR_OTHER"]
+          },
+          "timing_post_insult": {
+            "type": "string",
+            "description": "Time from acoustic/chemical insult to intervention (e.g. 'acute (<7d)', 'subacute (1-4w)', 'chronic (>1m)')."
+          },
+          "verbatim_quote": { "type": "string" }
+        }
+      }
+    },
+    "trials": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["nct_id", "level_1_extracted_facts", "level_2_author_declared_causes", "level_3_inferred_analysis"],
+        "properties": {
+          "nct_id": { "type": "string", "pattern": "^NCT[0-9]{8}$" },
+          "trial_acronym_or_title": { "type": "string" },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "identifier"],
+              "properties": {
+                "type": { "type": "string", "enum": ["CTGOV", "PUBMED", "EUROPEPMC", "DOI", "PRESS_RELEASE", "FDA_SUMMARY"] },
+                "identifier": { "type": "string" },
+                "url": { "type": "string" }
+              }
+            }
+          },
+          "level_1_extracted_facts": {
+            "type": "object",
+            "description": "Objective protocol and outcome metrics directly extracted from registry/publications.",
+            "required": ["phase", "overall_status", "control_type", "target_engagement_status"],
+            "properties": {
+              "phase": { "type": "string" },
+              "overall_status": { "type": "string" },
+              "why_stopped_ctgov": { "type": ["string", "null"] },
+              "enrollment_actual_or_planned": { "type": ["integer", "null"] },
+              "population_time_since_onset": {
+                "type": "object",
+                "properties": {
+                  "category": { "type": "string", "enum": ["ACUTE", "SUBACUTE", "CHRONIC", "MIXED", "UNSPECIFIED"] },
+                  "criterion_text": { "type": ["string", "null"] }
+                }
+              },
+              "subtype_stratification": {
+                "type": "object",
+                "properties": {
+                  "stratified": { "type": "boolean" },
+                  "subtype_required": { "type": ["string", "null"], "description": "e.g. 'somatic', 'unilateral noise-induced', 'pulsatile venous', 'none (general subjective)'." }
+                }
+              },
+              "control_type": {
+                "type": "string",
+                "enum": ["PLACEBO_DRUG", "SHAM_BLINDED", "ACTIVE_CONTROL", "WAITLIST_OR_USUAL_CARE", "SINGLE_ARM_NO_CONTROL", "UNCLEAR"]
+              },
+              "blinding_quality": {
+                "type": "string",
+                "enum": ["DOUBLE_OR_MORE_BLINDED", "SINGLE_BLINDED", "OPEN_LABEL", "UNCLEAR"]
+              },
+              "target_engagement_status": {
+                "type": "string",
+                "enum": ["MEASURED_DEMONSTRATED", "MEASURED_NEGATIVE", "NOT_MEASURED"]
+              },
+              "target_engagement_method": { "type": ["string", "null"], "description": "e.g. 'cochlear PK', 'ABR/EEG biomarker', null." },
+              "primary_endpoint": {
+                "type": "object",
+                "properties": {
+                  "instrument": { "type": "string", "description": "e.g. 'TFI', 'THI', 'TQ', 'VAS_loudness', 'MML'." },
+                  "timepoint": { "type": ["string", "null"] },
+                  "active_arm_delta": { "type": ["number", "null"] },
+                  "control_arm_delta": { "type": ["number", "null"] },
+                  "between_group_difference": { "type": ["number", "null"] },
+                  "p_value": { "type": ["string", "null"] },
+                  "met_primary_endpoint": { "type": ["boolean", "null"] },
+                  "verbatim_quote": { "type": ["string", "null"] }
+                }
+              },
+              "reporting_status": {
+                "type": "string",
+                "enum": ["CTGOV_RESULTS_AND_PAPER", "CTGOV_RESULTS_ONLY", "PAPER_ONLY", "DARK_TRIAL_UNPUBLISHED"]
+              }
+            }
+          },
+          "level_2_author_declared_causes": {
+            "type": "array",
+            "description": "Reasons for trial outcome or termination explicitly stated by authors or sponsor, with verbatim quotes.",
+            "items": {
+              "type": "object",
+              "required": ["category", "verbatim_quote", "source_ref"],
+              "properties": {
+                "category": {
+                  "type": "string",
+                  "enum": ["HIGH_PLACEBO_RESPONSE", "LACK_OF_EFFICACY", "RECRUITMENT_OR_FUNDING", "SAFETY_OR_TOLERABILITY", "SUBGROUP_HETEROGENEITY", "ENDPOINT_INSENSITIVITY", "DOSE_OR_PROTOCOL", "POSITIVE_INTERIM_STOP", "OTHER"]
+                },
+                "verbatim_quote": { "type": "string" },
+                "source_ref": { "type": "string" }
+              }
+            }
+          },
+          "level_3_inferred_analysis": {
+            "type": "object",
+            "description": "Analytical hypotheses inferred by curators/LLMs; explicitly marked for domain expert review.",
+            "required": ["reviewer_status", "hypotheses"],
+            "properties": {
+              "reviewer_status": { "type": "string", "enum": ["unreviewed", "expert_reviewed"] },
+              "hypotheses": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "WRONG_MECHANISM",
+                    "WRONG_SUBTYPE",
+                    "WRONG_TIMING_ACUTE_VS_CHRONIC",
+                    "WRONG_ENDPOINT_DISTRESS_VS_LOUDNESS",
+                    "EXCESSIVE_PLACEBO_OR_WEAK_SHAM",
+                    "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+                    "UNDERPOWERED_OR_DESIGN_FLAW",
+                    "PRECLINICAL_TRANSLATION_GAP",
+                    "INCONCLUSIVE_INSUFFICIENT_DATA"
+                  ]
+                }
+              },
+              "rationale_summary": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

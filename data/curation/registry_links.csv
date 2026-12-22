@@ -1,0 +1,39 @@
+ictrp_id,other_id,decision,reason,reviewed_by,reviewed_on
+ChiCTR2600133826,NCT07960667,same,same title and sponsor (Ruijin Hospital); 80 participants in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2600118003,NCT07267455,same,same title and sponsor (Sun Yat-sen Memorial Hospital); 116 participants in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-8td9hs,NCT07153991,same,donepezil in chronic tinnitus at University of Sao Paulo; enrolment started 2021 in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00012609,NCT05737888,same,identical title; start early 2017 in both; sponsors are the Tuebingen institute and the Wyss Center of the same research group,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON47290,NCT02630589,same,same title and sponsor (UMC Groningen); 10 participants; start July 2016 in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0001511,NCT01934010,same,Korean registration of the AMPACT1 trial of AM-101,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON20766,NCT00668720,same,rTMS at UMC Utrecht; 52 participants; start April 2008 in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON31727,NCT00668720,same,rTMS at UMC Utrecht; 52 participants; second Dutch record of the same trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON31662,NCT00733044,same,cost-effectiveness of multidisciplinary tinnitus management in Maastricht/Limburg,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-3jxtfm8,NCT07486011,same,osteopathic treatment at University of Sao Paulo hospital; identical start date 2022-09-02,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2100004843,ChiCTR2100046339,same,traditional-medicine mirror of the same ChiCTR record: same title sponsor dates and size,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2100004909,ChiCTR2100043378,same,traditional-medicine mirror of the same ChiCTR record: same title sponsor dates and size,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2000003656,ChiCTR2000035914,same,traditional-medicine mirror of the same ChiCTR record: same title sponsor dates and size,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2000003289,ChiCTR2000032781,same,traditional-medicine mirror of the same ChiCTR record: same title sponsor dates and size,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN83863387,EUCTR2016-000315-32-PL,same,same Schwabe Ginkgo EGb 761 trial in Poland; 175 participants in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN68772788,EUCTR2011-004697-28-CZ,same,same Schwabe Ginkgo EGb 761 trial in the Czech Republic; start mid 2012 in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON28937,NL-OMON39325,same,two Dutch records of the same Maastricht electrical-stimulation trial; 10 participants; 2012,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON21763,NL-OMON32815,same,two Dutch records of the same Groningen hearing-aid trial; 40 participants; early 2010,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-748nrs,NCT01093872,different,same generic title but Brazil 2017 versus Singapore 2008,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-5s76ksq,RBR-6hdns7j,different,unsure: identical scientific title but different public titles and start dates; kept apart,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/05/052945,CTRI/2025/04/083919,different,unsure: same title and size but different registrant and start two years apart; kept apart,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT2016110124635N5,IRCT2016110124635N6,different,separate registrations by the same group with different sizes and start dates,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000008902,JPRN-UMIN000008907,different,unsure: same design and size at two Japanese hospitals; may be sites of one study; kept apart,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NL-OMON23737,NCT00833950,different,Phase Out device at Groningen versus Antwerp; different sizes and start years,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2024/03/064658,CTRI/2026/05/110985,different,same institute but studies started two years apart,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-2dwdry5,RBR-2ddjwxd,different,different sponsors sizes and start years,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN89848288,NCT01886092,different,Regensburg 2007 versus Seoul 2013,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN15705814,NCT03026829,different,UK university-sponsored study from 2019 versus Cochlear-sponsored study from 2017,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-4crf4d,NCT00628316,different,Brasilia 2018 versus Valenca 2008,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT2014082018871N1,NCT01575496,different,Iran 2014 versus Lausanne 2012,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT201403189014N32,NCT00876720,different,Iran 2014 versus Regensburg 2009,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000001357,NCT07885176,different,Keio 2008 versus Regensburg 2026,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+SLCTR/2018/005,NCT00724152,different,Sri Lanka 2018 versus US Veterans Affairs 2009,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12625000152426,NCT06821893,different,Otago versus Washington University,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2300070302,NCT07700069,different,Beijing 2023 versus Shanghai 2026; different sizes,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-5ky5kfc,NCT03511807,different,different interventions and countries,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2600129805,NCT06635967,different,different hospitals sizes and start years,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR1800017941,NCT03674853,same,Wuling capsule at Xijing Hospital (First Affiliated Hospital of the Fourth Military Medical University); start mid 2018 in both,"claude (LLM-assisted, not expert-reviewed)",2026-12-17

@@ -1,0 +1,892 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "neramexane",
+  "name": "Neramexane (Merz)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral antagonist at alpha9alpha10 nicotinic and NMDA receptors",
+  "mechanism_source": "PMID 21223542 (abstract)",
+  "lead_developers": [
+    "Merz Pharmaceuticals GmbH"
+  ],
+  "programme_status": "DISCONTINUED_EFFICACY",
+  "programme_status_source": "EU CTR 2008-001432-13, sponsor synopsis: the open-label extension was stopped after the three controlled phase 3 trials did not show superiority over placebo.",
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: the preclinical papers cited in the full text of the phase II report were not read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Papers on the three controlled phase III trials were searched again on 2026-12-22 in PubMed, Europe PMC, OpenAlex, Crossref and Consensus by drug name, trial code and registry number: no paper with their efficacy results was found.",
+      "A 2017 paper (DOI 10.15744/2348-9820.5.301) reports 14 participants from one site of an open-label phase 2 study of neramexane. That study is not one of the five trials here and was not found in the catalogue; the paper contradicts itself on the number of participants."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00405886",
+      "other_registry_ids": [
+        "2005-001592-36"
+      ],
+      "trial_acronym_or_title": "Phase II dose-finding trial",
+      "trial_role": "DOSE_FINDING",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00405886",
+          "url": "https://clinicaltrials.gov/study/NCT00405886",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "21223542",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21223542/",
+          "document": "open-access full text on PubMed Central (PMC3031239), read in full",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 431,
+          "kind": "RANDOMISED",
+          "source_ref": "PMID 21223542, full text",
+          "note": "429 treated; 37 centres in Austria and Germany, October 2005 to March 2007. 320 of 429 completed (74.6%): placebo 77%, 25 mg 82%, 50 mg 76%, 75 mg 63%. Adverse events were the main reason for stopping."
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 3,
+          "max_months": 18,
+          "criterion_text": "onset 3-18 months before screening"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_MEASURED",
+        "target_engagement_method": "No plasma level and no measure of action on the target is reported in the full text.",
+        "primary_endpoints": [
+          {
+            "instrument": "THI-12 total score",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 16",
+            "analysis_population": "intention to treat, last observation carried forward (placebo 111, 25 mg 106, 50 mg 106, 75 mg 99)",
+            "value_definition": "change from baseline to week 16 or early termination, scale 0 to 24, lower is better; the arm values are only in a figure",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane 50 mg/day",
+                  "placebo"
+                ],
+                "between_group_difference": 0.8,
+                "favours_active": true,
+                "p_value": "0.098",
+                "confirmatory": true,
+                "note": "estimated difference in points in favour of neramexane; analysis of covariance, hierarchical step-down test. Four weeks after the end of treatment the paper gives p = 0.021 for this dose."
+              },
+              {
+                "arms_compared": [
+                  "neramexane 75 mg/day",
+                  "placebo"
+                ],
+                "between_group_difference": 0.5,
+                "favours_active": true,
+                "p_value": "0.289",
+                "confirmatory": true,
+                "note": "estimated difference in points in favour of neramexane"
+              },
+              {
+                "arms_compared": [
+                  "neramexane 25 mg/day",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": null,
+                "confirmatory": true,
+                "note": "not superior to placebo; no p value in the paper"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The registry record names the outcome as tinnitus severity at week 16, without the instrument. All arms, placebo included, improved: the two subscores fell by 1.7 and 0.7 points with placebo and by 2.0 and 1.2 with 50 mg."
+          },
+          {
+            "instrument": "Adverse events (type, severity, seriousness, frequency, relatedness)",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "baseline to week 20",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "NOT_CHECKED",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Registered on ClinicalTrials.gov as a primary outcome; not extracted. The paper names one primary efficacy end point and includes safety in the primary objective, so the role is not compared with the registry record."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": null,
+        "control_description": "Placebo tablets by mouth for 16 weeks.",
+        "blinding_detail": {
+          "success_check": "NOT_REPORTED",
+          "description": "Placebo tablets looked the same as neramexane tablets. The full text reports no check of whether participants guessed their treatment. Adverse events leading to a stop were more frequent at 50 and 75 mg (22% and 28%, against 13% with placebo), which could have revealed the treatment to some."
+        },
+        "treatment_delivery": {
+          "schedule": "25, 50 or 75 mg per day by mouth for 16 weeks: 4 weeks of up-titration, then 12 weeks at a fixed dose; the dose could be reduced by 25 mg if poorly tolerated",
+          "duration_weeks": 16,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "did not reach statistical significance at the pre-defined endpoint",
+          "source_ref": "PMID 21223542, abstract, Results"
+        },
+        {
+          "category": "DOSE_OR_PROTOCOL",
+          "verbatim_quote": "These results allow appropriate dose selection for further studies",
+          "source_ref": "PMID 21223542, abstract, Conclusions"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "HIGH_ATTRITION"
+        ],
+        "rationale_summary": "The primary end point was missed in a four-arm dose-finding trial. The case for phase III rested on secondary measures and on a time point four weeks after the end of treatment. Validity: about a quarter of the treated participants did not complete, most of all at the highest dose (37%), and missing values were filled with the last observation. Multicentre; the primary efficacy end point matches the registry record."
+      }
+    },
+    {
+      "trial_id": "NCT00739635",
+      "other_registry_ids": [
+        "2007-007835-16"
+      ],
+      "trial_acronym_or_title": "MRZ 92579/TI/3001",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00739635",
+          "url": "https://clinicaltrials.gov/study/NCT00739635",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2007-007835-16",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-007835-16/results",
+          "document": "sponsor clinical study report synopsis, attachment 17667, report dated 2010-11-30",
+          "read_depth": "SYNOPSIS"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 411,
+          "kind": "RANDOMISED",
+          "source_ref": "sponsor synopsis on the EU register",
+          "note": null
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE"
+          ],
+          "min_months": 3,
+          "max_months": 12,
+          "criterion_text": "tinnitus present for at least 3 months but not more than 12 months"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "SEX",
+            "role": "POST_HOC_SUBGROUP",
+            "description": "better response among women, not pre-specified"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma drug levels for population pharmacokinetics",
+        "primary_endpoints": [
+          {
+            "instrument": "TBF-12 (THI-12) total score",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 17 or early termination",
+            "analysis_population": "whole population, last observation carried forward",
+            "value_definition": "change from baseline in total score (0-24); difference of the reported means (12.6 to 10.1 and 13.1 to 10.9), computed by the curator",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "neramexane",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": -2.5,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": -2.2,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": -0.5,
+                "favours_active": true,
+                "p_value": "0.1997",
+                "confirmatory": true,
+                "note": "least-squares mean difference, as reported"
+              },
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": -0.9,
+                "favours_active": true,
+                "p_value": "0.0369",
+                "confirmatory": false,
+                "note": "completers only; least-squares mean difference"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus annoyance item of the Tinnitus Rating Scale (0-10)",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "week 17 or early termination",
+            "analysis_population": "whole population, last observation carried forward",
+            "value_definition": "change from baseline; difference of the reported means (6.0 to 4.9 and 5.9 to 5.3), computed by the curator",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "neramexane",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": -1.1,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": -0.6,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": -0.5,
+                "favours_active": true,
+                "p_value": "0.0160",
+                "confirmatory": true,
+                "note": "least-squares mean difference, as reported"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Co-primary for the FDA only; both variables had to succeed. The registry record lists the TBF-12 alone."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "SPONSOR_REPORT"
+        ],
+        "results_note": "Sponsor synopsis posted on the EU Clinical Trials Register; no paper found.",
+        "control_description": "Matching placebo tablets, with the same up-titration.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Double blind with matching placebo. The synopsis says nothing on whether the blinding held; more participants stopped for adverse events with the drug."
+        },
+        "treatment_delivery": {
+          "schedule": "target dose 50 mg per day under 90 kg of body weight and 75 mg per day from 90 kg, by mouth for 17 weeks including 4 or 5 weeks of up-titration",
+          "duration_weeks": 17,
+          "adherence": "96.1% (neramexane) and 95.0% (placebo) took 80-120% of the expected tablets; fewer than 56 tablets in total: 12.1% and 4.4%",
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "did not reach the level of statistical significance",
+          "source_ref": "EU CTR 2007-007835-16, sponsor synopsis, Conclusions"
+        },
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "a better response to the active treatment among female subjects",
+          "source_ref": "EU CTR 2007-007835-16, sponsor synopsis, Efficacy results"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+          "WRONG_MECHANISM",
+          "EARLIER_SIGNAL_NOT_REPLICATED"
+        ],
+        "validity_concerns": [
+          "HIGH_ATTRITION",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "A trial of the planned size found a small difference, below the pre-defined level of clinical relevance. Target engagement was not measured, so a drug that did not act on its target cannot be told apart from a target that does not matter. More participants stopped on the drug (28.4% versus 16.3%) and the analysis carried the last observation forward, which may have diluted the estimate; the completer analysis (p = 0.0369) is not randomised evidence. The effect in women was not pre-specified. The phase II signal on secondary measures was not confirmed on the primary end point. Validity: 91 of 406 treated did not complete (22%; 28.4% with the drug, 16.3% with placebo). The annoyance item is co-primary in the synopsis, for the FDA only, and is not in the registry record."
+      }
+    },
+    {
+      "trial_id": "NCT00772980",
+      "other_registry_ids": [
+        "2008-000639-16"
+      ],
+      "trial_acronym_or_title": "MRZ 92579/TI/3002",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00772980",
+          "url": "https://clinicaltrials.gov/study/NCT00772980",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2008-000639-16",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-000639-16/results",
+          "document": "sponsor clinical study report synopsis, attachment 17668, report dated 2011-04-07",
+          "read_depth": "SYNOPSIS"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 406,
+          "kind": "RANDOMISED",
+          "source_ref": "sponsor synopsis on the EU register",
+          "note": null
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE"
+          ],
+          "min_months": 3,
+          "max_months": 12,
+          "criterion_text": "tinnitus present for at least 3 months but not more than 12 months"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "SEX",
+            "role": "CONFIRMATORY_TEST_ORDER",
+            "description": "hierarchical test starting with women; men and the whole population were analysed descriptively"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma drug levels for population pharmacokinetics",
+        "primary_endpoints": [
+          {
+            "instrument": "TBF-12 (THI-12) total score",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 17 or early termination",
+            "analysis_population": "women (first step of the hierarchical test)",
+            "value_definition": "change from baseline in total score (0-24), as reported in the synopsis table",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "neramexane",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": -3.2,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": -3.6,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": 0.0,
+                "favours_active": null,
+                "p_value": "0.9817",
+                "confirmatory": true,
+                "note": "least-squares mean difference 0.0; the unadjusted means are numerically better with placebo"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_DEFINITION",
+            "changed_after_trial_start": true,
+            "change_description": "Protocol amended to a hierarchical test starting with women, after trial 3001 suggested efficacy mainly in women.",
+            "verbatim_quote": null,
+            "note": "The analyses of the whole population and of men showed no difference; their arm values are not in the synopsis. The registry record gives the change in the whole population and does not mention the test in women first."
+          },
+          {
+            "instrument": "Tinnitus annoyance item of the Tinnitus Rating Scale (0-10)",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "week 17 or early termination",
+            "analysis_population": "women",
+            "value_definition": "change from baseline, as reported in the synopsis table",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "neramexane",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": -0.8,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 2.0,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": -1.0,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 2.0,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": 0.1,
+                "favours_active": false,
+                "p_value": "0.6846",
+                "confirmatory": true,
+                "note": null
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Co-primary for the FDA only. The registry record lists the TBF-12 alone."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "SPONSOR_REPORT"
+        ],
+        "results_note": "Sponsor synopsis posted on the EU Clinical Trials Register; no paper found.",
+        "control_description": "Matching placebo tablets, with the same up-titration.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Double blind with matching placebo, kept during the follow-up without treatment. The synopsis says nothing on whether the blinding held; eleven participants stopped for dizziness with the drug and none with placebo."
+        },
+        "treatment_delivery": {
+          "schedule": "target dose 50 mg per day under 90 kg of body weight and 75 mg per day from 90 kg, by mouth for 17 weeks including 4 or 5 weeks of up-titration; then 12 weeks of follow-up without treatment",
+          "duration_weeks": 17,
+          "adherence": "at least 94% of participants in both groups took 80-120% of the expected tablets; fewer than 56 tablets in total: 6.8% (neramexane) and 4.5% (placebo)",
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "HIGH_PLACEBO_RESPONSE",
+          "verbatim_quote": "an unexpectedly strong response in the placebo group prevented a separation",
+          "source_ref": "EU CTR 2008-000639-16, sponsor synopsis, Conclusions"
+        },
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "revealed neither clinical nor statistical significance",
+          "source_ref": "EU CTR 2008-000639-16, sponsor synopsis, Efficacy results"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "EXCESSIVE_PLACEBO_OR_WEAK_SHAM",
+          "WRONG_MECHANISM",
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+          "EARLIER_SIGNAL_NOT_REPLICATED"
+        ],
+        "validity_concerns": [
+          "ANALYSIS_CHANGED_AFTER_START",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "The sponsor points to the placebo response (3.6 points of 24 in women). The difference was zero in women and absent in men and in the whole population, so the signal in women from trial 3001 was not replicated and was probably a chance finding. Target engagement was not measured. Validity: the order of the tests was changed during the trial to start with women; the registry record, last updated in 2010, does not mention it and lists the TBF-12 alone. 78 of 405 treated did not complete (19%), just under the working mark of 20% used here for high attrition."
+      }
+    },
+    {
+      "trial_id": "NCT00955799",
+      "other_registry_ids": [
+        "2009-011246-25"
+      ],
+      "trial_acronym_or_title": "MRZ 92579/TI/3003",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00955799",
+          "url": "https://clinicaltrials.gov/study/NCT00955799",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2009-011246-25",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-011246-25/results",
+          "document": "sponsor clinical study report synopsis, attachment 17613, report dated 2012-02-10",
+          "read_depth": "SYNOPSIS"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 455,
+          "kind": "RANDOMISED",
+          "source_ref": "sponsor synopsis on the EU register",
+          "note": null
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE"
+          ],
+          "min_months": 3,
+          "max_months": 12,
+          "criterion_text": "tinnitus present for at least 3 months but not more than 12 months"
+        },
+        "subtype_required": null,
+        "stratification": [
+          {
+            "factor": "AETIOLOGY_OR_SUBTYPE",
+            "role": "CONFIRMATORY_TEST_ORDER",
+            "description": "hierarchical test starting with the subgroup whose tinnitus followed acute hearing loss (75 participants)"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma drug levels for population pharmacokinetics",
+        "primary_endpoints": [
+          {
+            "instrument": "TBF-12 (THI-12) total score",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 29",
+            "analysis_population": "acute hearing loss subgroup (first step of the hierarchical test)",
+            "value_definition": "change from baseline in total score (0-24); the synopsis gives p values only",
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "0.7693",
+                "confirmatory": true,
+                "note": null
+              },
+              {
+                "arms_compared": [
+                  "neramexane",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "> 0.7",
+                "confirmatory": false,
+                "note": "other steps: same subgroup at week 17, whole population at weeks 17 and 29"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The registry record describes the same hierarchical test."
+          },
+          {
+            "instrument": "TSSw (Tinnitus Severity Scale, one-week version) total score",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "week 29",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Co-primary for the FDA only; the synopsis says only that the result was qualitatively similar. Primary in the registry record, with the same hierarchical test."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "SPONSOR_REPORT"
+        ],
+        "results_note": "Sponsor synopsis posted on the EU Clinical Trials Register; no paper found.",
+        "control_description": "Identical placebo tablets, with the same up-titration.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Double blind with matching placebo. The synopsis says nothing on whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "target dose 50 mg per day (25 mg twice a day) under 90 kg of body weight and 75 mg per day (37.5 mg twice a day) from 90 kg, by mouth for 29 weeks including 4 or 5 weeks of up-titration",
+          "duration_weeks": 29,
+          "adherence": "92.9% (neramexane) and 93.9% (placebo) took 80-120% of the expected tablets",
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "no statistically significant or clinically relevant differences",
+          "source_ref": "EU CTR 2009-011246-25, sponsor synopsis, Conclusions"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_MECHANISM",
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT"
+        ],
+        "validity_concerns": [
+          "HIGH_ATTRITION"
+        ],
+        "rationale_summary": "Third controlled trial without a difference, with longer treatment (29 weeks); every step of the test, including the whole population, gave p > 0.7. The first confirmatory step was in 75 participants, so it had little power by design, but the descriptive result in the whole population was also null. Target engagement was not measured. Validity: 139 of 454 treated did not complete (31%). Both primary end points and the hierarchical test are in the registry record."
+      }
+    },
+    {
+      "trial_id": "NCT00827008",
+      "other_registry_ids": [
+        "2008-001432-13"
+      ],
+      "trial_acronym_or_title": "MRZ 92579/TI/3004, open-label extension",
+      "trial_role": "OPEN_LABEL_EXTENSION",
+      "extension_of": [
+        "NCT00739635",
+        "NCT00772980",
+        "NCT00955799"
+      ],
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00827008",
+          "url": "https://clinicaltrials.gov/study/NCT00827008",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2008-001432-13",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-001432-13/results",
+          "document": "sponsor abbreviated clinical study report synopsis, attachment 17670, report dated 2012-10-12",
+          "read_depth": "SYNOPSIS"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "TERMINATED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP",
+          "randomised": false,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 820,
+          "kind": "ENROLLED",
+          "source_ref": "sponsor synopsis on the EU register",
+          "note": "entered the study; 375 completed"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE"
+          ],
+          "min_months": 3,
+          "max_months": 12,
+          "criterion_text": "subacute tinnitus at the time of the lead-in trial"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "SINGLE_ARM_NO_CONTROL",
+        "blinding_quality": "OPEN_LABEL",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma drug levels for population pharmacokinetics",
+        "primary_endpoints": [
+          {
+            "instrument": "TBF-12 (THI-12), descriptive only",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "54 weeks",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Long-term safety study; efficacy was only described and is not reported in the synopsis. The registry record lists the descriptive analyses of the TBF-12, the Tinnitus Rating Scale, the SF-36 and safety together as the primary outcome; the synopsis states safety as the objective and gives no efficacy result."
+          }
+        ],
+        "primary_outcome": "NOT_ANALYSED",
+        "results_reported_in": [
+          "SPONSOR_REPORT"
+        ],
+        "results_note": "Sponsor synopsis posted on the EU Clinical Trials Register; no paper found.",
+        "control_description": null,
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Open label."
+        },
+        "treatment_delivery": {
+          "schedule": "the dose of the lead-in trial, 50 or 75 mg per day by mouth; 5 weeks of up-titration and 49 weeks of maintenance planned",
+          "duration_weeks": 54,
+          "adherence": "described as good during the fixed-dose period; no figure in the synopsis",
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "terminated prematurely by the sponsor after the results of the double-blind phase 3 studies",
+          "source_ref": "EU CTR 2008-001432-13, sponsor synopsis, Number of subjects planned"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "HIGH_ATTRITION",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "Open-label extension without a control group and without a reported efficacy analysis: it says nothing about efficacy. Validity: no control and no masking; 445 of 820 did not complete (54%), in part because the sponsor stopped the study. The registered primary outcome includes descriptive efficacy, which the synopsis does not report."
+      }
+    }
+  ]
+}

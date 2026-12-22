@@ -1,0 +1,1048 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tinnitus-evidence-base/schema/programme_trial_v0.3.json",
+  "title": "Tinnitus Evidence Base — Programme & Trial Schema v0.3",
+  "description": "Trials grouped under therapeutic Programmes, with strict separation across 3 epistemic levels (extracted facts, author-declared causes, inferred analysis) and a preclinical rationale anchor. Revision of v0.2 after trying it on two device programmes (Lenire, Michigan) and three more drug programmes; the changes and the reason for each are in programme_trial_v0.3_changes.md. Every change adds an optional field or a value: a v0.2 record is valid once its schema_version says 0.3. Fields outside the schema are refused, except those whose name starts with 'x_'.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "programme_id",
+    "name",
+    "modality",
+    "trials"
+  ],
+  "additionalProperties": false,
+  "patternProperties": {
+    "^x_": {}
+  },
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "0.3"
+    },
+    "programme_id": {
+      "type": "string",
+      "description": "Stable slug identifying the therapeutic programme (e.g. 'oto-313-gacyclidine', 'am-101-esketamine', 'lenire-bimodal')."
+    },
+    "name": {
+      "type": "string"
+    },
+    "modality": {
+      "type": "string",
+      "enum": [
+        "DRUG",
+        "DEVICE_NEUROMODULATION",
+        "DEVICE_SOUND",
+        "BEHAVIORAL",
+        "PROCEDURE",
+        "BIOLOGICAL",
+        "COMBINATION",
+        "OTHER"
+      ]
+    },
+    "mechanism_or_target": {
+      "type": "string",
+      "description": "Putative biological target or mechanism (e.g. 'Intratympanic NMDA receptor antagonist', 'Bimodal auditory-somatosensory STDP')."
+    },
+    "mechanism_source": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Where the mechanism statement comes from (a source reference, or 'general knowledge')."
+    },
+    "lead_developers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "programme_status": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "APPROVED_OR_CLEARED",
+        "DISCONTINUED_EFFICACY",
+        "DISCONTINUED_OTHER",
+        "STALLED_OR_UNKNOWN"
+      ],
+      "description": "Leave the field out when no source for the status has been read."
+    },
+    "programme_status_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "preclinical_rationale": {
+      "type": "array",
+      "description": "Anchored strictly to preclinical papers cited as rationale by the clinical trial authors (v1 scope: vertical slice drug/mechanistic programmes only).",
+      "items": {
+        "type": "object",
+        "required": [
+          "citation_ref",
+          "animal_species",
+          "induction_model",
+          "behavioral_readout",
+          "timing_post_insult"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x_": {}
+        },
+        "properties": {
+          "citation_ref": {
+            "type": "string",
+            "description": "DOI, PMID, or PMCID."
+          },
+          "cited_by_trial_id": {
+            "type": "string"
+          },
+          "animal_species": {
+            "type": "string",
+            "description": "e.g. 'rat', 'guinea pig', 'mouse', 'gerbil'."
+          },
+          "induction_model": {
+            "type": "string",
+            "description": "e.g. 'noise_trauma', 'salicylate', 'cisplatin', 'somatic_stimulation'."
+          },
+          "behavioral_readout": {
+            "type": "string",
+            "enum": [
+              "GPIAS",
+              "OPERANT",
+              "ELECTROPHYSIOLOGY_ONLY",
+              "BOTH_GPIAS_AND_OPERANT",
+              "NONE_OR_OTHER"
+            ]
+          },
+          "timing_post_insult": {
+            "type": "string",
+            "description": "Time from acoustic/chemical insult to intervention (e.g. 'acute (<7d)', 'subacute (1-4w)', 'chronic (>1m)')."
+          },
+          "verbatim_quote": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "preclinical_rationale_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Why the list is empty or incomplete."
+    },
+    "curation": {
+      "type": "object",
+      "description": "Who filled the record, when, and conventions used.",
+      "required": [
+        "checked_by",
+        "checked_on"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "checked_by": {
+          "type": "string"
+        },
+        "checked_on": {
+          "type": "string",
+          "description": "ISO date."
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "trials": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "trial_id",
+          "level_1_extracted_facts",
+          "level_2_author_declared_causes",
+          "level_3_inferred_analysis"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x_": {}
+        },
+        "properties": {
+          "trial_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The identifier the trial has in the catalogue (data/processed/trials_catalog.csv): an NCT number when there is one, otherwise the identifier of another registry."
+          },
+          "other_registry_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Identifiers of the same trial in other registries (e.g. its EudraCT number)."
+          },
+          "trial_acronym_or_title": {
+            "type": "string"
+          },
+          "trial_role": {
+            "type": "string",
+            "enum": [
+              "CONTROLLED_EFFICACY",
+              "DOSE_FINDING",
+              "OPEN_LABEL_EXTENSION",
+              "SAFETY",
+              "MECHANISTIC",
+              "OTHER"
+            ],
+            "description": "What the trial was for. Extensions enrol participants of earlier trials, so their enrolment must not be added to that of the lead-in trials."
+          },
+          "extension_of": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "trial_id of the lead-in trials, for an extension."
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "identifier"
+              ],
+              "additionalProperties": false,
+              "patternProperties": {
+                "^x_": {}
+              },
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "CTGOV",
+                    "EUCTR",
+                    "OTHER_REGISTRY",
+                    "PUBMED",
+                    "EUROPEPMC",
+                    "DOI",
+                    "SPONSOR_REPORT",
+                    "PRESS_RELEASE",
+                    "FDA_SUMMARY"
+                  ]
+                },
+                "identifier": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "document": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Which document of the source (e.g. 'results tables, posted 2019-10-04', 'sponsor synopsis, attachment 17667')."
+                },
+                "read_depth": {
+                  "type": "string",
+                  "enum": [
+                    "REGISTRY_RECORD",
+                    "RESULTS_TABLES",
+                    "SYNOPSIS",
+                    "ABSTRACT",
+                    "FULL_TEXT",
+                    "TITLE_ONLY"
+                  ],
+                  "description": "How much of the source the curator read. Facts taken from an abstract are weaker than facts taken from a full text."
+                }
+              }
+            }
+          },
+          "level_1_extracted_facts": {
+            "type": "object",
+            "description": "Objective protocol and outcome metrics directly extracted from registry/publications.",
+            "required": [
+              "phase",
+              "overall_status",
+              "control_type",
+              "target_engagement_status"
+            ],
+            "additionalProperties": false,
+            "patternProperties": {
+              "^x_": {}
+            },
+            "properties": {
+              "phase": {
+                "type": "string",
+                "description": "Phase as the registry gives it; NA for devices and other treatments without phases (see development_stage)."
+              },
+              "development_stage": {
+                "type": "string",
+                "enum": [
+                  "PILOT_OR_FEASIBILITY",
+                  "EXPLORATORY",
+                  "CONFIRMATORY",
+                  "UNCLEAR"
+                ],
+                "description": "Only for trials whose phase is NA: the stage as the authors describe the trial (pilot, exploratory, confirmatory or pivotal). UNCLEAR when they describe it in more than one way or not at all. Leave out when the registry gives a phase."
+              },
+              "overall_status": {
+                "type": "string"
+              },
+              "why_stopped_ctgov": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "design": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "structure"
+                ],
+                "properties": {
+                  "structure": {
+                    "type": "string",
+                    "enum": [
+                      "PARALLEL",
+                      "CROSSOVER",
+                      "SINGLE_GROUP",
+                      "SINGLE_GROUP_FIXED_SEQUENCE",
+                      "OTHER"
+                    ],
+                    "description": "PARALLEL: separate groups. CROSSOVER: each participant receives the treatments in an order assigned to them. SINGLE_GROUP: one group, one treatment. SINGLE_GROUP_FIXED_SEQUENCE: one group receives the comparator and then the treatment, in the same order for everyone."
+                  },
+                  "randomised": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ],
+                    "description": "Whether allocation to arms or sequences was random; false for a single group."
+                  },
+                  "periods": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "description": "Number of treatment periods per participant, for crossover and fixed-sequence designs."
+                  },
+                  "washout": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Length of the washout between periods, or 'none'."
+                  },
+                  "note": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "For example a crossover analysed as parallel groups."
+                  }
+                }
+              },
+              "enrollment": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "kind"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "PLANNED",
+                      "ENROLLED",
+                      "RANDOMISED",
+                      "TREATED",
+                      "UNSPECIFIED"
+                    ]
+                  },
+                  "source_ref": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "note": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "population_time_since_onset": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "enum": [
+                      "ACUTE",
+                      "SUBACUTE",
+                      "CHRONIC",
+                      "MIXED",
+                      "UNSPECIFIED"
+                    ],
+                    "description": "Kept so that v0.2 records stay valid; replaced by categories_included. Derived from the bounds. ACUTE: up to 3 months since onset. SUBACUTE: more than 3 and up to 12 months. CHRONIC: more than 12 months. MIXED: the criterion spans more than one of these. UNSPECIFIED: no criterion. The thresholds are a convention to be confirmed by a domain expert; the bounds are stored so that the category can be recomputed."
+                  },
+                  "categories_included": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "ACUTE",
+                        "SUBACUTE",
+                        "CHRONIC"
+                      ]
+                    },
+                    "description": "The onset categories that the inclusion criteria admit, derived from the bounds. ACUTE: up to 3 months since onset. SUBACUTE: more than 3 and up to 12 months. CHRONIC: more than 12 months. A bound that falls exactly on a threshold does not add the next category. Empty when there is no criterion. The thresholds are a convention to be confirmed by a domain expert."
+                  },
+                  "min_months": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "description": "Lower bound of time since onset in the inclusion criteria, in months; null when there is none."
+                  },
+                  "max_months": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "description": "Upper bound, in months; null when there is none."
+                  },
+                  "criterion_text": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "subtype_required": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Subtype or cause the inclusion criteria required (e.g. 'somatic', 'after acute acoustic trauma or otitis media', 'pulsatile venous'); null when any subjective tinnitus was accepted."
+              },
+              "stratification": {
+                "type": "array",
+                "description": "Subgroups built into the design or the analysis. Empty when there are none.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "factor",
+                    "role"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "factor": {
+                      "type": "string",
+                      "enum": [
+                        "TIME_SINCE_ONSET",
+                        "AETIOLOGY_OR_SUBTYPE",
+                        "SEX",
+                        "SEVERITY",
+                        "DOSE_OR_BODY_WEIGHT",
+                        "OTHER"
+                      ]
+                    },
+                    "role": {
+                      "type": "string",
+                      "enum": [
+                        "RANDOMISATION_STRATUM",
+                        "CONFIRMATORY_TEST_ORDER",
+                        "PRESPECIFIED_SUBGROUP",
+                        "POST_HOC_SUBGROUP"
+                      ],
+                      "description": "CONFIRMATORY_TEST_ORDER: the hierarchical test started in this subgroup."
+                    },
+                    "description": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              },
+              "control_type": {
+                "type": "string",
+                "enum": [
+                  "PLACEBO_DRUG",
+                  "SHAM_BLINDED",
+                  "ACTIVE_CONTROL",
+                  "ACTIVE_ARMS_ONLY",
+                  "WAITLIST_OR_USUAL_CARE",
+                  "SINGLE_ARM_NO_CONTROL",
+                  "UNCLEAR"
+                ],
+                "description": "ACTIVE_ARMS_ONLY: every arm receives the treatment under study with a different setting or dose, and no arm receives an inert control or an established treatment. ACTIVE_CONTROL: the comparator is another treatment, or one component of the treatment under study; with design.structure SINGLE_GROUP_FIXED_SEQUENCE the comparator is a stage in the same participants."
+              },
+              "control_description": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "What the control arm or stage receives: the sham and how it differs from the treatment, or the comparator."
+              },
+              "blinding_quality": {
+                "type": "string",
+                "enum": [
+                  "DOUBLE_OR_MORE_BLINDED",
+                  "SINGLE_BLINDED",
+                  "BLINDED_TO_SETTING_ONLY",
+                  "OPEN_LABEL",
+                  "UNCLEAR"
+                ],
+                "description": "BLINDED_TO_SETTING_ONLY: participants and assessors do not know which setting or dose is given, but know that every arm receives an active treatment."
+              },
+              "blinding_detail": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "success_check": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "FORMALLY_TESTED",
+                      "INFORMALLY_REPORTED",
+                      "NOT_REPORTED",
+                      "NOT_APPLICABLE",
+                      null
+                    ],
+                    "description": "Whether the report says that participants could not tell the treatment from the control. FORMALLY_TESTED: a test of the blinding is reported. INFORMALLY_REPORTED: stated without a test. NOT_REPORTED: looked for in the full text and not found. NOT_APPLICABLE: no masking. null: not looked for."
+                  },
+                  "description": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "treatment_delivery": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "schedule": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Dose or session length, frequency and duration, as the source gives them."
+                  },
+                  "duration_weeks": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "description": "Length of the treatment in weeks; per period in a crossover or fixed-sequence design."
+                  },
+                  "adherence": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Adherence or compliance as reported, with its definition when given."
+                  },
+                  "device_settings": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "For devices: the stimulation settings that define the treatment."
+                  }
+                }
+              },
+              "target_engagement_status": {
+                "type": "string",
+                "enum": [
+                  "MEASURED_DEMONSTRATED",
+                  "MEASURED_NEGATIVE",
+                  "EXPOSURE_ONLY",
+                  "NOT_MEASURED",
+                  "NOT_REPORTED"
+                ],
+                "description": "EXPOSURE_ONLY: drug levels were measured (e.g. in plasma) but not the action on the target. NOT_MEASURED: a source says so, or a full text was read and reports none. NOT_REPORTED: the sources read do not mention it and no full text was read."
+              },
+              "target_engagement_method": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "e.g. 'cochlear PK', 'ABR/EEG biomarker', 'plasma levels', null."
+              },
+              "primary_endpoints": {
+                "type": "array",
+                "description": "One item per registered or reported primary end point.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "instrument",
+                    "endpoint_type",
+                    "role"
+                  ],
+                  "additionalProperties": false,
+                  "patternProperties": {
+                    "^x_": {}
+                  },
+                  "properties": {
+                    "instrument": {
+                      "type": "string",
+                      "description": "e.g. 'TFI', 'THI', 'TQ', 'VAS_loudness', 'MML'."
+                    },
+                    "endpoint_type": {
+                      "type": "string",
+                      "enum": [
+                        "EFFICACY",
+                        "SAFETY",
+                        "MECHANISM"
+                      ]
+                    },
+                    "role": {
+                      "type": "string",
+                      "enum": [
+                        "PRIMARY",
+                        "CO_PRIMARY",
+                        "ALTERNATE_PRIMARY"
+                      ]
+                    },
+                    "timepoint": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "analysis_population": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "The population the values refer to (e.g. 'women', 'Stratum A', 'whole population')."
+                    },
+                    "value_definition": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "What the arm values are: statistic and unit (e.g. 'least-squares mean improvement from baseline, points')."
+                    },
+                    "higher_is_better": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ],
+                      "description": "Direction of the arm values as stored; null when the source does not make it clear."
+                    },
+                    "arm_values": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "arm",
+                          "arm_role"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "arm": {
+                            "type": "string"
+                          },
+                          "arm_role": {
+                            "type": "string",
+                            "enum": [
+                              "ACTIVE",
+                              "CONTROL",
+                              "OTHER"
+                            ],
+                            "description": "ACTIVE: the arm receives the treatment under test. CONTROL: placebo, sham, active comparator or no treatment (the kind is in control_type). OTHER: neither, e.g. pooled or mixed groups."
+                          },
+                          "n_analysed": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ]
+                          },
+                          "value": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "dispersion": {
+                            "type": [
+                              "object",
+                              "null"
+                            ],
+                            "description": "Spread of the value as the source reports it, for standardised effect sizes.",
+                            "required": [
+                              "type"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "type": {
+                                "type": "string",
+                                "enum": [
+                                  "SD",
+                                  "SE",
+                                  "CI95"
+                                ]
+                              },
+                              "value": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ],
+                                "description": "For SD and SE."
+                              },
+                              "lower": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ],
+                                "description": "For CI95."
+                              },
+                              "upper": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ],
+                                "description": "For CI95."
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "comparisons": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "arms_compared"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "arms_compared": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            },
+                            "minItems": 2
+                          },
+                          "between_group_difference": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "As the source reports it, with the source's sign."
+                          },
+                          "favours_active": {
+                            "type": [
+                              "boolean",
+                              "null"
+                            ],
+                            "description": "Direction of the point estimate only, whatever the p value: true when the active arm did better, false when the control arm did better. null when the estimate is zero, when the source does not give the direction, or when more than two arms are compared. It never means that the difference is significant."
+                          },
+                          "p_value": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "confirmatory": {
+                            "type": [
+                              "boolean",
+                              "null"
+                            ],
+                            "description": "true for the pre-specified confirmatory test, false for descriptive or exploratory comparisons."
+                          },
+                          "note": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          }
+                        }
+                      }
+                    },
+                    "within_arm_tests": {
+                      "type": "array",
+                      "description": "Tests of the change from baseline inside one arm. A within-arm change does not separate the treatment from placebo response, natural course or regression to the mean.",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "arm"
+                        ],
+                        "properties": {
+                          "arm": {
+                            "type": "string"
+                          },
+                          "effect_size_type": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "COHENS_D",
+                              "OTHER",
+                              null
+                            ]
+                          },
+                          "effect_size": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "As a string, because sources give ranges across arms."
+                          },
+                          "p_value": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "note": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          }
+                        }
+                      }
+                    },
+                    "met": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ],
+                      "description": "null when the end point was not tested, has no result, or the rule for success is not known."
+                    },
+                    "met_basis": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "enum": [
+                        "BETWEEN_ARM_COMPARISON",
+                        "WITHIN_ARM_CHANGE",
+                        "OTHER",
+                        null
+                      ],
+                      "description": "What the verdict in 'met' rests on. null when 'met' is null."
+                    },
+                    "registry_match": {
+                      "type": "string",
+                      "enum": [
+                        "SAME",
+                        "DIFFERENT_DEFINITION",
+                        "DIFFERENT_ROLE",
+                        "NOT_CHECKED"
+                      ],
+                      "description": "The end point as reported, against the registry record as downloaded (its history is not checked). SAME: same measure, time point and role. DIFFERENT_DEFINITION: the measure, time point or analysis differs. DIFFERENT_ROLE: primary in the registry and not in the report, or the reverse. NOT_CHECKED: not compared."
+                    },
+                    "changed_after_trial_start": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ],
+                      "description": "true when the end point or its confirmatory analysis was changed by a protocol amendment after the trial started."
+                    },
+                    "change_description": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "verbatim_quote": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Short quotation only: the sources are copyrighted."
+                    },
+                    "note": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              },
+              "primary_outcome": {
+                "type": "string",
+                "enum": [
+                  "MET",
+                  "NOT_MET",
+                  "MIXED",
+                  "UNCLEAR",
+                  "SAFETY_ONLY",
+                  "MECHANISM_ONLY",
+                  "NOT_ANALYSED"
+                ],
+                "description": "Overall outcome on the primary end point; the same values as the primary_endpoint column of data/curation/results_checks.csv. Leave out when not recorded."
+              },
+              "results_reported_in": {
+                "type": "array",
+                "uniqueItems": true,
+                "description": "Every place where results were found. An empty list means that none were found (a 'dark' trial).",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "CTGOV_RESULTS",
+                    "OTHER_REGISTRY_RESULTS",
+                    "SPONSOR_REPORT",
+                    "PAPER"
+                  ]
+                }
+              },
+              "results_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "level_2_author_declared_causes": {
+            "type": "array",
+            "description": "Reasons for trial outcome or termination explicitly stated by authors or sponsor, with verbatim quotes.",
+            "items": {
+              "type": "object",
+              "required": [
+                "category",
+                "verbatim_quote",
+                "source_ref"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "category": {
+                  "type": "string",
+                  "enum": [
+                    "HIGH_PLACEBO_RESPONSE",
+                    "LACK_OF_EFFICACY",
+                    "RECRUITMENT_OR_FUNDING",
+                    "SAFETY_OR_TOLERABILITY",
+                    "SUBGROUP_HETEROGENEITY",
+                    "ENDPOINT_INSENSITIVITY",
+                    "DOSE_OR_PROTOCOL",
+                    "POSITIVE_INTERIM_STOP",
+                    "PRECLINICAL_MODEL_VALIDITY",
+                    "DESIGN_OR_ANALYSIS_LIMITATION",
+                    "OTHER"
+                  ],
+                  "description": "PRECLINICAL_MODEL_VALIDITY: the authors doubt that the animal model predicts the effect in humans. DESIGN_OR_ANALYSIS_LIMITATION: a limit of the design or of the analysis that the authors state, also in a trial they report as positive."
+                },
+                "verbatim_quote": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Short quotation only: the sources are copyrighted."
+                },
+                "source_ref": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "level_2_note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Says so when the sources read state no cause, so that an empty list is not read as 'not looked for'."
+          },
+          "level_3_inferred_analysis": {
+            "type": "object",
+            "description": "Analytical hypotheses inferred by curators/LLMs; explicitly marked for domain expert review.",
+            "required": [
+              "reviewer_status",
+              "hypotheses"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "reviewer_status": {
+                "type": "string",
+                "enum": [
+                  "unreviewed",
+                  "expert_reviewed"
+                ]
+              },
+              "hypotheses": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "WRONG_MECHANISM",
+                    "WRONG_SUBTYPE",
+                    "WRONG_TIMING_ACUTE_VS_CHRONIC",
+                    "WRONG_ENDPOINT_DISTRESS_VS_LOUDNESS",
+                    "WRONG_ENDPOINT_PSYCHOACOUSTIC_VS_PATIENT_REPORTED",
+                    "EXCESSIVE_PLACEBO_OR_WEAK_SHAM",
+                    "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+                    "UNDERPOWERED_OR_DESIGN_FLAW",
+                    "EARLIER_SIGNAL_NOT_REPLICATED",
+                    "PRECLINICAL_TRANSLATION_GAP",
+                    "INCONCLUSIVE_INSUFFICIENT_DATA",
+                    "NOT_AN_EFFICACY_TRIAL"
+                  ]
+                },
+                "description": "Why the trial failed or was inconclusive. Empty when the result is positive; what could weaken a result of any sign goes in validity_concerns."
+              },
+              "validity_concerns": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "NO_INERT_CONTROL",
+                    "NO_BLINDING",
+                    "SELECTION_ON_POST_BASELINE_VARIABLE",
+                    "ORDER_CONFOUNDED_WITH_TIME",
+                    "HIGH_ATTRITION",
+                    "ANALYSIS_CHANGED_AFTER_START",
+                    "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY",
+                    "SMALL_SAMPLE",
+                    "SINGLE_CENTRE",
+                    "OTHER"
+                  ]
+                },
+                "description": "Curator's judgement of what limits the result, whatever its sign. null or absent: not assessed. Empty: assessed, none found. SELECTION_ON_POST_BASELINE_VARIABLE: the analysed group is chosen by something measured after the start (response, compliance). ORDER_CONFOUNDED_WITH_TIME: the comparison is between stages in a fixed order. HIGH_ATTRITION and SMALL_SAMPLE have no fixed threshold yet."
+              },
+              "rationale_summary": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

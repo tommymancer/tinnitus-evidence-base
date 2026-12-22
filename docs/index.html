@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What 32 tinnitus trials show, and what they leave open</title>
+<meta name="description" content="An open, structured record of 32 tinnitus trials: what was tested, what happened, and what was never measured. Three ways to help.">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --ink: #14202b; --soft: #55626e; --rule: #d5dce2; --band: #eef3f6; --link: #1757ac; --paper: #257de0; --nopaper: #f47230; }
+@media (prefers-color-scheme: dark) { :root { --bg: #191919; --ink: #efefef; --soft: #a9b0b6; --rule: #3a3f44; --band: #23282c; --link: #84b9f3; --paper: #338ced; --nopaper: #e76624; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.55 "Avenir Next", Avenir, "Segoe UI", "Noto Sans", sans-serif; }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2 { font-family: "Iowan Old Style", Charter, "Palatino Linotype", Georgia, serif; font-weight: 600; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); letter-spacing: -0.015em; margin: 3.5rem 0 1rem; }
+h2 { font-size: 1.6rem; margin: 3rem 0 0.75rem; }
+h3 { font-size: 1.0625rem; margin: 0 0 0.25rem; }
+p { margin: 0 0 1rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.lead { font-size: 1.2rem; }
+.status { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.75rem 0; color: var(--soft); font-size: 0.95rem; }
+.status strong { color: var(--ink); }
+figure { margin: 2.5rem 0 0; }
+figcaption { font-weight: 600; }
+.sub, .note { color: var(--soft); font-size: 0.9rem; font-weight: 400; margin: 0.15rem 0 0.75rem; }
+.key { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; font-size: 0.9rem; padding: 0; margin: 0 0 0.5rem; list-style: none; }
+.key i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; margin-right: 0.4rem; vertical-align: -0.05rem; }
+.chart { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.3; }
+.chart th { text-align: left; font-weight: 400; padding: 0.17rem 0.75rem 0.17rem 0; width: 14.5rem; }
+.chart th a { color: inherit; text-decoration: none; }
+.chart th a:hover { text-decoration: underline; }
+.chart .group th { font-weight: 600; padding-top: 0.9rem; border-bottom: 1px solid var(--rule); }
+.chart .group span { font-weight: 400; color: var(--soft); margin-left: 0.35rem; }
+.chart .track { padding: 0.17rem 0; }
+.chart .n { width: 3rem; text-align: right; font-variant-numeric: tabular-nums; }
+.bar { display: block; height: 0.8rem; border-radius: 0 4px 4px 0; min-width: 3px; }
+.bar.paper { background: var(--paper); } .bar.nopaper { background: var(--nopaper); }
+tr:hover .bar { filter: brightness(1.12); }
+.tip { position: fixed; z-index: 2; max-width: 18rem; pointer-events: none; background: var(--ink); color: var(--bg); padding: 0.45rem 0.65rem; border-radius: 4px; font-size: 0.85rem; line-height: 1.35; }
+.tip b { display: block; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.findings { padding: 0; margin: 0; list-style: none; }
+.findings li { padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+.findings li:first-child { border-top: 0; padding-top: 0; }
+.findings strong { display: block; }
+.call { background: var(--band); margin-top: 3.5rem; padding: 0.25rem 0 2.5rem; }
+.way { border-top: 1px solid var(--rule); padding: 1.1rem 0; }
+.way p { margin: 0 0 0.4rem; }
+.way .go { font-weight: 600; }
+footer { font-size: 0.85rem; color: var(--soft); padding: 2rem 0 3rem; }
+@media (max-width: 34rem) { h1 { margin-top: 2rem; } .chart th { width: 10rem; } .chart { font-size: 0.82rem; } }
+@media print { .call { background: none; } }
+</style>
+</head>
+<body>
+<main>
+<div class="wrap">
+<h1>What 32 tinnitus trials show, and what they leave open</h1>
+<p class="lead">14 of 17 drug trials with a result missed their main goal. In the sources read, none of the 32 trials shows that the treatment acted on its intended target. So a wrong idea and a drug that never got there look the same.</p>
+<p class="status"><strong>Work in progress.</strong> The records were compiled with the help of an AI model and have not been reviewed by an expert. Nothing here is medical advice. Tommaso Marson, 22 December 2026.</p>
+
+<figure>
+<figcaption>The 23 trials that tested whether a treatment works, by result on the primary end point</figcaption>
+<p class="sub">Bar length is the number of people enrolled. Colour shows where the efficacy result was found.</p>
+<ul class="key"><li><i style="background:var(--paper)"></i>In a paper</li><li><i style="background:var(--nopaper)"></i>Only in a registry or a sponsor synopsis</li></ul>
+<table class="chart">
+<thead class="sr"><tr><th scope="col">Trial</th><th scope="col">Size</th><th scope="col">Enrolled</th></tr></thead>
+<!-- chart:start (written by scripts/build_page.py) -->
+<tbody><tr class="group"><th colspan="3" scope="rowgroup">Met <span>3 trials</span></th></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02669069">Lenire device (TENT-A1)</a></th><td class="track"><span class="bar paper" style="width:44.0%" data-id="NCT02669069" data-detail="met; control: active arms only; result in a paper"></span></td><td class="n">326<span class="sr"> participants; met; control: active arms only; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02737670">Sulodexide</a></th><td class="track"><span class="bar paper" style="width:16.7%" data-id="NCT02737670" data-detail="met; control: placebo; result in a paper"></span></td><td class="n">124<span class="sr"> participants; met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02974543">Michigan device, pilot</a></th><td class="track"><span class="bar paper" style="width:2.8%" data-id="NCT02974543" data-detail="met; control: sham; result in a paper"></span></td><td class="n">21<span class="sr"> participants; met; control: sham; result in a paper</span></td></tr>
+</tbody>
+<tbody><tr class="group"><th colspan="3" scope="rowgroup">Mixed or unclear <span>6 trials</span></th></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT03530306">Lenire device (TENT-A2)</a></th><td class="track"><span class="bar paper" style="width:25.8%" data-id="NCT03530306" data-detail="mixed; control: active arms only; result in a paper"></span></td><td class="n">191<span class="sr"> participants; mixed; control: active arms only; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT05227365">Lenire device (TENT-A3)</a></th><td class="track"><span class="bar paper" style="width:15.1%" data-id="NCT05227365" data-detail="mixed; control: active control; result in a paper"></span></td><td class="n">112<span class="sr"> participants; mixed; control: active control; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT03621735">Michigan device, second trial</a></th><td class="track"><span class="bar paper" style="width:13.4%" data-id="NCT03621735" data-detail="mixed; control: sham; result in a paper"></span></td><td class="n">99<span class="sr"> participants; mixed; control: sham; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT01302873">BGG492</a></th><td class="track"><span class="bar paper" style="width:13.0%" data-id="NCT01302873" data-detail="mixed; control: placebo; result in a paper"></span></td><td class="n">96<span class="sr"> participants; mixed; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02426671">Lenire device, pilot</a></th><td class="track"><span class="bar paper" style="width:8.1%" data-id="NCT02426671" data-detail="unclear; control: none; result in a paper"></span></td><td class="n">60<span class="sr"> participants; unclear; control: none; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00257270">Gabapentin (S. Illinois)</a></th><td class="track"><span class="bar paper" style="width:5.3%" data-id="NCT00257270" data-detail="unclear; control: placebo; result in a paper"></span></td><td class="n">39<span class="sr"> participants; unclear; control: placebo; result in a paper</span></td></tr>
+</tbody>
+<tbody><tr class="group"><th colspan="3" scope="rowgroup">Not met <span>14 trials</span></th></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02040194">AM-101, phase III (TACTT3)</a></th><td class="track"><span class="bar nopaper" style="width:100.0%" data-id="NCT02040194" data-detail="not met; control: placebo; result in a registry or sponsor synopsis only"></span></td><td class="n">741<span class="sr"> participants; not met; control: placebo; result in a registry or sponsor synopsis only</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00955799">Neramexane, phase III (3003)</a></th><td class="track"><span class="bar nopaper" style="width:61.4%" data-id="NCT00955799" data-detail="not met; control: placebo; result in a registry or sponsor synopsis only"></span></td><td class="n">455<span class="sr"> participants; not met; control: placebo; result in a registry or sponsor synopsis only</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00405886">Neramexane, phase II</a></th><td class="track"><span class="bar paper" style="width:58.2%" data-id="NCT00405886" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">431<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00739635">Neramexane, phase III (3001)</a></th><td class="track"><span class="bar nopaper" style="width:55.5%" data-id="NCT00739635" data-detail="not met; control: placebo; result in a registry or sponsor synopsis only"></span></td><td class="n">411<span class="sr"> participants; not met; control: placebo; result in a registry or sponsor synopsis only</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00772980">Neramexane, phase III (3002)</a></th><td class="track"><span class="bar nopaper" style="width:54.8%" data-id="NCT00772980" data-detail="not met; control: placebo; result in a registry or sponsor synopsis only"></span></td><td class="n">406<span class="sr"> participants; not met; control: placebo; result in a registry or sponsor synopsis only</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT01803646">AM-101, phase III (TACTT2)</a></th><td class="track"><span class="bar nopaper" style="width:46.3%" data-id="NCT01803646" data-detail="not met; control: placebo; result in a registry or sponsor synopsis only"></span></td><td class="n">343<span class="sr"> participants; not met; control: placebo; result in a registry or sponsor synopsis only</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00860808">AM-101, phase II (TACTT0)</a></th><td class="track"><span class="bar paper" style="width:33.5%" data-id="NCT00860808" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">248<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT04829214">OTO-313, phase 2</a></th><td class="track"><span class="bar paper" style="width:20.6%" data-id="NCT04829214" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">153<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00317850">Gabapentin (Washington)</a></th><td class="track"><span class="bar paper" style="width:18.2%" data-id="NCT00317850" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">135<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00683644">Zinc</a></th><td class="track"><span class="bar paper" style="width:15.7%" data-id="NCT00683644" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">116<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT02315508">AUT00063 (QUIET-1)</a></th><td class="track"><span class="bar paper" style="width:12.3%" data-id="NCT02315508" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">91<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT01270282">AM-101, phase II (TACTT1)</a></th><td class="track"><span class="bar paper" style="width:11.5%" data-id="NCT01270282" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">85<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00666809">Vardenafil</a></th><td class="track"><span class="bar paper" style="width:5.8%" data-id="NCT00666809" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">43<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+<tr><th scope="row"><a href="https://clinicaltrials.gov/study/NCT00394056">Vestipitant</a></th><td class="track"><span class="bar paper" style="width:3.2%" data-id="NCT00394056" data-detail="not met; control: placebo; result in a paper"></span></td><td class="n">24<span class="sr"> participants; not met; control: placebo; result in a paper</span></td></tr>
+</tbody>
+<!-- chart:end -->
+</table>
+<p class="note" style="margin-top:1rem">Do not read this as devices beating drugs. All 17 drug trials had a placebo. Only two of the six device trials had a sham.</p>
+</figure>
+
+<h2>Four things the trials show</h2>
+<ul class="findings">
+<li><strong>No positive result has been repeated by an independent group.</strong> The nearest is the Michigan device: two sham-controlled trials point the same way, both from the laboratory that developed it. The second is mixed.</li>
+<li><strong>Early signals did not hold.</strong> Neramexane, AM-101 and OTO-313 went on after a signal in a secondary measure, a subgroup or a later analysis. The larger trials did not confirm it.</li>
+<li><strong>The largest negative results are the hardest to find.</strong> For 5 of the 14 negative trials, with 64% of the participants in the 14, no paper with the efficacy result was found in five databases.</li>
+<li><strong>The reason for failure stays open.</strong> Nine trials measured how much drug was in the body. In the sources read, none shows what the treatment did to its target.</li>
+</ul>
+
+<h2>How far to trust this</h2>
+<ul>
+<li>One reader, working with an AI model, recorded both the design and the results.</li>
+<li>For 13 of the 32 trials the paper was read only as an abstract. That includes sulodexide, the only drug trial that met its goal: its full paper is behind a paywall.</li>
+<li>The 32 are all 26 finished or stopped phase 2 and 3 drug trials for non-pulsatile tinnitus on ClinicalTrials.gov, and six trials of two devices chosen by hand. Sound therapy, CBT and magnetic stimulation are not covered yet.</li>
+</ul>
+
+<h2>What is in the repository</h2>
+<ul>
+<li><a href="https://github.com/tommymancer/tinnitus-evidence-base/blob/main/reports/v1_synthesis_draft.md">The full draft report</a>, with a table of all 32 trials</li>
+<li><a href="https://github.com/tommymancer/tinnitus-evidence-base/tree/main/data/programmes">The records</a>: 17 programmes as JSON files, each fact with its source and how deeply it was read</li>
+<li><a href="https://github.com/tommymancer/tinnitus-evidence-base/blob/main/data/processed/trials_catalog.csv">A catalogue of 796 registered trials</a> from ClinicalTrials.gov and the WHO registry platform</li>
+</ul>
+</div>
+
+<section class="call" id="open-call">
+<div class="wrap">
+<h2>Open call: 3 concrete ways to collaborate</h2>
+<p>Each one is small, has a clear end, and is credited by name if you wish.</p>
+<div class="way">
+<h3>1. Review one record</h3>
+<p>For clinicians, audiologists and trial methodologists. Pick a programme you know and check it against its sources. A record you confirm is marked as expert-reviewed. None is yet.</p>
+<p class="go"><a href="https://github.com/tommymancer/tinnitus-evidence-base/issues/new?template=1-review-a-record.md">Review a record</a></p>
+</div>
+<div class="way">
+<h3>2. Fill a gap we could not</h3>
+<p>For anyone with library access, and for people who worked on these trials. Report what a full paper says about effect size, withdrawals and blinding: sulodexide and gabapentin come first. Or tell us where the phase III results of neramexane and AM-101 were published, if they were.</p>
+<p class="go"><a href="https://github.com/tommymancer/tinnitus-evidence-base/issues/new?template=2-fill-a-gap.md">Fill a gap</a></p>
+</div>
+<div class="way">
+<h3>3. Add a programme</h3>
+<p>For research groups and students. The format is ready for treatments that are missing: sound therapy, CBT, magnetic stimulation, other devices. One programme is one file, and automatic checks test its format.</p>
+<p class="go"><a href="https://github.com/tommymancer/tinnitus-evidence-base/issues/new?template=3-add-a-programme.md">Add a programme</a></p>
+</div>
+<p class="note">The links open a form on GitHub, which needs a free account. What you write there is public, so please leave out personal health information.</p>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>Code: MIT. Records and texts: CC BY-NC 4.0. Material from other sources keeps its own terms: <a href="https://github.com/tommymancer/tinnitus-evidence-base/blob/main/DATA_LICENSE.md">details</a>.</p>
+<p>The catalogue includes data from the WHO International Clinical Trials Registry Platform (ICTRP), processed on 17 December 2026, whose terms exclude marketing, promotional and commercial use. The neramexane phase III results come from sponsor synopses that are the property of Merz Pharmaceuticals GmbH and may not be used commercially without written permission.</p>
+</div>
+</footer>
+<script>
+(function () {
+  var tip;
+  function hide() { if (tip) { tip.remove(); tip = null; } }
+  document.querySelectorAll('.chart .bar').forEach(function (bar) {
+    var row = bar.closest('tr');
+    row.addEventListener('pointermove', function (e) {
+      if (!tip) {
+        tip = document.createElement('div'); tip.className = 'tip';
+        var b = document.createElement('b'); b.textContent = row.querySelector('.n').firstChild.textContent + ' enrolled';
+        var s = document.createElement('span'); s.textContent = bar.dataset.id + ': ' + bar.dataset.detail;
+        tip.append(b, s); document.body.append(tip);
+      }
+      tip.style.left = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8) + 'px';
+      tip.style.top = Math.min(e.clientY + 14, window.innerHeight - tip.offsetHeight - 8) + 'px';
+    });
+    row.addEventListener('pointerleave', hide);
+  });
+  window.addEventListener('scroll', hide, { passive: true });
+})();
+</script>
+</body>
+</html>

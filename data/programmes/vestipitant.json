@@ -1,0 +1,168 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "vestipitant",
+  "name": "Vestipitant, alone or with paroxetine (GlaxoSmithKline)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral neurokinin-1 receptor antagonist",
+  "mechanism_source": "PMID 21646935 (abstract)",
+  "lead_developers": [
+    "GlaxoSmithKline"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "No other tinnitus trial of this drug is in the catalogue."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00394056",
+      "other_registry_ids": [
+        "EUCTR2006-003295-36-GB"
+      ],
+      "trial_acronym_or_title": "Crossover study of vestipitant and vestipitant with paroxetine",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00394056",
+          "url": "https://clinicaltrials.gov/study/NCT00394056",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "21646935",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21646935/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": 3,
+          "washout": null,
+          "note": "Three periods: vestipitant, vestipitant with paroxetine, placebo. The sources read do not give the washout."
+        },
+        "enrollment": {
+          "count": 24,
+          "kind": "RANDOMISED",
+          "source_ref": "PMID 21646935, abstract",
+          "note": "the registry record gives 26 enrolled"
+        },
+        "population_time_since_onset": {
+          "categories_included": [],
+          "min_months": null,
+          "max_months": null,
+          "criterion_text": "no duration criterion in the registry record; the abstract speaks of chronic tinnitus"
+        },
+        "subtype_required": "tinnitus with hearing loss on the audiogram, Tinnitus Handicap Inventory grade 3 or 4, and a response to a lidocaine infusion test",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma concentrations of vestipitant; the abstract reports no relation between concentration and tinnitus intensity",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus loudness on a visual analogue scale",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "2 hours after dosing, on day 1 and day 14 of each period",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "vestipitant",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": null,
+                "confirmatory": null,
+                "note": "Days 1 and 14: no statistically significant benefit; values and p not in the abstract."
+              },
+              {
+                "arms_compared": [
+                  "vestipitant",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": null,
+                "confirmatory": false,
+                "note": "Mean over the treatment period: intensity significantly worse with vestipitant; values and p not in the abstract."
+              },
+              {
+                "arms_compared": [
+                  "vestipitant + paroxetine",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": null,
+                "confirmatory": null,
+                "note": "No statistically significant benefit; values and p not in the abstract."
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "NOT_CHECKED",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Not compared with the registry: the registry record names this scale at 2 hours after dosing as the one primary outcome, and the abstract lists it among several main outcome measures without naming a primary."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "No significant benefit either on the scales for pitch and distress, on arousal and anxiety, or on the Tinnitus Handicap Inventory. Distress was also significantly worse with vestipitant over the treatment period. The EU register flags results for this trial (EUCTR2006-003295-36-GB); that page was not read.",
+        "control_description": "Placebo in a crossover: each participant had a period with each of the two treatments and one with placebo. The sources read do not describe the placebo.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant and investigator. Only the abstract was read, and it does not say whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "a single dose, then repeated dosing for 14 days, in each period; the sources read do not give the doses",
+          "duration_weeks": 2,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "was not effective in ameliorating tinnitus in this patient group",
+          "source_ref": "PMID 21646935, abstract"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_MECHANISM"
+        ],
+        "validity_concerns": [
+          "SMALL_SAMPLE",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "An anxiolytic drug tested for two weeks in 24 people selected for hearing loss, moderate handicap and a response to lidocaine. Nothing improved, and loudness and distress were worse with the drug than with placebo over the period, which speaks against the mechanism more than against the size of the trial. Validity: 24 participants in a three-period crossover; one tertiary centre, with referrals from a second hospital. Withdrawals, washout and doses could not be assessed from the abstract."
+      }
+    }
+  ]
+}

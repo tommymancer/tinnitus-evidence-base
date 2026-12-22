@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "zinc",
+  "name": "Zinc supplementation (University of Iowa)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral zinc, 50 mg per day",
+  "mechanism_source": "PMID 23598691 (abstract)",
+  "lead_developers": [
+    "University of Iowa"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read. Zinc is a supplement, not a development programme.",
+      "Three more zinc trials in the catalogue are not assigned yet (NCT02951715, TCTR20241027001, IRCT20180624040213N1)."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00683644",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Zinc to treat tinnitus in the elderly",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00683644",
+          "url": "https://clinicaltrials.gov/study/NCT00683644",
+          "document": "results posted 2017-12-13",
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "23598691",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23598691/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": 2,
+          "washout": "1 month",
+          "note": "Analysed per treatment: the periods with zinc were pooled against the periods with placebo, whichever came first."
+        },
+        "enrollment": {
+          "count": 116,
+          "kind": "RANDOMISED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "58 to each sequence"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "Tinnitus for 6 months or more"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Handicap Questionnaire, improvement of 20 points or more",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "baseline to 4 months of each treatment",
+            "analysis_population": "participants who completed 4 months of the treatment",
+            "value_definition": "percentage improving by 20 points or more, computed from the counts (5 of 93 and 2 of 94)",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "zinc",
+                "arm_role": "ACTIVE",
+                "n_analysed": 93,
+                "value": 5.4,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 94,
+                "value": 2.1,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "zinc",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": ">0.05",
+                "confirmatory": true,
+                "note": "Chi-square test. Relative improvement 2.53 (95% CI 0.5 to 12.7)."
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The registry record states the same rule of 20 points. Mean scores on the 0 to 100 scale: 22.0 at baseline and 23.7 at 4 months with zinc, 24.9 and 25.4 with placebo."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER",
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "The authors give the observed power as 0.16 for zinc and 0.06 for placebo.",
+        "control_description": "Placebo capsule once a day for 4 months.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant and investigator. The abstract and the registry results do not say whether the blinding held."
+        },
+        "treatment_delivery": {
+          "schedule": "zinc sulfate, 50 mg of elemental zinc by mouth once a day for 4 months per period",
+          "duration_weeks": 17,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "LACK_OF_EFFICACY",
+          "verbatim_quote": "Zinc is not an effective treatment for tinnitus in this subgroup of patients",
+          "source_ref": "PMID 23598691, abstract"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_MECHANISM",
+          "WRONG_SUBTYPE",
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "HIGH_ATTRITION",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "Participants were chosen by age over 60, as more likely to lack zinc, and not by a measured deficiency; only zinc levels above normal were excluded. The mean handicap score at entry was about 22 to 25 on a 100-point scale with no minimum for inclusion, and success was an improvement of 20 points, which few participants could reach. Validity: 27 of 116 randomised did not complete (23%), 13 of them for low copper or other health problems; one tertiary centre. The end point matches the registry record, whose results were posted after the paper."
+      }
+    }
+  ]
+}

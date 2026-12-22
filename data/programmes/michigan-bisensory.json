@@ -1,0 +1,581 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "michigan-bisensory",
+  "name": "Michigan bisensory stimulation, sound and somatosensory (University of Michigan)",
+  "modality": "DEVICE_NEUROMODULATION",
+  "mechanism_or_target": "Timed auditory and somatosensory stimulation meant to induce long-term depression in the dorsal cochlear nucleus",
+  "mechanism_source": "PMID 29298868 (abstract)",
+  "lead_developers": [
+    "University of Michigan"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [
+    {
+      "citation_ref": "PMID 29298868",
+      "cited_by_trial_id": "NCT02974543",
+      "animal_species": "guinea pig",
+      "induction_model": "noise_trauma",
+      "behavioral_readout": "GPIAS",
+      "timing_post_insult": "chronic: tinnitus assessed 8 weeks after noise exposure, then 25 days of treatment",
+      "verbatim_quote": "reduced physiological and behavioral evidence of tinnitus in the guinea pigs after 25 days"
+    }
+  ],
+  "preclinical_rationale_note": "One entry: the animal experiment reported in the same paper as the pilot trial. The earlier papers it builds on were not read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Both trials are from the laboratory that developed the device, at a single centre. No independent trial is in the catalogue.",
+      "Programme status not recorded: no source read."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT02974543",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Pilot crossover trial",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02974543",
+          "url": "https://clinicaltrials.gov/study/NCT02974543",
+          "document": null,
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "29298868",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29298868/",
+          "document": "open-access full text on PubMed Central, searched for design, primary end point and limitations; not read in full",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "PILOT_OR_FEASIBILITY",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": 2,
+          "washout": "4 weeks",
+          "note": null
+        },
+        "enrollment": {
+          "count": 21,
+          "kind": "RANDOMISED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "35 consented, 14 screened out before allocation; 20 completed"
+        },
+        "population_time_since_onset": {
+          "categories_included": [],
+          "min_months": null,
+          "max_months": null,
+          "criterion_text": "no duration criterion in the registry record"
+        },
+        "subtype_required": "somatic tinnitus: the participant can modulate the tinnitus with a somatic manoeuvre",
+        "stratification": [],
+        "control_type": "SHAM_BLINDED",
+        "control_description": "Sham is the same sound without the electrical stimulus, from the same device with electrodes in place. The electrical stimulus is close to threshold.",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "treatment_delivery": {
+          "schedule": "30 minutes per day for 28 days per period, 4-week washout",
+          "duration_weeks": 4,
+          "adherence": null,
+          "device_settings": "sound derived from the participant's tinnitus spectrum, paired with electrical stimulation at the interval that induced long-term depression in the guinea pig"
+        },
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Functional Index",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "4 weeks on treatment or sham",
+            "analysis_population": null,
+            "value_definition": "mean change from baseline (mean of weekly assessments), points",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "active, first period",
+                "arm_role": "ACTIVE",
+                "n_analysed": 10,
+                "value": -10.08,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 6.79,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, first period",
+                "arm_role": "CONTROL",
+                "n_analysed": 10,
+                "value": -4.34,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 4.11,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "active, second period (after sham)",
+                "arm_role": "ACTIVE",
+                "n_analysed": 10,
+                "value": -5.27,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 6.46,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, second period (after active)",
+                "arm_role": "CONTROL",
+                "n_analysed": 10,
+                "value": 0.95,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 10.32,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period",
+                  "active, second period (after sham)",
+                  "sham, second period (after active)"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "< 0.05",
+                "confirmatory": true,
+                "note": "mixed model across all periods, as posted on ClinicalTrials.gov"
+              },
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": null,
+                "confirmatory": false,
+                "note": "first period only; no separate test posted"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus loudness matching (TinnTester)",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "4 weeks on treatment or sham",
+            "analysis_population": null,
+            "value_definition": "mean change from baseline (mean of weekly assessments), dB",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "active, first period",
+                "arm_role": "ACTIVE",
+                "n_analysed": 10,
+                "value": -8.25,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 9.69,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, first period",
+                "arm_role": "CONTROL",
+                "n_analysed": 10,
+                "value": -3.34,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 4.5,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "active, second period (after sham)",
+                "arm_role": "ACTIVE",
+                "n_analysed": 10,
+                "value": -7.85,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 8.79,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, second period (after active)",
+                "arm_role": "CONTROL",
+                "n_analysed": 10,
+                "value": -3.17,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 5.02,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period",
+                  "active, second period (after sham)",
+                  "sham, second period (after active)"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "< 0.05",
+                "confirmatory": true,
+                "note": "mixed model across all periods, as posted on ClinicalTrials.gov"
+              },
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": null,
+                "confirmatory": false,
+                "note": "first period only; no separate test posted"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "MET",
+        "results_reported_in": [
+          "CTGOV_RESULTS",
+          "PAPER"
+        ],
+        "results_note": "The paper was found by hand; it is not linked from the registry record.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "The paper states that participants and investigators were blinded to active or sham for the whole study and that the take-home devices were programmed by encrypted software. No statement on whether participants could tell was found in the passages read."
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "The authors report the result as positive and state no cause of failure.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "SMALL_SAMPLE",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "Positive on both primary end points against a sham, in 20 participants at the developer's centre. With ten per sequence the estimate is imprecise, and it needs replication; the second trial is the same laboratory's."
+      }
+    },
+    {
+      "trial_id": "NCT03621735",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Second crossover trial",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT03621735",
+          "url": "https://clinicaltrials.gov/study/NCT03621735",
+          "document": null,
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "37266943",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37266943/",
+          "document": "open-access full text on PubMed Central (PMC10238951), read in full",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "NA",
+        "development_stage": "UNCLEAR",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": 2,
+          "washout": "6 weeks",
+          "note": "Because of carryover only the first period was analysed, as two parallel groups."
+        },
+        "enrollment": {
+          "count": 99,
+          "kind": "RANDOMISED",
+          "source_ref": "PMID 37266943, abstract",
+          "note": "337 screened; 26 withdrew after enrolment, mostly because of the weekly visits. Laboratory visits stopped from March to August 2020. The paper defines the intention-to-treat population as all 99; ClinicalTrials.gov gives week 6 values for 85."
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": null,
+          "criterion_text": "preferably onset of tinnitus less than one year ago, but present for at least 6 months"
+        },
+        "subtype_required": "somatic tinnitus: the participant can modulate the tinnitus with a somatic manoeuvre",
+        "stratification": [],
+        "control_type": "SHAM_BLINDED",
+        "control_description": "Sham is the same sound without the electrical stimulus, from the same device with electrodes in place. The electrical stimulus is close to threshold.",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "blinding_detail": {
+          "success_check": "INFORMALLY_REPORTED",
+          "description": "Participants said the electrical stimulus, set close to threshold, was hard to tell from the sham. The full text reports no formal test of the blinding."
+        },
+        "treatment_delivery": {
+          "schedule": "30 minutes per day for 6 weeks per period, 6-week washout, follow-up to week 36",
+          "duration_weeks": 6,
+          "adherence": null,
+          "device_settings": null
+        },
+        "target_engagement_status": "NOT_MEASURED",
+        "target_engagement_method": "The full text reports no measure of activity in the dorsal cochlear nucleus in the participants.",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Functional Index",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 6 of the first period",
+            "analysis_population": "intention to treat, first period only",
+            "value_definition": "mean change from baseline, points (ClinicalTrials.gov)",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "active, first period",
+                "arm_role": "ACTIVE",
+                "n_analysed": 41,
+                "value": -12.0,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 2.3,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, first period",
+                "arm_role": "CONTROL",
+                "n_analysed": 44,
+                "value": -6.5,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 1.9,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": -4.3,
+                "favours_active": true,
+                "p_value": "< 0.001",
+                "confirmatory": true,
+                "note": "model estimate from the paper, intention to treat; per protocol -6.8, P < .001"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": true,
+            "change_description": "Planned as a crossover analysis; because of carryover only the first period was analysed.",
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus loudness level (TinnTester)",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 6 of the first period",
+            "analysis_population": "intention to treat, first period only",
+            "value_definition": "mean change from baseline, dB sensation level (ClinicalTrials.gov)",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "active, first period",
+                "arm_role": "ACTIVE",
+                "n_analysed": 41,
+                "value": -6.1,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 1.8,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, first period",
+                "arm_role": "CONTROL",
+                "n_analysed": 44,
+                "value": -3.7,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 1.3,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.08",
+                "confirmatory": true,
+                "note": "intention to treat at week 6, as the paper gives it (-5.8 dB); per protocol P = .03"
+              },
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.001",
+                "confirmatory": null,
+                "note": "intention to treat at week 12, after the washout"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": true,
+            "change_description": "Planned as a crossover analysis; because of carryover only the first period was analysed.",
+            "verbatim_quote": null,
+            "note": "Not significant in the intention-to-treat population at week 6, significant at week 12."
+          },
+          {
+            "instrument": "Tinnitus Handicap Inventory",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "week 6 of the first period",
+            "analysis_population": "intention to treat, first period only",
+            "value_definition": "mean change from baseline, points (ClinicalTrials.gov)",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "active, first period",
+                "arm_role": "ACTIVE",
+                "n_analysed": 41,
+                "value": -5.8,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 2.1,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "sham, first period",
+                "arm_role": "CONTROL",
+                "n_analysed": 44,
+                "value": -1.6,
+                "dispersion": {
+                  "type": "SE",
+                  "value": 1.5,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "active, first period",
+                  "sham, first period"
+                ],
+                "between_group_difference": -4.0,
+                "favours_active": true,
+                "p_value": "0.049",
+                "confirmatory": true,
+                "note": "mean difference from the paper, intention to treat; -4.4 at week 12, P = .051"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Primary outcome in the registry record; the paper reports it as a secondary end point."
+          }
+        ],
+        "primary_outcome": "MIXED",
+        "results_reported_in": [
+          "CTGOV_RESULTS",
+          "PAPER"
+        ],
+        "results_note": "No statistical analysis is posted on ClinicalTrials.gov; the tests are from the paper."
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "DESIGN_OR_ANALYSIS_LIMITATION",
+          "verbatim_quote": "Because there was a carryover effect, only period 1 was used for analysis",
+          "source_ref": "PMID 37266943, full text, Statistical analysis"
+        },
+        {
+          "category": "HIGH_PLACEBO_RESPONSE",
+          "verbatim_quote": "a placebo effect is certainly possible",
+          "source_ref": "PMID 37266943, full text, Limitations"
+        }
+      ],
+      "level_2_note": "The authors report the result as positive; the quotations are the limits they state.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [],
+        "validity_concerns": [
+          "HIGH_ATTRITION",
+          "ANALYSIS_CHANGED_AFTER_START",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "The strongest design among the device trials filled so far: randomised, with a sham that participants said they could not tell apart. The limits are that the crossover became a comparison of two groups in the first period, about a quarter of the participants withdrew, loudness was not significant in the intention-to-treat population at week 6, and one registered primary outcome is reported as secondary. Single centre, run by the developers; not replicated elsewhere. The difference from sham on the Tinnitus Functional Index (4.3 points by intention to treat, 6.8 per protocol) is smaller than the 13 points usually taken as a clinically important change within a person."
+      }
+    }
+  ]
+}

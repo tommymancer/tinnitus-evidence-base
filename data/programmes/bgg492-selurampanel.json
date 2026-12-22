@@ -1,0 +1,214 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "bgg492-selurampanel",
+  "name": "BGG492, selurampanel (Novartis)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Oral competitive AMPA glutamate receptor antagonist",
+  "mechanism_source": "PMID 33637230 (abstract)",
+  "lead_developers": [
+    "Novartis Pharmaceuticals"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-20",
+    "notes": [
+      "Programme status not recorded: no sponsor statement was read.",
+      "No other tinnitus trial of this drug is in the catalogue. The trial ended in 2012 and the paper appeared in 2021."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT01302873",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Proof-of-concept crossover study",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT01302873",
+          "url": "https://clinicaltrials.gov/study/NCT01302873",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "33637230",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33637230/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "CROSSOVER",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 96,
+          "kind": "UNSPECIFIED",
+          "source_ref": "ClinicalTrials.gov",
+          "note": "actual enrolment as registered"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": 36,
+          "criterion_text": "chronic (>6 months and <36 months) subjective tinnitus"
+        },
+        "subtype_required": null,
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "TBF-12 responders",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "after 2 weeks of treatment",
+            "analysis_population": null,
+            "value_definition": "percentage of patients with an improvement of at least 4 points from baseline (23 and 12 patients)",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "BGG492",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 26.7,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": 14.0,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "BGG492",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.064",
+                "confirmatory": true,
+                "note": "odds ratio 2.30 (90% CI 1.10 to 4.83)"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": true,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_DEFINITION",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Met by the authors' pre-set proof-of-concept criteria. The registry record lists the change in score; the abstract reports responders."
+          },
+          {
+            "instrument": "Tinnitus loudness on a visual analogue scale, responders",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "after 2 weeks of treatment",
+            "analysis_population": null,
+            "value_definition": "percentage of responders (23 and 24 patients); the abstract does not define the response",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "BGG492",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 26.7,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": 27.6,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "BGG492",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": "0.848",
+                "confirmatory": true,
+                "note": "odds ratio 0.94 (90% CI 0.52 to 1.67)"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_DEFINITION",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The registry record lists the change in score; the abstract reports responders."
+          }
+        ],
+        "primary_outcome": "MIXED",
+        "results_reported_in": [
+          "PAPER"
+        ],
+        "results_note": "After a single dose, loudness (P = 0.012) and annoyance (P = 0.004) were lower than with placebo; these are not primary end points.",
+        "control_description": "Placebo in a crossover: each participant had a period with the drug and a period with placebo. The registry record does not describe the placebo.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant, care provider, investigator and outcomes assessor. Only the abstract was read. Dizziness was reported by half of the participants at the higher dose and by about a tenth with placebo, which may have revealed the treatment."
+        },
+        "treatment_delivery": {
+          "schedule": "50 mg or 100 mg three times a day by mouth for 2 weeks per period",
+          "duration_weeks": 2,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "SAFETY_OR_TOLERABILITY",
+          "verbatim_quote": "supporting further clinical investigation of AMPA receptor antagonists with an improved benefit/risk ratio",
+          "source_ref": "PMID 33637230, abstract"
+        },
+        {
+          "category": "DOSE_OR_PROTOCOL",
+          "verbatim_quote": "showed higher efficacy but somewhat lower tolerability compared to 50mg TID",
+          "source_ref": "PMID 33637230, abstract"
+        }
+      ],
+      "level_2_note": "The authors report the trial as positive; the quotations are their reasons for looking for a better tolerated drug.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INCONCLUSIVE_INSUFFICIENT_DATA",
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY",
+          "OTHER"
+        ],
+        "rationale_summary": "The two primary end points disagree: more handicap responders with the drug (p = 0.064), no difference in loudness after two weeks. Dizziness in half of the participants at the higher dose, against about a tenth with placebo, may have revealed the treatment, and in a crossover trial each participant can compare the two periods. Two weeks of treatment. Validity: both primary end points are registered as a change in score and reported as responder rates; OTHER stands for the possible unblinding by dizziness. Sites, withdrawals and washout could not be assessed from the abstract."
+      }
+    }
+  ]
+}

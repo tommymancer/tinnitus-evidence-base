@@ -1,0 +1,635 @@
+{
+  "as_of": "2026-12-17",
+  "sources": {
+    "clinicaltrials_gov": {
+      "query": {
+        "query.cond": "tinnitus",
+        "filter.advanced": "AREA[StudyType]INTERVENTIONAL"
+      },
+      "fetched_at_utc": "2026-12-17T08:13:59Z",
+      "registry_data_timestamp": "2026-12-16T10:00:05",
+      "total_count_reported": 395
+    },
+    "who_ictrp": {
+      "attribution": "Data from the WHO International Clinical Trials Registry Platform (ICTRP).",
+      "search_term": "tinnitus",
+      "data_processed_by_ictrp_on": "2026-12-17",
+      "export_sha256": "00fb7806ef1f9dbad18ed00e630c3af2a2d198bec981d071271ba5ccddf82999",
+      "records": 974,
+      "interventional_records": 793,
+      "link_status_counts_interventional": {
+        "ictrp_only": 401,
+        "ctgov_in_catalog": 355,
+        "same_as_ctgov": 29,
+        "same_as_ictrp_record": 8
+      },
+      "link_method_counts": {
+        "same_id": 355,
+        "manual": 19,
+        "shared_protocol_id": 8,
+        "ctgov_lists_registry_id": 6,
+        "nct_in_secondary_id": 4
+      }
+    },
+    "literature": {
+      "ids_searched": {
+        "clinicaltrials_gov": 395,
+        "other_registries": 438
+      },
+      "pubmed": {
+        "status": "ok",
+        "query_template": "<ID>[si] OR <ID>[tiab]",
+        "trials_searched": 833,
+        "trials_with_match": 130,
+        "distinct_pmids": 182
+      },
+      "europe_pmc": {
+        "status": "unavailable",
+        "query_template": "\"<ID>\"",
+        "trials_searched": 15,
+        "trials_with_match": 7,
+        "error": "HTTP Error 503: Service Temporarily Unavailable",
+        "trials_not_searched": 818
+      }
+    }
+  },
+  "how_to_read": "no_public_results_found_upper_bound counts trials with no results on a registry, no result paper linked on the registry, and no paper found by the literature sources that answered. Papers that do not cite a registry ID are missed, so the true number of unpublished trials is lower. For trials found only through WHO ICTRP the registry does not say whether the trial has finished; see other_registries.core_trials.",
+  "all_registries": {
+    "trials": 796,
+    "by_data_source": {
+      "who_ictrp_export": 401,
+      "clinicaltrials_gov_api": 395
+    },
+    "relevance_counts": {
+      "core": 691,
+      "out_of_scope": 55,
+      "related": 50
+    },
+    "core_by_data_source": {
+      "who_ictrp_export": 354,
+      "clinicaltrials_gov_api": 337
+    },
+    "ctgov_trials_also_in_another_registry": 25
+  },
+  "clinicaltrials_gov": {
+    "universe": {
+      "total": 395,
+      "status_counts": {
+        "COMPLETED": 221,
+        "UNKNOWN": 60,
+        "RECRUITING": 38,
+        "NOT_YET_RECRUITING": 28,
+        "TERMINATED": 17,
+        "WITHDRAWN": 15,
+        "ACTIVE_NOT_RECRUITING": 8,
+        "ENROLLING_BY_INVITATION": 5,
+        "SUSPENDED": 3
+      },
+      "sponsor_class_counts": {
+        "OTHER": 293,
+        "INDUSTRY": 75,
+        "FED": 15,
+        "OTHER_GOV": 9,
+        "NETWORK": 3
+      },
+      "intervention_type_counts": {
+        "DEVICE": 154,
+        "OTHER": 92,
+        "DRUG": 86,
+        "BEHAVIORAL": 72,
+        "PROCEDURE": 26,
+        "DIETARY_SUPPLEMENT": 13,
+        "DIAGNOSTIC_TEST": 5,
+        "BIOLOGICAL": 4,
+        "COMBINATION_PRODUCT": 3,
+        "RADIATION": 3
+      },
+      "phase_counts": {
+        "NA": 287,
+        "PHASE2": 55,
+        "PHASE1": 23,
+        "PHASE3": 23,
+        "PHASE4": 17,
+        "EARLY_PHASE1": 6
+      },
+      "allocation_counts": {
+        "RANDOMIZED": 290,
+        "NA": 77,
+        "NON_RANDOMIZED": 27,
+        "MISSING": 1
+      },
+      "masking_counts": {
+        "NONE": 157,
+        "DOUBLE": 81,
+        "SINGLE": 73,
+        "TRIPLE": 44,
+        "QUADRUPLE": 40
+      }
+    },
+    "relevance": {
+      "counts": {
+        "core": 337,
+        "out_of_scope": 32,
+        "related": 26
+      },
+      "decided_by": {
+        "rule": 313,
+        "manual": 82
+      },
+      "pulsatile_among_core": 9
+    },
+    "core_trials": {
+      "total": 337,
+      "completion_bucket_counts": {
+        "finished": 210,
+        "ongoing": 64,
+        "unknown_past_completion": 51,
+        "withdrawn": 11,
+        "unknown_no_past_date": 1
+      },
+      "status_counts": {
+        "COMPLETED": 197,
+        "UNKNOWN": 52,
+        "RECRUITING": 32,
+        "NOT_YET_RECRUITING": 20,
+        "TERMINATED": 13,
+        "WITHDRAWN": 11,
+        "ACTIVE_NOT_RECRUITING": 6,
+        "SUSPENDED": 3,
+        "ENROLLING_BY_INVITATION": 3
+      },
+      "intervention_type_counts": {
+        "DEVICE": 143,
+        "OTHER": 72,
+        "BEHAVIORAL": 67,
+        "DRUG": 62,
+        "PROCEDURE": 22,
+        "DIETARY_SUPPLEMENT": 11,
+        "BIOLOGICAL": 3,
+        "COMBINATION_PRODUCT": 2,
+        "RADIATION": 1,
+        "DIAGNOSTIC_TEST": 1
+      },
+      "masking_counts": {
+        "NONE": 131,
+        "DOUBLE": 77,
+        "SINGLE": 63,
+        "TRIPLE": 36,
+        "QUADRUPLE": 30
+      },
+      "finished": {
+        "total": 210,
+        "evidence_counts": {
+          "none_found": 103,
+          "registry_linked_paper": 54,
+          "registry_results": 50,
+          "other_registry_results": 2,
+          "pubmed_registry_id_match": 1
+        },
+        "no_public_results_found_upper_bound": 103,
+        "pct_no_public_results_found": 49.0
+      },
+      "unknown_past_completion": {
+        "total": 51,
+        "evidence_counts": {
+          "none_found": 39,
+          "registry_linked_paper": 12
+        },
+        "no_public_results_found_upper_bound": 39,
+        "pct_no_public_results_found": 76.5
+      }
+    },
+    "vertical_slice_candidates": {
+      "definition": "core, not pulsatile",
+      "finished_phase2_3_drug_trials": 26,
+      "finished_phase2_3_drug_trials_results": {
+        "found_automatically": 13,
+        "hand_check_of_the_rest": {
+          "registry_results_only": 6,
+          "published_paper": 5,
+          "nothing_found_recent": 2
+        }
+      },
+      "finished_phase2_3_drug_trials_primary_endpoint": {
+        "not_met": 14,
+        "safety_only": 4,
+        "not_analysed": 2,
+        "not_recorded": 2,
+        "met": 1,
+        "mechanism_only": 1,
+        "unclear": 1,
+        "mixed": 1
+      },
+      "stale_unknown_phase2_3_drug_trials": 2,
+      "finished_blinded_randomized_device_trials": 48,
+      "stale_unknown_blinded_randomized_device_trials": 19
+    },
+    "terminated_core_trials": [
+      {
+        "nct_id": "NCT02734576",
+        "brief_title": "Venous Sinus Stenting To Treat Intractable Pulsatile Tinnitus Caused By Venous Sinus Stenosis",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Weill Medical College of Cornell University",
+        "enrollment_count": 10,
+        "publication_evidence": "registry_results",
+        "why_stopped": "Study closed due to positive interim results."
+      },
+      {
+        "nct_id": "NCT00845975",
+        "brief_title": "Study of Low Level Laser Therapy and Tinnitus Relief",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Erchonia Corporation",
+        "enrollment_count": 18,
+        "publication_evidence": "registry_results",
+        "why_stopped": "New information suggested a more effective treatment protocol."
+      },
+      {
+        "nct_id": "NCT05374421",
+        "brief_title": "Efficacy of the Erchonia Corporation THL™ for Providing Relief of Tinnitus Symptoms",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Erchonia Corporation",
+        "enrollment_count": 23,
+        "publication_evidence": "registry_results",
+        "why_stopped": "Sponsor decision"
+      },
+      {
+        "nct_id": "NCT04210310",
+        "brief_title": "High Dose Oxytocin Nasal Spray for Treatment of Tinnitus",
+        "phases": "PHASE3",
+        "intervention_types": "DRUG|OTHER",
+        "lead_sponsor": "NYU Langone Health",
+        "enrollment_count": 33,
+        "publication_evidence": "registry_results",
+        "why_stopped": "PI departure from the institution."
+      },
+      {
+        "nct_id": "NCT00317850",
+        "brief_title": "Gabapentin for the Treatment of Tinnitus",
+        "phases": "PHASE2|PHASE3",
+        "intervention_types": "DRUG",
+        "lead_sponsor": "Washington University School of Medicine",
+        "enrollment_count": 160,
+        "publication_evidence": "registry_linked_paper",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT00827008",
+        "brief_title": "Open-Label, Long-Term Treatment Study, to Assess the Long-Term Safety and Tolerability and Efficacy of Neramexane in Patients With Subjective Tinnitus",
+        "phases": "PHASE3",
+        "intervention_types": "DRUG",
+        "lead_sponsor": "Merz Pharmaceuticals GmbH",
+        "enrollment_count": 821,
+        "publication_evidence": "none_found",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT00957788",
+        "brief_title": "Safety Study for NST-001 and the Neuroject Injection Set to Treat Tinnitus",
+        "phases": "PHASE1",
+        "intervention_types": "DRUG",
+        "lead_sponsor": "NeuroSystec Corporation",
+        "enrollment_count": 8,
+        "publication_evidence": "none_found",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT00591019",
+        "brief_title": "Use of Modafinil in the Treatment of Tinnitus",
+        "phases": "PHASE1",
+        "intervention_types": "DRUG|OTHER",
+        "lead_sponsor": "University of Arkansas",
+        "enrollment_count": 7,
+        "publication_evidence": "registry_results",
+        "why_stopped": "Terminated early due to lack of change in primary and secondary outcome measures."
+      },
+      {
+        "nct_id": "NCT01412918",
+        "brief_title": "Inhibitor Masking Device & Sodium Channel, Voltage Gated, Type IX Alpha Subunit (SCN9) Gene Expression",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Medical College of Wisconsin",
+        "enrollment_count": 21,
+        "publication_evidence": "registry_results",
+        "why_stopped": "Lack of support to continue"
+      },
+      {
+        "nct_id": "NCT03026829",
+        "brief_title": "Sound Therapy for Tinnitus Relief in Cochlear Implant Users",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Cochlear",
+        "enrollment_count": 32,
+        "publication_evidence": "other_registry_results",
+        "why_stopped": "Number of subjects could not be achieved due to slow recruitment"
+      },
+      {
+        "nct_id": "NCT03957122",
+        "brief_title": "Individualized Treatment of Patients With Chronic Tinnitus With Repetitive Transcranial Magnetic Stimulation",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "University of Regensburg",
+        "enrollment_count": 22,
+        "publication_evidence": "none_found",
+        "why_stopped": "The number of responders in the test sessions was too low."
+      },
+      {
+        "nct_id": "NCT05091060",
+        "brief_title": "Effect of the Erchonia® HLS™ for the Relief of Tinnitus Symptoms",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Erchonia Corporation",
+        "enrollment_count": 5,
+        "publication_evidence": "registry_results",
+        "why_stopped": "Sponsor decision"
+      },
+      {
+        "nct_id": "NCT03699826",
+        "brief_title": "Experimental Tinnitus Treatment With Transcranial Magnetic Stimulation",
+        "phases": "NA",
+        "intervention_types": "DEVICE",
+        "lead_sponsor": "Aaron Boes",
+        "enrollment_count": 1,
+        "publication_evidence": "registry_results",
+        "why_stopped": "No funding source"
+      }
+    ]
+  },
+  "other_registries": {
+    "total": 401,
+    "registry_counts": {
+      "IRCT": 77,
+      "CTRI": 69,
+      "ChiCTR": 57,
+      "ISRCTN": 31,
+      "JPRN": 31,
+      "REBEC": 26,
+      "ANZCTR": 25,
+      "ITMCTR": 17,
+      "CRIS": 17,
+      "German Clinical Trials Register": 15,
+      "TCTR": 12,
+      "NL-OMON": 11,
+      "EU Clinical Trials Register": 10,
+      "SLCTR": 2,
+      "Clinical Trials Information System": 1
+    },
+    "relevance": {
+      "counts": {
+        "core": 354,
+        "related": 24,
+        "out_of_scope": 23
+      },
+      "decided_by": {
+        "rule": 273,
+        "manual": 128
+      },
+      "pulsatile_among_core": 1
+    },
+    "core_trials": {
+      "note": "finished = the registry gives a completion date in the past, or results are posted. Because posted results put a trial in this group, its share of trials without results is not comparable with the ClinicalTrials.gov figure.",
+      "total": 354,
+      "registry_counts": {
+        "IRCT": 66,
+        "CTRI": 64,
+        "ChiCTR": 51,
+        "ISRCTN": 29,
+        "JPRN": 27,
+        "REBEC": 24,
+        "ANZCTR": 22,
+        "ITMCTR": 15,
+        "CRIS": 15,
+        "German Clinical Trials Register": 11,
+        "NL-OMON": 11,
+        "TCTR": 9,
+        "EU Clinical Trials Register": 8,
+        "Clinical Trials Information System": 1,
+        "SLCTR": 1
+      },
+      "completion_bucket_counts": {
+        "not_recruiting_unclear": 186,
+        "ongoing": 91,
+        "finished": 77
+      },
+      "phase_counts": {
+        "NA": 154,
+        "NONE": 86,
+        "PHASE2": 63,
+        "PHASE3": 60,
+        "PHASE4": 15,
+        "PHASE1": 10
+      },
+      "finished": {
+        "total": 77,
+        "evidence_counts": {
+          "none_found": 42,
+          "registry_results": 32,
+          "pubmed_registry_id_match": 2,
+          "other_registry_results": 1
+        },
+        "no_public_results_found_upper_bound": 42,
+        "pct_no_public_results_found": 54.5
+      },
+      "not_recruiting_unclear": {
+        "total": 186,
+        "enrolment_started_5_or_more_years_ago": {
+          "total": 85,
+          "evidence_counts": {
+            "none_found": 73,
+            "pubmed_registry_id_match": 10,
+            "other_registry_results": 2
+          },
+          "no_public_results_found_upper_bound": 73,
+          "pct_no_public_results_found": 85.9
+        },
+        "enrolment_started_later_or_unknown": 101
+      },
+      "phase2_3_not_pulsatile": {
+        "note": "ICTRP has no structured intervention type; phase 2/3 trials are mostly drug trials but need checking.",
+        "finished": 11,
+        "not_recruiting_enrolment_started_5_or_more_years_ago": 24
+      }
+    }
+  },
+  "programmes": [
+    {
+      "programme_id": "neramexane",
+      "name": "Neramexane (Merz)",
+      "modality": "DRUG",
+      "programme_status": "DISCONTINUED_EFFICACY",
+      "trials": 5,
+      "primary_endpoint": {
+        "not_met": 4,
+        "not_analysed": 1
+      }
+    },
+    {
+      "programme_id": "am-101-esketamine",
+      "name": "AM-101, esketamine gel (Auris Medical)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 6,
+      "primary_endpoint": {
+        "not_met": 4,
+        "safety_only": 2
+      }
+    },
+    {
+      "programme_id": "oto-313-gacyclidine",
+      "name": "OTO-313, gacyclidine (Otonomy)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 2,
+      "primary_endpoint": {
+        "not_met": 1,
+        "safety_only": 1
+      }
+    },
+    {
+      "programme_id": "aut00063",
+      "name": "AUT00063 (Autifony)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_met": 1
+      }
+    },
+    {
+      "programme_id": "bgg492-selurampanel",
+      "name": "BGG492, selurampanel (Novartis)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "mixed": 1
+      }
+    },
+    {
+      "programme_id": "vestipitant",
+      "name": "Vestipitant, alone or with paroxetine (GlaxoSmithKline)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_met": 1
+      }
+    },
+    {
+      "programme_id": "gabapentin",
+      "name": "Gabapentin (academic trials)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 2,
+      "primary_endpoint": {
+        "not_met": 1,
+        "unclear": 1
+      }
+    },
+    {
+      "programme_id": "vardenafil",
+      "name": "Vardenafil (Bayer, Charite)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_met": 1
+      }
+    },
+    {
+      "programme_id": "sulodexide",
+      "name": "Sulodexide (Saint Joseph University, Beirut)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "met": 1
+      }
+    },
+    {
+      "programme_id": "zinc",
+      "name": "Zinc supplementation (University of Iowa)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_met": 1
+      }
+    },
+    {
+      "programme_id": "oxytocin-nasal",
+      "name": "Oxytocin nasal spray (NYU Langone)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_analysed": 1
+      }
+    },
+    {
+      "programme_id": "ketamine-iv",
+      "name": "Ketamine infusion (New York State Psychiatric Institute)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "mechanism_only": 1
+      }
+    },
+    {
+      "programme_id": "brexanolone",
+      "name": "Brexanolone (Sage, Supernus)",
+      "modality": "DRUG",
+      "programme_status": "DISCONTINUED_OTHER",
+      "trials": 1,
+      "primary_endpoint": {
+        "safety_only": 1
+      }
+    },
+    {
+      "programme_id": "incobotulinumtoxin-a",
+      "name": "Incobotulinumtoxin A injections (University of Minnesota)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_recorded": 1
+      }
+    },
+    {
+      "programme_id": "nicotine-gum",
+      "name": "Nicotine gum (San Diego State University)",
+      "modality": "DRUG",
+      "programme_status": "not_recorded",
+      "trials": 1,
+      "primary_endpoint": {
+        "not_recorded": 1
+      }
+    },
+    {
+      "programme_id": "lenire-bimodal",
+      "name": "Lenire, sound and tongue stimulation (Neuromod Devices)",
+      "modality": "DEVICE_NEUROMODULATION",
+      "programme_status": "APPROVED_OR_CLEARED",
+      "trials": 4,
+      "primary_endpoint": {
+        "mixed": 2,
+        "met": 1,
+        "unclear": 1
+      }
+    },
+    {
+      "programme_id": "michigan-bisensory",
+      "name": "Michigan bisensory stimulation, sound and somatosensory (University of Michigan)",
+      "modality": "DEVICE_NEUROMODULATION",
+      "programme_status": "not_recorded",
+      "trials": 2,
+      "primary_endpoint": {
+        "met": 1,
+        "mixed": 1
+      }
+    }
+  ]
+}

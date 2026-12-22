@@ -1,0 +1,1201 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "am-101-esketamine",
+  "name": "AM-101, esketamine gel (Auris Medical)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Intratympanic NMDA receptor antagonist (esketamine hydrochloride gel)",
+  "mechanism_source": "PMID 25872149 (abstract)",
+  "lead_developers": [
+    "Auris Medical"
+  ],
+  "programme_status_source": null,
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: it needs the preclinical papers cited in the full text of the trial reports, and only abstracts and registry pages were read.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-22",
+    "notes": [
+      "Not recorded: no sponsor statement was read.",
+      "TACTT0 is the name the later paper (PMID 25872149) gives to the first phase II trial.",
+      "Papers on the efficacy results of TACTT2 and TACTT3 were searched again on 2026-12-22 in PubMed, Europe PMC, OpenAlex, Crossref and Consensus: none was found. Reviews do mention that phase III failed, for example PMC6691100 (2019) and PMC7349625 (2020), without giving the results."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT00860808",
+      "other_registry_ids": [
+        "2008-005178-10"
+      ],
+      "trial_acronym_or_title": "TACTT0",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT00860808",
+          "url": "https://clinicaltrials.gov/study/NCT00860808",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "24603353",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24603353/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2008-005178-10",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-005178-10/results",
+          "document": "results tables, posted 2016-08-06",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 248,
+          "kind": "RANDOMISED",
+          "source_ref": "EU register",
+          "note": "284 screened"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE"
+          ],
+          "min_months": null,
+          "max_months": 3,
+          "criterion_text": "onset less than three months ago"
+        },
+        "subtype_required": "tinnitus after acute acoustic trauma, sudden deafness or acute otitis media",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Minimum masking level",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "day 90",
+            "analysis_population": "valid for efficacy",
+            "value_definition": "change from baseline to day 90, arithmetic mean, dB (EU register)",
+            "higher_is_better": null,
+            "arm_values": [
+              {
+                "arm": "AM-101 low dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": 72,
+                "value": 7.76,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 11.4,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "AM-101 high dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": 64,
+                "value": 7.65,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 14.3,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 76,
+                "value": 9.19,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 15.1,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AM-101 low dose",
+                  "AM-101 high dose",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "0.9919",
+                "confirmatory": true,
+                "note": "global comparison, ANCOVA"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus loudness question (0-100)",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "day 0 to day 90",
+            "analysis_population": "valid for efficacy",
+            "value_definition": "improvement, arithmetic mean",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "AM-101 low dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": 71,
+                "value": 16.1,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 21.6,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "AM-101 high dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": 64,
+                "value": 22.2,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 28.6,
+                  "lower": null,
+                  "upper": null
+                }
+              },
+              {
+                "arm": "placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 75,
+                "value": 15.9,
+                "dispersion": {
+                  "type": "SD",
+                  "value": 21.6,
+                  "lower": null,
+                  "upper": null
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AM-101 high dose",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.089",
+                "confirmatory": true,
+                "note": null
+              },
+              {
+                "arms_compared": [
+                  "AM-101 low dose",
+                  "placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.59",
+                "confirmatory": true,
+                "note": null
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Co-primary on the EU register only; the ClinicalTrials.gov record lists the masking level alone."
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER",
+          "OTHER_REGISTRY_RESULTS"
+        ],
+        "results_note": "The EU register page also labels the tinnitus annoyance question and a hearing-safety end point as primary; they are not extracted here.",
+        "control_description": "Placebo gel of the same appearance, injected through the eardrum on the same three days.",
+        "blinding_detail": {
+          "success_check": "INFORMALLY_REPORTED",
+          "description": "The EU register entry states that drug and placebo gel looked the same and showed no difference during or after the injection, to the investigator or to the participant. No test of the blinding is reported there."
+        },
+        "treatment_delivery": {
+          "schedule": "three intratympanic injections of 0.25 mL gel (0.27 or 0.81 mg/mL) on 3 consecutive days; worse ear only when both are affected",
+          "duration_weeks": 0.4,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "ENDPOINT_INSENSITIVITY",
+          "verbatim_quote": "Patient-reported outcomes seem to be more relevant and reliable efficacy measures",
+          "source_ref": "PMID 24603353, abstract, Conclusion"
+        },
+        {
+          "category": "SUBGROUP_HETEROGENEITY",
+          "verbatim_quote": "The subgroup of ISSNHL-related tinnitus patients did not show conclusive results",
+          "source_ref": "PMID 24603353, abstract, Results"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "WRONG_ENDPOINT_PSYCHOACOUSTIC_VS_PATIENT_REPORTED",
+          "INCONCLUSIVE_INSUFFICIENT_DATA"
+        ],
+        "validity_concerns": [
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "The primary end point showed nothing. The positive findings are secondary, patient-reported, at the higher dose and in a subgroup by cause, so they generate a hypothesis and do not test one. The authors' reading is that a psychoacoustic measure was the wrong end point; the phase III trials then used patient-reported primary end points and were null, which weighs against it. Validity: the loudness question is co-primary on the EU register and absent from the ClinicalTrials.gov record. 16 of 248 randomised did not complete (6%); 28 sites."
+      }
+    },
+    {
+      "trial_id": "NCT01270282",
+      "other_registry_ids": [
+        "2011-005384-24"
+      ],
+      "trial_acronym_or_title": "TACTT1",
+      "trial_role": "DOSE_FINDING",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT01270282",
+          "url": "https://clinicaltrials.gov/study/NCT01270282",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "25872149",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25872149/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2011-005384-24",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-005384-24/results",
+          "document": "results tables, posted 2016-07-27",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 85,
+          "kind": "RANDOMISED",
+          "source_ref": "EU register",
+          "note": "ClinicalTrials.gov gives 82"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE"
+          ],
+          "min_months": null,
+          "max_months": 3,
+          "criterion_text": "onset less than three months ago"
+        },
+        "subtype_required": "tinnitus after acute acoustic trauma, acute otitis media, middle ear surgery or inner ear barotrauma",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma pharmacokinetics (systemic exposure, not cochlear)",
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus loudness by magnitude estimation (0-100)",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "90 days after the last injection",
+            "analysis_population": null,
+            "value_definition": "improvement (EU register)",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "AM-101 single dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 21.4,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo single dose",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": 11.3,
+                "dispersion": null
+              },
+              {
+                "arm": "AM-101 triple dose",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 12.9,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo triple dose",
+                "arm_role": "CONTROL",
+                "n_analysed": null,
+                "value": 1.9,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "pooled placebo",
+                  "AM-101 single dose",
+                  "AM-101 triple dose"
+                ],
+                "between_group_difference": null,
+                "favours_active": null,
+                "p_value": "0.084",
+                "confirmatory": true,
+                "note": "trend test; the two placebo groups were pooled (22 participants)"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "PAPER",
+          "OTHER_REGISTRY_RESULTS"
+        ],
+        "results_note": null,
+        "control_description": "Placebo gel of the same appearance, as one injection or as three, matching the active groups.",
+        "blinding_detail": {
+          "success_check": "INFORMALLY_REPORTED",
+          "description": "The EU register entry states that drug and placebo gel looked the same and showed no difference during or after the injection, to the investigator or to the participant. No test of the blinding is reported there."
+        },
+        "treatment_delivery": {
+          "schedule": "0.25 mL gel at 0.81 mg/mL by intratympanic injection: one injection on day 0, or three on days 0, 7 and 14; both ears when both are affected",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "DOSE_OR_PROTOCOL",
+          "verbatim_quote": "three injections over 3 consecutive days showed the best results",
+          "source_ref": "PMID 25872149, abstract"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "UNDERPOWERED_OR_DESIGN_FLAW"
+        ],
+        "validity_concerns": [
+          "SMALL_SAMPLE"
+        ],
+        "rationale_summary": "85 participants over four arms, with a pooled placebo group of 22: too small to compare regimens. The regimen taken to phase III was the one from TACTT0, which this trial did not test against placebo. Validity: four groups of 13 to 33 randomised participants. 12 of 85 did not complete (14%); 15 sites. The end point matches the registry record."
+      }
+    },
+    {
+      "trial_id": "NCT01803646",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "TACTT2",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT01803646",
+          "url": "https://clinicaltrials.gov/study/NCT01803646",
+          "document": null,
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "28608739",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28608739/",
+          "document": null,
+          "read_depth": "ABSTRACT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 343,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "started: 204 AM-101, 139 placebo"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE"
+          ],
+          "min_months": null,
+          "max_months": 3,
+          "criterion_text": "onset no longer than 3 months prior to randomization"
+        },
+        "subtype_required": "tinnitus after traumatic cochlear injury (acoustic or blast trauma, middle ear surgery, barotrauma, tympanic membrane trauma) or otitis media",
+        "stratification": [],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Loudness Questionnaire",
+            "endpoint_type": "EFFICACY",
+            "role": "PRIMARY",
+            "timepoint": "day 83",
+            "analysis_population": "valid for efficacy",
+            "value_definition": "improvement from baseline, least-squares mean",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 195,
+                "value": 0.8,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo gel",
+                "arm_role": "CONTROL",
+                "n_analysed": 129,
+                "value": 0.63,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AM-101",
+                  "placebo gel"
+                ],
+                "between_group_difference": -0.17,
+                "favours_active": true,
+                "p_value": "0.32",
+                "confirmatory": true,
+                "note": "difference with the registry's sign"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Tinnitus Functional Index total score",
+            "endpoint_type": "EFFICACY",
+            "role": "CO_PRIMARY",
+            "timepoint": "day 84",
+            "analysis_population": "valid for efficacy",
+            "value_definition": "improvement from baseline, least-squares mean",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 180,
+                "value": 10.4,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo gel",
+                "arm_role": "CONTROL",
+                "n_analysed": 121,
+                "value": 9.6,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AM-101",
+                  "placebo gel"
+                ],
+                "between_group_difference": -0.79,
+                "favours_active": true,
+                "p_value": "0.63",
+                "confirmatory": true,
+                "note": "difference with the registry's sign"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          },
+          {
+            "instrument": "Hearing threshold deterioration",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "day 35",
+            "analysis_population": "valid for safety, evaluable",
+            "value_definition": "participants with deterioration, air conduction",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 193,
+                "value": 12,
+                "dispersion": null
+              },
+              {
+                "arm": "placebo gel",
+                "arm_role": "CONTROL",
+                "n_analysed": 130,
+                "value": 9,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "AM-101",
+                  "placebo gel"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.821",
+                "confirmatory": true,
+                "note": "Fisher exact test"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "The paper linked from the record (PMID 28608739) reports the safety of this trial (343 randomised, hearing deterioration P = .82). Its abstract does not mention the efficacy end points, and no paper with the efficacy result was found on PubMed (checked again on 2026-12-22).",
+        "control_description": "Placebo gel by intratympanic injection on the same schedule.",
+        "blinding_detail": {
+          "success_check": null,
+          "description": "Registered as masked for participant, care provider, investigator and outcomes assessor. The registry record says nothing on whether the blinding held, and no efficacy paper was found."
+        },
+        "treatment_delivery": {
+          "schedule": "three intratympanic injections of 0.87 mg/mL gel within 5 days (day 0 to day 4)",
+          "duration_weeks": 0.7,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "ENDPOINT_INSENSITIVITY",
+          "verbatim_quote": "The TLQ showed a lower sensitivity than TFI.",
+          "source_ref": "EU CTR 2012-004099-20 (TACTT3 record), protocol amendment of 2016-09-28, on the TACTT2 analysis"
+        },
+        {
+          "category": "DESIGN_OR_ANALYSIS_LIMITATION",
+          "verbatim_quote": "points to a design issue relating to the frequency of TLQ assessment",
+          "source_ref": "EU CTR 2012-004099-20 (TACTT3 record), protocol amendment of 2016-09-28, on the TACTT2 analysis"
+        }
+      ],
+      "level_2_note": null,
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+          "WRONG_MECHANISM",
+          "EARLIER_SIGNAL_NOT_REPLICATED"
+        ],
+        "validity_concerns": [],
+        "rationale_summary": "Both co-primary end points were null. The sponsor's explanation, a loudness questionnaire that was not sensitive enough, does not account for the null result on the Tinnitus Functional Index. The trial already selected acute tinnitus of a defined cochlear cause, so timing and subtype are less likely explanations. Drug exposure in the cochlea and target engagement were not measured, so a drug that did not act on its target cannot be told apart from a target that does not matter. The patient-reported signal of TACTT0 was not confirmed. Validity: none of the listed concerns was found. 27 of 343 randomised did not complete (8%); 64 sites randomised participants; the end points match the registry record, which carries the results."
+      }
+    },
+    {
+      "trial_id": "NCT02040194",
+      "other_registry_ids": [
+        "2012-004099-20"
+      ],
+      "trial_acronym_or_title": "TACTT3",
+      "trial_role": "CONTROLLED_EFFICACY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02040194",
+          "url": "https://clinicaltrials.gov/study/NCT02040194",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2012-004099-20",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-004099-20/results",
+          "document": "results tables, posted 2019-10-04",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "PARALLEL",
+          "randomised": true,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 741,
+          "kind": "RANDOMISED",
+          "source_ref": "EU register",
+          "note": "893 enrolled"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "ACUTE",
+            "SUBACUTE"
+          ],
+          "min_months": null,
+          "max_months": 6,
+          "criterion_text": "onset no longer than 3 months (Stratum A) or between >3 months and 6 months (Stratum B); Stratum B started as >3 to 12 months"
+        },
+        "subtype_required": "tinnitus after traumatic cochlear injury (acoustic or blast trauma, middle ear surgery, barotrauma, tympanic membrane trauma) or otitis media",
+        "stratification": [
+          {
+            "factor": "TIME_SINCE_ONSET",
+            "role": "RANDOMISATION_STRATUM",
+            "description": "Stratum A: up to 3 months (primary analysis); Stratum B: more than 3 and up to 6 months (exploratory)"
+          }
+        ],
+        "control_type": "PLACEBO_DRUG",
+        "blinding_quality": "DOUBLE_OR_MORE_BLINDED",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Tinnitus Functional Index total score",
+            "endpoint_type": "EFFICACY",
+            "role": "ALTERNATE_PRIMARY",
+            "timepoint": "day 84",
+            "analysis_population": "Stratum A (primary analysis) and Stratum B (exploratory)",
+            "value_definition": "improvement from baseline, least-squares mean",
+            "higher_is_better": true,
+            "arm_values": [
+              {
+                "arm": "Stratum A AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 209,
+                "value": 10.95,
+                "dispersion": {
+                  "type": "CI95",
+                  "value": null,
+                  "lower": 7.79,
+                  "upper": 14.11
+                }
+              },
+              {
+                "arm": "Stratum A placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 140,
+                "value": 12.44,
+                "dispersion": {
+                  "type": "CI95",
+                  "value": null,
+                  "lower": 8.98,
+                  "upper": 15.9
+                }
+              },
+              {
+                "arm": "Stratum B AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 122,
+                "value": 6.48,
+                "dispersion": {
+                  "type": "CI95",
+                  "value": null,
+                  "lower": 2.08,
+                  "upper": 10.88
+                }
+              },
+              {
+                "arm": "Stratum B placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 83,
+                "value": 8.23,
+                "dispersion": {
+                  "type": "CI95",
+                  "value": null,
+                  "lower": 3.56,
+                  "upper": 12.9
+                }
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "Stratum A AM-101",
+                  "Stratum A placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": "0.42",
+                "confirmatory": true,
+                "note": null
+              },
+              {
+                "arms_compared": [
+                  "Stratum B AM-101",
+                  "Stratum B placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": false,
+                "p_value": "0.43",
+                "confirmatory": false,
+                "note": null
+              }
+            ],
+            "within_arm_tests": [],
+            "met": false,
+            "met_basis": "BETWEEN_ARM_COMPARISON",
+            "registry_match": "SAME",
+            "changed_after_trial_start": true,
+            "change_description": "Raised from key secondary to alternate primary end point on 2016-09-28, with the trial still blinded.",
+            "verbatim_quote": null,
+            "note": "Same as the registry record as downloaded, which was last updated in 2023, after the end point was raised to alternate primary in 2016."
+          },
+          {
+            "instrument": "Tinnitus Loudness Questionnaire (loudest, numerical rating scale)",
+            "endpoint_type": "EFFICACY",
+            "role": "ALTERNATE_PRIMARY",
+            "timepoint": "day 84",
+            "analysis_population": null,
+            "value_definition": null,
+            "higher_is_better": null,
+            "arm_values": [],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "DIFFERENT_ROLE",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The EU page gives no result for this end point. Alternate primary end point in the registry record; the report gives no result for it."
+          },
+          {
+            "instrument": "Hearing threshold deterioration",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "day 35",
+            "analysis_population": null,
+            "value_definition": "participants with deterioration of at least 15 dB; the tests are for air conduction",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "Stratum A AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 216,
+                "value": 8,
+                "dispersion": null
+              },
+              {
+                "arm": "Stratum A placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 144,
+                "value": 8,
+                "dispersion": null
+              },
+              {
+                "arm": "Stratum B AM-101",
+                "arm_role": "ACTIVE",
+                "n_analysed": 217,
+                "value": 12,
+                "dispersion": null
+              },
+              {
+                "arm": "Stratum B placebo",
+                "arm_role": "CONTROL",
+                "n_analysed": 146,
+                "value": 19,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [
+              {
+                "arms_compared": [
+                  "Stratum A AM-101",
+                  "Stratum A placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.44",
+                "confirmatory": true,
+                "note": "Fisher exact test"
+              },
+              {
+                "arms_compared": [
+                  "Stratum B AM-101",
+                  "Stratum B placebo"
+                ],
+                "between_group_difference": null,
+                "favours_active": true,
+                "p_value": "0.02",
+                "confirmatory": true,
+                "note": "Fisher exact test; fewer deteriorations with AM-101"
+              }
+            ],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": null
+          }
+        ],
+        "primary_outcome": "NOT_MET",
+        "results_reported_in": [
+          "OTHER_REGISTRY_RESULTS"
+        ],
+        "results_note": "Results tables on the EU Clinical Trials Register only; no paper found.",
+        "control_description": "Placebo gel of the same appearance by intratympanic injection on the same schedule.",
+        "blinding_detail": {
+          "success_check": "INFORMALLY_REPORTED",
+          "description": "The EU register entry states that drug and placebo gel looked the same and showed no difference during or after the injection, to the investigator or to the participant. No test of the blinding is reported there. It adds that no investigator knew the randomisation schedule."
+        },
+        "treatment_delivery": {
+          "schedule": "three intratympanic injections of 0.25 mL gel at 0.87 mg/mL within 5 days (day 0 to day 4); both ears when both are eligible",
+          "duration_weeks": 0.7,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "No cause is stated in the sources read. The EU page reports no limitations.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "INSUFFICIENT_DOSE_OR_TARGET_ENGAGEMENT",
+          "WRONG_MECHANISM",
+          "EARLIER_SIGNAL_NOT_REPLICATED"
+        ],
+        "validity_concerns": [
+          "ANALYSIS_CHANGED_AFTER_START",
+          "REGISTERED_OUTCOME_REPORTED_DIFFERENTLY"
+        ],
+        "rationale_summary": "The largest trial of the programme repeats the null result of TACTT2 on the same index, with placebo numerically better in both strata. The placebo group improved by 12 points in Stratum A, which leaves little room, but the drug was not ahead at all. Drug exposure in the cochlea and target engagement were not measured. Validity: the Tinnitus Functional Index became an alternate primary end point during the trial, still blinded, and the population of Stratum B was changed after an interim analysis; the other registered alternate primary end point has no reported result. 21 of 738 treated did not complete (3%); 72 sites randomised participants."
+      }
+    },
+    {
+      "trial_id": "NCT01934010",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "AMPACT1, open-label extension",
+      "trial_role": "OPEN_LABEL_EXTENSION",
+      "extension_of": [
+        "NCT01803646"
+      ],
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT01934010",
+          "url": "https://clinicaltrials.gov/study/NCT01934010",
+          "document": null,
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP",
+          "randomised": false,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 257,
+          "kind": "ENROLLED",
+          "source_ref": "ClinicalTrials.gov results",
+          "note": "started; the record gives 260"
+        },
+        "population_time_since_onset": {
+          "categories_included": [],
+          "min_months": null,
+          "max_months": null,
+          "criterion_text": "completion of TACTT2; no onset criterion of its own"
+        },
+        "subtype_required": "as in TACTT2",
+        "stratification": [],
+        "control_type": "SINGLE_ARM_NO_CONTROL",
+        "blinding_quality": "OPEN_LABEL",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Hearing threshold deterioration",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "day 35 of the first treatment cycle",
+            "analysis_population": null,
+            "value_definition": "participants with deterioration of 15 dB or more, air conduction; groups by number of treatment cycles (114, 67 and 76 started)",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "one cycle",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 10,
+                "dispersion": null
+              },
+              {
+                "arm": "two cycles",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 2,
+                "dispersion": null
+              },
+              {
+                "arm": "three cycles",
+                "arm_role": "ACTIVE",
+                "n_analysed": null,
+                "value": 2,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "Two more registered primary outcomes (days 119 and 203) were not extracted."
+          }
+        ],
+        "primary_outcome": "SAFETY_ONLY",
+        "results_reported_in": [
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "Results posted on ClinicalTrials.gov on 2018-03-09.",
+        "control_description": null,
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Open label."
+        },
+        "treatment_delivery": {
+          "schedule": "up to three treatment cycles about 12 weeks apart, each of three intratympanic injections of 0.87 mg/mL gel within 5 days",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "No cause is stated in the sources read.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "SELECTION_ON_POST_BASELINE_VARIABLE"
+        ],
+        "rationale_summary": "Open-label extension with safety end points and no control group: it says nothing about efficacy. Validity: no control and no masking, so the safety findings have no comparator; results are given by number of cycles taken, which is decided after the start. 36 of 257 treated did not complete (14%); 59 sites."
+      }
+    },
+    {
+      "trial_id": "NCT02040207",
+      "other_registry_ids": [
+        "2013-001527-39"
+      ],
+      "trial_acronym_or_title": "AMPACT2, open-label extension",
+      "trial_role": "OPEN_LABEL_EXTENSION",
+      "extension_of": [
+        "NCT02040194"
+      ],
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT02040207",
+          "url": "https://clinicaltrials.gov/study/NCT02040207",
+          "document": null,
+          "read_depth": "REGISTRY_RECORD"
+        },
+        {
+          "type": "EUCTR",
+          "identifier": "2013-001527-39",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001527-39/results",
+          "document": "results tables, posted 2019-06-20",
+          "read_depth": "RESULTS_TABLES"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE3",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP",
+          "randomised": false,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 485,
+          "kind": "TREATED",
+          "source_ref": "EU register",
+          "note": "486 enrolled"
+        },
+        "population_time_since_onset": {
+          "categories_included": [],
+          "min_months": null,
+          "max_months": null,
+          "criterion_text": "completion of TACTT3; no onset criterion of its own"
+        },
+        "subtype_required": "as in TACTT3",
+        "stratification": [],
+        "control_type": "SINGLE_ARM_NO_CONTROL",
+        "blinding_quality": "OPEN_LABEL",
+        "target_engagement_status": "NOT_REPORTED",
+        "target_engagement_method": null,
+        "primary_endpoints": [
+          {
+            "instrument": "Hearing threshold deterioration",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "day 35 of the first treatment cycle",
+            "analysis_population": null,
+            "value_definition": "participants with deterioration of 15 dB or more; groups by number of treatment cycles",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "one cycle",
+                "arm_role": "ACTIVE",
+                "n_analysed": 323,
+                "value": 27,
+                "dispersion": null
+              },
+              {
+                "arm": "two cycles",
+                "arm_role": "ACTIVE",
+                "n_analysed": 66,
+                "value": 3,
+                "dispersion": null
+              },
+              {
+                "arm": "three cycles",
+                "arm_role": "ACTIVE",
+                "n_analysed": 72,
+                "value": 7,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "The registry record lists one outcome, hearing threshold deterioration up to day 203; the EU register page reports days 35, 119 and 203. Only day 35 is extracted."
+          }
+        ],
+        "primary_outcome": "SAFETY_ONLY",
+        "results_reported_in": [
+          "OTHER_REGISTRY_RESULTS"
+        ],
+        "results_note": "Results tables on the EU Clinical Trials Register only.",
+        "control_description": null,
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Open label."
+        },
+        "treatment_delivery": {
+          "schedule": "up to three treatment cycles about 12 weeks apart, each of three intratympanic injections of 0.25 mL gel at 0.87 mg/mL within 5 days; both ears when both are eligible",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [],
+      "level_2_note": "No cause is stated in the sources read.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "SELECTION_ON_POST_BASELINE_VARIABLE"
+        ],
+        "rationale_summary": "Open-label extension with safety end points and no control group: it says nothing about efficacy. Validity: no control and no masking, so the safety findings have no comparator; participants chose after each cycle whether to continue, and results are given by number of cycles taken. 42 of 485 treated did not complete (9%); 69 sites."
+      }
+    }
+  ]
+}

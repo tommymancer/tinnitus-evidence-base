@@ -1,0 +1,157 @@
+{
+  "schema_version": "0.3",
+  "programme_id": "brexanolone",
+  "name": "Brexanolone (Sage, Supernus)",
+  "modality": "DRUG",
+  "mechanism_or_target": "Intravenous allopregnanolone, a positive allosteric modulator of GABA-A receptors",
+  "mechanism_source": "PMID 41341514 (abstract)",
+  "lead_developers": [
+    "Supernus Pharmaceuticals, Inc."
+  ],
+  "programme_status": "DISCONTINUED_OTHER",
+  "programme_status_source": "PMID 41341514, full text: the sponsor says it does not intend to develop brexanolone for tinnitus and used it to test a hypothesis for oral compounds.",
+  "preclinical_rationale": [],
+  "preclinical_rationale_note": "Not filled: the full text of the trial report was read for the trial, and the preclinical papers it cites were not extracted.",
+  "curation": {
+    "checked_by": "claude (LLM-assisted, not expert-reviewed)",
+    "checked_on": "2026-12-21",
+    "notes": [
+      "The paper gives Sage Therapeutics as the sponsor; the registry record names Supernus Pharmaceuticals.",
+      "No other tinnitus trial of this drug is in the catalogue."
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "NCT05645432",
+      "other_registry_ids": [],
+      "trial_acronym_or_title": "Open-label proof-of-mechanism pilot",
+      "trial_role": "SAFETY",
+      "sources": [
+        {
+          "type": "CTGOV",
+          "identifier": "NCT05645432",
+          "url": "https://clinicaltrials.gov/study/NCT05645432",
+          "document": "results posted 2024-12-12",
+          "read_depth": "RESULTS_TABLES"
+        },
+        {
+          "type": "PUBMED",
+          "identifier": "41341514",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41341514/",
+          "document": "open-access full text, PMC12668930",
+          "read_depth": "FULL_TEXT"
+        }
+      ],
+      "level_1_extracted_facts": {
+        "phase": "PHASE2",
+        "overall_status": "COMPLETED",
+        "why_stopped_ctgov": null,
+        "design": {
+          "structure": "SINGLE_GROUP",
+          "randomised": false,
+          "periods": null,
+          "washout": null,
+          "note": null
+        },
+        "enrollment": {
+          "count": 10,
+          "kind": "TREATED",
+          "source_ref": "PMID 41341514, full text",
+          "note": "29 screened; the target was 20 and enrolment ended after 10"
+        },
+        "population_time_since_onset": {
+          "categories_included": [
+            "SUBACUTE",
+            "CHRONIC"
+          ],
+          "min_months": 6,
+          "max_months": 120,
+          "criterion_text": "tinnitus of >= 6 months and < 10 years duration; the upper limit was 5 years before an amendment"
+        },
+        "subtype_required": "idiopathic non-pulsatile tinnitus with a Tinnitus Handicap Inventory score of 24 to 68; hearing loss of 30 dB or more at the tested frequencies excluded",
+        "stratification": [],
+        "control_type": "SINGLE_ARM_NO_CONTROL",
+        "blinding_quality": "OPEN_LABEL",
+        "target_engagement_status": "EXPOSURE_ONLY",
+        "target_engagement_method": "plasma concentrations during the infusion (geometric mean peak 78.1 ng/mL)",
+        "primary_endpoints": [
+          {
+            "instrument": "Participants with treatment-emergent adverse events",
+            "endpoint_type": "SAFETY",
+            "role": "PRIMARY",
+            "timepoint": "up to day 15",
+            "analysis_population": "all who received brexanolone",
+            "value_definition": "number of participants",
+            "higher_is_better": false,
+            "arm_values": [
+              {
+                "arm": "brexanolone",
+                "arm_role": "ACTIVE",
+                "n_analysed": 10,
+                "value": 1,
+                "dispersion": null
+              }
+            ],
+            "comparisons": [],
+            "within_arm_tests": [],
+            "met": null,
+            "met_basis": null,
+            "registry_match": "SAME",
+            "changed_after_trial_start": null,
+            "change_description": null,
+            "verbatim_quote": null,
+            "note": "One mild event of worsening tinnitus at day 15, judged unrelated. No rule for success is given."
+          }
+        ],
+        "primary_outcome": "SAFETY_ONLY",
+        "results_reported_in": [
+          "PAPER",
+          "CTGOV_RESULTS"
+        ],
+        "results_note": "Secondary outcomes against baseline, without a control: loudness on a 0 to 100 scale fell by 11.2 points at hour 3 of the infusion (p = 0.03) and stayed lower through the week of follow-up; annoyance, the Tinnitus Handicap Inventory and the Tinnitus Functional Index also improved. The authors note that the effect faded towards the end of the week.",
+        "control_description": null,
+        "blinding_detail": {
+          "success_check": "NOT_APPLICABLE",
+          "description": "Open label."
+        },
+        "treatment_delivery": {
+          "schedule": "one 6-hour intravenous infusion: 30 mcg/kg/hour for 30 minutes, 60 for 30 minutes, 90 for 5 hours",
+          "duration_weeks": null,
+          "adherence": null,
+          "device_settings": null
+        }
+      },
+      "level_2_author_declared_causes": [
+        {
+          "category": "DESIGN_OR_ANALYSIS_LIMITATION",
+          "verbatim_quote": "no placebo control was used in the current study",
+          "source_ref": "PMID 41341514, full text, discussion"
+        },
+        {
+          "category": "DESIGN_OR_ANALYSIS_LIMITATION",
+          "verbatim_quote": "the sample size was small",
+          "source_ref": "PMID 41341514, full text, discussion"
+        },
+        {
+          "category": "RECRUITMENT_OR_FUNDING",
+          "verbatim_quote": "due to factors influencing the study timeline, among other corporate priorities",
+          "source_ref": "PMID 41341514, full text, results"
+        }
+      ],
+      "level_2_note": "The authors report the result as positive. The quotations are the limits they state and their reason for ending enrolment at 10 of 20.",
+      "level_3_inferred_analysis": {
+        "reviewer_status": "unreviewed",
+        "hypotheses": [
+          "NOT_AN_EFFICACY_TRIAL"
+        ],
+        "validity_concerns": [
+          "NO_INERT_CONTROL",
+          "NO_BLINDING",
+          "SMALL_SAMPLE",
+          "SINGLE_CENTRE"
+        ],
+        "rationale_summary": "A safety and mechanism pilot. The improvement against baseline has no comparator, in ten people who knew they were receiving a sedating infusion, so it cannot be told from expectation. The authors say so and call for a placebo-controlled trial. Validity: no control, no masking, ten participants, one site. 1 of 10 withdrew during follow-up. The end point matches the registry record."
+      }
+    }
+  ]
+}

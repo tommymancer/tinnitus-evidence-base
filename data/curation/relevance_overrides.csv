@@ -1,0 +1,211 @@
+trial_id,relevance,reason,reviewed_by,reviewed_on
+NCT00329524,core,rTMS as tinnitus treatment; primary is a PET measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00591019,core,modafinil as tinnitus treatment; primary is an evoked-potential measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00733044,core,multidisciplinary tinnitus management; registry primary is generic quality of life,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00833950,core,Phase Out sound treatment for tinnitus; VAS primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00841230,core,Deanxit and Rivotril for tinnitus; VAS primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00860808,core,AM-101 for acute tinnitus; minimum masking level primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00916305,related,education on noise exposure; listening behaviour primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00927121,core,acoustic coordinated reset for tinnitus; registry lists no primary outcome,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT00957788,core,NST-001 to treat tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01206829,related,CBT for coping with hearing impairment; work ability primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01253616,core,VNS paired with tones for tinnitus; audiometric primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01268449,core,low dose laser for tinnitus; registry lists no primary outcome,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01451853,related,ebselen to prevent chemotherapy ototoxicity; tinnitus is one listed condition,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01480193,core,integrative therapy for severe tinnitus; feasibility primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01590264,core,bimodal rTMS for tinnitus; adverse events primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01727492,core,antioxidants to prevent noise-induced tinnitus; tinnitus is the primary outcome,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01855425,out_of_scope,diagnostic cone beam CT,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01874444,core,rTMS as tinnitus treatment; primary is an MEG measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01934010,core,AM-101 for post-acute tinnitus; hearing safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT01962558,core,VNS paired with tones for tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02040207,core,AM-101 for post-acute tinnitus; hearing safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02062333,out_of_scope,anaesthesia drugs and cochlear function,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02290015,core,acupuncture for tinnitus; SPECT primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02293512,core,psychoeducational group interventions for tinnitus; coping primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02717065,related,variability of tinnitus characterisation tools; no treatment (was auto-core),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02819856,related,ebselen to prevent tobramycin ototoxicity; tinnitus is one of several ear outcomes,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT02853812,related,brain imaging of tinnitus; the intervention is an MRI scan,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03068871,core,psychoeducational group interventions for tinnitus; coping primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03101722,related,huperzine A for presbycusis; tinnitus one of several conditions (was auto-core),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03143842,related,memory study in patients already implanted with VNS for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03295890,core,dry needling for somatosensory tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03309696,related,physiological response to rTMS/tDCS in tinnitus patients; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03325790,related,ebselen for Meniere's disease; tinnitus is one of several outcomes,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03373292,related,jugular vein stenting; tinnitus is one of several symptoms,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03429777,out_of_scope,validation of a smartphone hearing test,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03544359,core,transcranial electrical stimulation in tinnitus; functional connectivity primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03621735,core,auditory-somatosensory stimulation to treat tinnitus; TFI/THI primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03632512,core,supplement trial in tinnitus patients; THI primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03657615,core,hearing aid fitting in chronic tinnitus; PET primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03699826,core,TMS for tinnitus; clinical improvement primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03888521,core,tinnitus relief app; TFI primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT03918109,core,OTO-313 in subjective tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT04226456,related,N-acetylcysteine to prevent cisplatin ototoxicity; tinnitus is one listed condition,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT04402593,core,music therapy for cisplatin-induced tinnitus; feasibility primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT04717388,related,pathophysiology study; tests and MRI only (was auto-core),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT04862572,related,MR spectroscopy of tinnitus and hearing loss; no treatment,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05120037,core,HD-tES in chronic tinnitus; functional connectivity primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05186259,related,sensitisation mechanisms in tinnitus and chronic pain; assessments only,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05507372,core,pimozide in subjective tinnitus (post-COVID); THI primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05513352,related,tACS and attention in hearing impairment; tinnitus is one listed condition,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05518682,core,Lenire bimodal stimulation for tinnitus; compliance primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05627830,out_of_scope,prolotherapy for temporomandibular joint disorder,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05645432,core,brexanolone in tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05646693,core,antioxidant therapy in tinnitus patients; oxidative-stress markers primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05679271,core,venous stenting for pulsatile tinnitus; angiographic grade primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05829278,core,acupuncture for chronic subjective tinnitus; fNIRS primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT05830604,core,occlusal splint in tinnitus with temporomandibular disorder; muscle activity primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06170398,out_of_scope,diagnostic electrophysiology in superior canal dehiscence,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06371287,core,musical auditory training for tinnitus; evoked-potential primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06535282,related,surgery for conductive hearing loss; tinnitus one listed condition (was auto-core),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06589375,out_of_scope,olfactory disorders study,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06628414,core,tDCS for tinnitus; proof of concept,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06716125,related,lifestyle change in obese men; erectile function primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06726928,core,venous sinus stent; disappearance of pulsatile tinnitus is primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06940726,related,"hearing, cognition and EEG in tinnitus; assessments only","claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT06997406,related,capsule for sudden hearing loss; tinnitus secondary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07092033,core,customised bimodal stimulation for tinnitus; compliance primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07158034,core,Lenire bimodal stimulation; EEG change primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07240649,out_of_scope,hyperbaric oxygen for unrelated indications,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07291648,related,test of sham blinding for ultrasonic VNS in tinnitus patients,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07302373,core,sound therapy for tinnitus and hyperacusis; tinnitus questionnaire primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07384091,out_of_scope,diagnostic accuracy study in superior canal dehiscence (was auto-core),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07472023,related,"regenerative therapy for inner-ear trauma; hearing threshold primary, tinnitus one of several targets","claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07515781,core,venous stent for pulsatile tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07560280,related,jugular-vein surgery series; tinnitus improvement is primary but tinnitus is not a listed condition,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07622407,related,cancer rehabilitation; tinnitus is one of several conditions,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07777549,core,TRTL-913 in adults with tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07826507,core,paliroden for cochlear synaptopathy in patients with tinnitus; safety primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07877701,related,acute nicotine gum and auditory brain responses; mechanistic probe,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07950033,out_of_scope,EMF product study,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07970391,core,exercise plus vitamin D in tinnitus patients; THI primary,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+NCT07988175,related,hypnosis and speech understanding in adults with tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-95cjpkg,core,laser therapy with reduction of tinnitus as expected outcome,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12626001406392,core,digital tinnitus therapy; primary outcome is insomnia severity,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000062719,core,food supplement for tinnitus-like symptoms; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/08/116622,core,Ayurvedic treatment; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/08/115377,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-9t8shp4,core,TENS as tinnitus treatment; primary is a questionnaire not named by acronym,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2600128193,core,TMS as tinnitus treatment; primary is response rate,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/06/112598,core,Ayurvedic treatment of tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00040335,core,interdisciplinary tinnitus treatment; primary is an MEG measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2026001430,core,acupuncture for chronic tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/05/110985,core,Ayurvedic treatment of tinnitus with hearing loss,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/05/110559,core,intratympanic lidocaine to reduce tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2400091927,core,multisensory stimulation as tinnitus treatment; primary is response rate,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN22165252,core,vagus nerve and sound stimulation as tinnitus treatment,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/04/108049,core,tDCS as tinnitus treatment,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/03/106038,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/03/105334,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN18213400,core,app-based tinnitus therapy,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/01/101415,core,vagus nerve stimulation for tinnitus distress; primary is TFI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/01/100008,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0011387,core,virtual-reality digital treatment for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12625001419459,core,psychological treatment for tinnitus after mild brain injury,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0011314,core,digital therapy and CBT for subjective tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/11/098128,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/07/090878,core,yoga and Ayurveda for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/06/089527,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/05/087487,core,internet CBT for tinnitus; primary is TFI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/04/085979,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/04/084867,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/04/083919,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/03/081590,core,Ayurvedic treatment of karnanada (tinnitus); condition coded as Meniere disease,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/02/081364,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/02/080703,core,Ayurvedic treatment of subjective tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/02/079945,core,Marma therapy for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/01/079318,core,yoga for tinnitus relief; primary is TFI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2024/10/075407,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2024/10/075000,core,yoga for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2024/07/069718,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2024/03/064658,core,Ayurvedic treatment of karnanada (tinnitus),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/07/055444,core,Ayurvedic treatment of karnanada (tinnitus),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2300073722,core,acupuncture for primary tinnitus; primary is effective rate,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/07/054713,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/05/052945,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00029241,core,virtual-reality rehabilitation for tinnitus; primary is feasibility,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0008229,core,tDCS to reduce tinnitus in depressed patients with tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/02/049672,core,physiotherapy for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-jRCTs041220129,core,NMN supplement for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/01/048919,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000048608,core,food supplement for subjective tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0007538,core,virtual-reality tinnitus relief programme,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0007520,core,vagus nerve and noise stimulation for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2022/02/040258,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0006969,core,tinnitus treatment app; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0006823,core,app-based tinnitus management; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12621001470886,core,transcranial electrical stimulation in chronic tinnitus; primary is an EEG measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000045724,core,food supplement for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0006636,core,low-level laser device for tinnitus; primary is THI and TFI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2021/08/035428,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0006242,core,virtual-reality tinnitus programme,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2200005486,core,Chinese medicine formula for chronic tinnitus; primary is feasibility,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2021/02/031423,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2021/02/030943,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0005845,core,mobile tinnitus retraining therapy; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2020/10/028701,core,online CBT for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0005270,core,hearing aids with sound generator for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-73jdz5,core,botulinum toxin and anaesthetic infiltration to reduce tinnitus intensity in jaw-disorder patients,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2020/03/024394,core,manual therapy for somatic tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2020/02/023233,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR1900025178,core,ginkgo extract for tinnitus after sudden hearing loss; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2019/03/018048,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+TCTR20190222001,core,notched music therapy for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000031207,core,food supplement for tinnitus-related symptoms,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR1900020913,core,notched music versus tinnitus retraining therapy; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR1800019548,core,neuromodulation and acoustic therapy; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0003131,core,cochlear implant for single-sided deafness with debilitating tinnitus; primary is a tinnitus questionnaire,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN14218416,core,hearing aids for tinnitus with hearing loss; primary is feasibility,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0002898,core,low-level light therapy for tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2018/04/013505,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN14553550,core,acoustic therapies for tinnitus; primary is an EEG measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00012464,core,acupuncture for acute tinnitus; primary is a tinnitus severity scale,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2017/05/008456,core,Ayurvedic treatment of tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0002117,core,TENS and acupuncture for tinnitus; primary is THI response,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0001991,core,electroacupuncture for tinnitus; primary is THI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000022353,core,aerobic exercise for severe tinnitus; primary is a loudness scale,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR-INR-16008092,core,rTMS for tinnitus; primary is a visual analogue scale,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000019199,core,sound therapy for tinnitus; primary is auditory evoked fields,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT2013121115751N1,core,acamprosate for tinnitus; primary is THI (misspelled in the record),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN15178771,core,hearing aid with sound generator for tinnitus; primary is TFI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN27770434,core,sound therapy for normal-hearing tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-6w25zv,core,acupuncture for tinnitus; primary is interleukin 6,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR-TRC-13003276,core,auricular acupressure and infrared for chronic tinnitus,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN58013563,core,acupuncture in tinnitus patients; primary is heart-rate variability,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000008792,core,tDCS in tinnitus patients; primary is fMRI,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+EUCTR2006-003098-28-FI,core,ropivacaine versus lidocaine in the treatment of tinnitus (Finnish title),"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ISRCTN80506415,core,neurofeedback for chronic tinnitus; primary is an EEG measure,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2026/11/120978,related,yoga for hearing problems and tinnitus together; primary is audiometry,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2025002155,related,sudden deafness with tinnitus; primary is audiometry,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2025/02/081350,related,supplement for mild cognitive problems; tinnitus is only the coded condition,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ITMCTR2025000170,related,acupuncture for insomnia in patients with tinnitus; primary is sleep quality,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00033120,related,tACS method study in tinnitus patients and healthy people; primary is side effects,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+CTRI/2023/06/054032,related,intratympanic dexamethasone for hearing loss; primary is audiometry,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20090118001559N12,related,self-care for ear symptoms in jaw-disorder patients; tinnitus is one of several symptoms,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20220625055275N1,related,tDCS for attention in tinnitus patients; primary is an attention test,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+RBR-7yh559g,related,proprioceptive training after COVID; tinnitus is one of several targets,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20191114045437N1,related,stapedotomy for otosclerosis; tinnitus is the outcome measured,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+TCTR20220430002,related,P300 measurement in tinnitus patients versus controls; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+DRKS00028147,related,physiological effects of hyperbaric oxygen; laboratory outcomes,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2100043378,related,Wuling capsule for anxiety and depression in tinnitus patients; primary is anxiety and depression,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20201021049093N1,related,ear surgery for otosclerosis; tinnitus is the outcome measured,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2000035914,related,music therapy for sleep disorder in tinnitus patients; primary is sleep quality,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+TCTR20200519002,related,nicergoline to prevent acoustic trauma; primary is hearing loss,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20180113038346N1,related,prosthesis size in stapedotomy; tinnitus is the outcome measured,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000030203,related,physiological response to sound in tinnitus; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000029829,related,autonomic and EEG tests in tinnitus and other conditions; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT2015102912691N3,related,intratympanic steroids for Meniere disease; tinnitus is one outcome,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT2015020720982N1,related,ginkgo to prevent cisplatin ototoxicity and tinnitus; primary is otoacoustic emissions,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+KCT0000706,related,development of an objective tinnitus test; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12609000619246,related,hyperbaric oxygen for sudden hearing loss with or without tinnitus; primary is audiometry,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2600136187,out_of_scope,fungal otitis externa; tinnitus is a listed symptom,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2500106816,out_of_scope,otitis media with effusion; tinnitus is a listed symptom,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+TCTR20250302013,out_of_scope,betahistine pharmacokinetics in healthy volunteers,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+IRCT20241028063524N2,out_of_scope,post-dural-puncture headache,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ChiCTR2400091397,out_of_scope,sudden hearing loss and sleep; tinnitus is a listed symptom,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000040085,out_of_scope,barometric pressure and autonomic function; no tinnitus treatment,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+ACTRN12616001410448,out_of_scope,exposure of healthy volunteers to ultrasonic sound; tinnitus is a possible symptom,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+EUCTR2015-000388-15-DE,out_of_scope,vestibular paroxysmia,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+EUCTR2005-000752-32-DE,out_of_scope,Meniere disease,"claude (LLM-assisted, not expert-reviewed)",2026-12-17
+JPRN-UMIN000028503,related,validation of a revised tinnitus questionnaire; not a treatment trial,"claude (LLM-assisted, not expert-reviewed)",2026-12-17

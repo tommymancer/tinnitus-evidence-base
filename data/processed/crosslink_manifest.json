@@ -1,0 +1,23 @@
+{
+  "run_at_utc": "2026-12-17T09:57:09Z",
+  "ids_searched": {
+    "clinicaltrials_gov": 395,
+    "other_registries": 438
+  },
+  "pubmed": {
+    "status": "ok",
+    "query_template": "<ID>[si] OR <ID>[tiab]",
+    "trials_searched": 833,
+    "trials_with_match": 130,
+    "distinct_pmids": 182
+  },
+  "europe_pmc": {
+    "status": "unavailable",
+    "query_template": "\"<ID>\"",
+    "trials_searched": 15,
+    "trials_with_match": 7,
+    "error": "HTTP Error 503: Service Temporarily Unavailable",
+    "trials_not_searched": 818
+  },
+  "rows_written": 193
+}

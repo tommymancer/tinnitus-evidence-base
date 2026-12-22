@@ -1,0 +1,55 @@
+{
+  "source": "WHO ICTRP Search Portal (https://trialsearch.who.int/), export of search results to XML",
+  "attribution": "Data from the WHO International Clinical Trials Registry Platform (ICTRP).",
+  "terms": "No marketing, promotional or commercial use; no use of the WHO name or emblem; WHO gives no warranty.",
+  "search_term": "tinnitus",
+  "export_file": "ICTRP-Results_tinnitus_2026-12-17.xml",
+  "export_sha256": "00fb7806ef1f9dbad18ed00e630c3af2a2d198bec981d071271ba5ccddf82999",
+  "data_processed_by_ictrp_on": "2026-12-17",
+  "records": 974,
+  "records_by_register": {
+    "ClinicalTrials.gov": 416,
+    "ChiCTR": 100,
+    "CTRI": 82,
+    "IRCT": 77,
+    "NL-OMON": 49,
+    "JPRN": 42,
+    "ISRCTN": 34,
+    "REBEC": 33,
+    "German Clinical Trials Register": 28,
+    "ANZCTR": 26,
+    "EU Clinical Trials Register": 25,
+    "ITMCTR": 23,
+    "CRIS": 22,
+    "TCTR": 13,
+    "Clinical Trials Information System": 2,
+    "SLCTR": 2
+  },
+  "interventional_records": 793,
+  "link_status_counts_all": {
+    "ictrp_only": 521,
+    "ctgov_in_catalog": 355,
+    "ctgov_not_in_catalog": 61,
+    "same_as_ctgov": 29,
+    "same_as_ictrp_record": 8
+  },
+  "link_status_counts_interventional": {
+    "ictrp_only": 401,
+    "ctgov_in_catalog": 355,
+    "same_as_ctgov": 29,
+    "same_as_ictrp_record": 8
+  },
+  "link_method_counts": {
+    "same_id": 355,
+    "manual": 19,
+    "shared_protocol_id": 8,
+    "ctgov_lists_registry_id": 6,
+    "nct_in_secondary_id": 4
+  },
+  "manual_link_decisions": {
+    "same": 19,
+    "different": 19
+  },
+  "undecided_title_candidates": 0,
+  "ctgov_catalogue_trials_not_in_export": 40
+}
